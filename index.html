@@ -26,6 +26,22 @@ h2{color:var(--g2);margin-bottom:20px;font-size:1.6rem;text-align:center}
 .b-halal{background:#e5f5ec;color:#0f7a4d}.b-doubt{background:#fff6e0;color:#9a6b00}.b-haram{background:#fde8e8;color:#a12626}
 .note{background:#fff;border-right:5px solid var(--g);border-radius:10px;padding:18px;margin-top:24px}
 footer{background:var(--g2);color:#fff;text-align:center;padding:28px 0;margin-top:40px}
+.searchbar{display:flex;gap:10px;max-width:560px;margin:0 auto 18px}
+.searchbar input{flex:1;padding:12px 16px;border:2px solid #d7e6dd;border-radius:10px;font-size:1rem}
+.searchbar input:focus{outline:none;border-color:var(--g)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:22px}
+.chip{padding:7px 16px;border-radius:999px;border:1.5px solid var(--g);color:var(--g);cursor:pointer;font-weight:600;background:#fff}
+.chip.active,.chip:hover{background:var(--g);color:#fff}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.pcard{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.pcard img{width:100%;height:170px;object-fit:contain;background:#fff;padding:8px}
+.pcard .body{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pcard .pname{font-size:.92rem;font-weight:700;line-height:1.5;min-height:2.7em}
+.pcard .meta{font-size:.82rem;color:#5a6b60}
+.pcard .price{font-size:1.15rem;font-weight:800;color:var(--g2)}
+.pcard a.buy{margin-top:auto;text-align:center;background:var(--g);color:#fff;text-decoration:none;font-weight:700;padding:9px;border-radius:9px}
+.pcard a.buy:hover{background:var(--g2)}
+.empty{text-align:center;color:#5a6b60;padding:30px}
 </style>
 </head>
 <body>
@@ -36,6 +52,24 @@ footer{background:var(--g2);color:#fff;text-align:center;padding:28px 0;margin-t
 <a class="cta" href="https://t.me/Halalia_bot">افتحي البوت في تليجرام ←</a>
 </div>
 </header>
+
+<section id="catalog"><div class="wrap">
+<h2>🛍️ كتالوج حلالية الموثّق <span id="cnt" style="font-size:.9rem;color:#5a6b60"></span></h2>
+<div class="searchbar">
+<input id="q" type="search" placeholder="ابحثي: بامبرز، عطر، خلاط، JBL...">
+</div>
+<div class="chips" id="chips">
+<span class="chip active" data-n="">الكل</span>
+<span class="chip" data-n="أطفال">أطفال</span>
+<span class="chip" data-n="إلكترونيات">إلكترونيات</span>
+<span class="chip" data-n="مطبخ">مطبخ</span>
+<span class="chip" data-n="هدايا">هدايا</span>
+<span class="chip" data-n="عناية">عناية</span>
+<span class="chip" data-n="منزل">منزل</span>
+</div>
+<div class="pgrid" id="grid"></div>
+</div></section>
+
 <section><div class="wrap">
 <h2>لماذا حلالية؟</h2>
 <div class="grid">
@@ -45,14 +79,16 @@ footer{background:var(--g2);color:#fff;text-align:center;padding:28px 0;margin-t
 <div class="card"><h3>🎁 هدايا مناسبة</h3>اقتراحات ذكية حسب المناسبة: عروس، عيد الأم، منزل والمزيد.</div>
 </div>
 </div></section>
+
 <section><div class="wrap">
 <h2>كيف تعمل؟</h2>
 <ol class="steps">
-<li>افتحي البوت واضغطي /shop أو اكتبي اسم أي منتج.</li>
+<li>افتحي البوت واكتبي /shop أو اسم أي منتج.</li>
 <li>يعرض البوت بطاقة المنتج: الحالة، السعر التقريبي، التقييم، ورابط أمازون.</li>
 <li>اضغطي الرابط لتشتري من أمازون مباشرة — الشحن والإرجاع على أمازون.</li>
 </ol>
 </div></section>
+
 <section><div class="wrap">
 <h2>منهجية التصنيف</h2>
 <div class="badges">
@@ -60,11 +96,103 @@ footer{background:var(--g2);color:#fff;text-align:center;padding:28px 0;margin-t
 <span class="badge b-doubt">🟡 يحتاج تحقق</span>
 <span class="badge b-haram">🔴 غير حلال</span>
 </div>
-<div class="note">⚖️ حلالية أداة إرشاد وليست جهة إفتاء. التصنيف استرشادي مبني على قوائم مكونات معلنة؛ عند الشك راجعي الشركة المصنعة أو جهة مختصة. البوت يرشّح فقط ولا يبيع مباشرة، ولا يوجد دعم بشري عبره.</div>
+<div class="note">⚖️ حلالية أداة إرشاد وليست جهة إفتاء. التصنيف استرشادي مبني على قوائم مكونات معلنة؛ عند الشك راجعي الشركة المصنعة أو جهة مختصة. البوت يرشّح فقط ولا يبيع مباشرة، ولا يوجد دعم بشري عبره. روابط المنتجات روابط عمولة (#إعلان) بدون تكلفة إضافية عليك.</div>
 </div></section>
+
 <section style="text-align:center;padding:10px 20px 44px"><a href="https://t.me/halalia_egypt" style="display:inline-block;background:#0a5c3a;color:#fff;font-weight:700;padding:14px 34px;border-radius:999px;text-decoration:none;font-size:1.05rem">📣 تابع قناة العروض اليومية</a></section>
+
 <footer>
 <div class="wrap">© 2026 حلالية — ملكية فكرية حصرية لـ أ. جمال الدين زيدان</div>
 </footer>
+
+<script>
+/* ═══ بيانات الكتالوج مضمّنة — لا fetch، لا server، لا 404 ═══ */
+const PRODUCTS = [
+{"product_name":"شنطة ظهر اجلود النسائية جلد صناعي - بني (مع محفظة)","amazon_asin":"B0F12GHJ7Z","sell_price":800,"rating":4.7,"reviews_count":432,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795785455/81xh4UQ4IwL._AC_SX522_AIweblab1392912_T1_.jpg","niche":"هدايا","score":94},
+{"product_name":"مكبر صوت JBL Go 4 بلوتوث مقاوم للماء - أرجواني","amazon_asin":"B0CX5F5QXQ","sell_price":1799,"rating":4.7,"reviews_count":25703,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795786612/71A5FlepakL._AC_SL1500_.jpg","niche":"إلكترونيات","score":94},
+{"product_name":"خلاط يدوي براون MultiQuick 5 MQ50.236M - 21 سرعة + تربو - 1000 واط - أبيض","amazon_asin":"B0D9VZG1NC","sell_price":3849,"rating":4.7,"reviews_count":897,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795967654/51-AfnGlnAL._AC_SL1500_.jpg","niche":"مطبخ","score":94},
+{"product_name":"قلاية هوائية من فيليبس","amazon_asin":"B0CWP7M17B","sell_price":6890,"rating":4.6,"reviews_count":5765,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1794858053/616ivBAxZtL._AC_SX679_AIweblab1392912_T1_.jpg","niche":"مطبخ","score":94},
+{"product_name":"لعبة ريل بيج كاتش التعليمية للاطفال من اديوكيشنال انسايتس","amazon_asin":"B0BRYQTZ8K","sell_price":299,"rating":4.7,"reviews_count":1167,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795545394/81PBnw5nhtL._AC_SL1500_.jpg","niche":"أطفال","score":94},
+{"product_name":"مجموعة هدايا سبا MHSMHL للنساء - 6 قطع","amazon_asin":"B0CB6Q6KL1","sell_price":3060,"rating":4.7,"reviews_count":1163,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795880557/81ma9T_KbdL._AC_SL1500_.jpg","niche":"عناية","score":94},
+{"product_name":"أنكر Zolo باور بانك 20,000 مللي أمبير 45 واط بكابلات USB-C مدمجة","amazon_asin":"B0DSZKKJTK","sell_price":1899.7,"rating":4.6,"reviews_count":2098,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795897874/71gyS-4zUBL._AC_SL1500_.jpg","niche":"إلكترونيات","score":92},
+{"product_name":"شامبو سانوسان 2 في 1 للاطفال - جسم وشعر - 500 مل - صنع المانيا","amazon_asin":"B07F3B6W5L","sell_price":413.5,"rating":4.6,"reviews_count":1219,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795981271/71vsulEmynL._AC_SL1500_.jpg","niche":"أطفال","score":92},
+{"product_name":"عطر افنان 9 بي ام نايت اوت او دو برفان 100 مل","amazon_asin":"B0G449WC83","sell_price":1699.43,"rating":4.6,"reviews_count":2797,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795549059/714BaErchEL._AC_SL1500_.jpg","niche":"هدايا","score":92},
+{"product_name":"ساعة ريدمي ووتش 6 الذكية - شاشة AMOLED 2.07 بوصة - رمادي فضي","amazon_asin":"B0GQLM2HG7","sell_price":6400,"rating":4.5,"reviews_count":1841,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795949516/71WjQogW18L._AC_SL1500_.jpg","niche":"إلكترونيات","score":92},
+{"product_name":"طقم ملاءات بير هوم كوين 4 قطع مايكروفايبر - رمادي","amazon_asin":"B0DGGZK3S2","sell_price":648.9,"rating":4.5,"reviews_count":60791,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795548906/819mJ6G7q-L._AC_SL1500_.jpg","niche":"منزل","score":90},
+{"product_name":"نيستل طقم لحاف كوين 7 قطع - رمادي (سرير في حقيبة)","amazon_asin":"B0DCKH6VV7","sell_price":1600.73,"rating":4.5,"reviews_count":535,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795783811/81E3GWyH4OL._AC_SL1500_.jpg","niche":"منزل","score":90},
+{"product_name":"شامبو بلانكي 3 في 1 للاطفال - شامبو+بلسم+غسول جسم - 200 مل - صنع مصر","amazon_asin":"B0BL3YYSVG","sell_price":79.27,"rating":4.5,"reviews_count":655,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795980644/51TsK2coKgL._AC_SL1080_.jpg","niche":"أطفال","score":90},
+{"product_name":"شاحن من أنكر","amazon_asin":"B0DXLBNG6K","sell_price":700,"rating":4.5,"reviews_count":900,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1794857559/51oVMnn7TnL._AC_SL1200_.jpg","niche":"إلكترونيات","score":90},
+{"product_name":"عطر يارا الشخصي للنساء من لطافة - 100 مل","amazon_asin":"B09C8VNWBP","sell_price":1093,"rating":4.5,"reviews_count":47963,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795906635/71tE0mQE1tL._AC_SL1500_.jpg","niche":"هدايا","score":90},
+{"product_name":"عطر 9 للنساء من افنان، او دو بارفان، 100 مل","amazon_asin":"B07WC4TDJJ","sell_price":1650,"rating":4.5,"reviews_count":968,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795889657/51GOrj8FGKL._AC_SL1080_.jpg","niche":"عناية","score":90},
+{"product_name":"عطر خمرة للجنسين من لطافة - 100 مل (أو دو بارفان)","amazon_asin":"B0B92Y18GT","sell_price":1400,"rating":4.4,"reviews_count":39259,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795905708/812VtJAFfHL._AC_SL1500_.jpg","niche":"هدايا","score":90},
+{"product_name":"عطر افنان 9 بي ام للرجال او دو بارفان 100 مل - خالي من الكحول","amazon_asin":"B07RTQ4VM7","sell_price":1655.16,"rating":4.5,"reviews_count":29650,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795549059/714BaErchEL._AC_SL1500_.jpg","niche":"هدايا","score":90},
+{"product_name":"ساعة كاسيو رجالية ستانلس ستيل بمينا أبيض MTP-V004D","amazon_asin":"B00THVPFCQ","sell_price":1668.77,"rating":4.4,"reviews_count":1431,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795628297/81hoel_-CXL._AC_SX679_AIweblab1392912_T1_.jpg","niche":"هدايا","score":88},
+{"product_name":"ساعة كاسيو انتايسر رجالية بمينا أزرق MTP-VD01D","amazon_asin":"B07BS3LCP1","sell_price":2218.22,"rating":4.4,"reviews_count":9973,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795629208/61CKZSwqOPL._AC_SY679_AIweblab1392912_T1_.jpg","niche":"هدايا","score":88},
+{"product_name":"حفاضات بامبرز بريميوم إكسترا كير مقاس 2 - عبوة توفير 96 حفاضة (3-8 كجم) بلوشن الألوفيرا","amazon_asin":"B0BF5BVRZC","sell_price":486,"rating":4.4,"reviews_count":4275,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795910797/819UWANuijL._AC_SL1500_.jpg","niche":"أطفال","score":88},
+{"product_name":"حفاضات بامبرز بريميوم إكسترا كير مقاس 6 - 48 حفاضة (16+ كجم) بلوشن الألوفيرا","amazon_asin":"B0976Z2D1G","sell_price":499.99,"rating":4.4,"reviews_count":4275,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795911123/81xwRgyCzWL._AC_SL1500_.jpg","niche":"أطفال","score":88},
+{"product_name":"حامل شاحن أنكر ماج جو لاسلكي للسيارة 15 واط Qi2 + زاوية 360 درجة","amazon_asin":"B0CQZLRYHR","sell_price":865,"rating":4.4,"reviews_count":515,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795953439/61kwgTDleqL._AC_SL1500_.jpg","niche":"إلكترونيات","score":88},
+{"product_name":"مطحنة مولينكس AR110830 كهربائية للتوابل والقهوة والمكسرات - 180 واط - أسود","amazon_asin":"B00K2Y421W","sell_price":1699,"rating":4.4,"reviews_count":1715,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795956112/71hCdSSRapL._AC_SL1500_.jpg","niche":"مطبخ","score":88},
+{"product_name":"حفاضات بامبرز بريميوم إكسترا كير مقاس 1 - 60 قطعة (2-5 كجم) بخلاصة الصبار","amazon_asin":"B08WJM9FRQ","sell_price":374.99,"rating":4.4,"reviews_count":4275,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795910444/81Klo50a8nL._AC_SY450_AIweblab1392912_T1_.jpg","niche":"أطفال","score":88},
+{"product_name":"شامبو جونسون للاطفال 750 مل - لا دموع - خالٍ من الكحول","amazon_asin":"B0881VJPM9","sell_price":195,"rating":4.4,"reviews_count":536,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795980438/81nhx-o8LWL._AC_SL1500_.jpg","niche":"أطفال","score":88},
+{"product_name":"مناديل بامبرز فريش كلين المبللة للأطفال - 256 قطعة (3+1 مجاني)","amazon_asin":"B01KORLFZM","sell_price":542,"rating":4.4,"reviews_count":406,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795945134/61p0To-zJ7L._AC_SL1200_.jpg","niche":"أطفال","score":88},
+{"product_name":"شامبو بندولين للاطفال 450 مل - خالٍ من السلفات والبارابين - صنع مصر","amazon_asin":"B096L7853M","sell_price":214,"rating":4.4,"reviews_count":1838,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795980882/71ybpxU1rQL._AC_SL1200_.jpg","niche":"أطفال","score":88},
+{"product_name":"ألعاب مونتيسوري خشبية للفرز والتركيب للأطفال 1-3 سنوات - 20 قطعة","amazon_asin":"B094D42LRN","sell_price":66,"rating":4.3,"reviews_count":9656,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1794854284/81QTZvHlj4L._AC_SL1500_.jpg","niche":"أطفال","score":86},
+{"product_name":"شنطة رولنز كروس بودي صغيرة للنساء - محفظة هاتف بحزام كتف","amazon_asin":"B08FBBTNMD","sell_price":351,"rating":4.3,"reviews_count":3172,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795544936/71j6dmljScL._AC_SX679_AIweblab1392912_T1_.jpg","niche":"هدايا","score":86},
+{"product_name":"باور بانك أنكر 10,000 مللي أمبير بشحن سريع 22.5 واط + كابل مدمج","amazon_asin":"B0F98WB7MY","sell_price":1066,"rating":4.3,"reviews_count":52,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795948691/61C9Pxk1ImL._AC_SL1500_.jpg","niche":"إلكترونيات","score":86},
+{"product_name":"سماعات JBL Tune 520BT لاسلكية فوق الأذن - صوت جهوري نقي + بطارية 57 ساعة - أسود","amazon_asin":"B0BYWMLVG1","sell_price":2050,"rating":4.3,"reviews_count":12750,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795955089/512LuQyL3BL._AC_SL1500_.jpg","niche":"إلكترونيات","score":86},
+{"product_name":"غلاية ميانتا الكهربائية EK201737A - 1.7 لتر / 2200 واط - أسود - ضمان سنتين","amazon_asin":"B0CK8G58BP","sell_price":929,"rating":4.2,"reviews_count":310,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795959235/614plNLHSjL._AC_SL1500_.jpg","niche":"مطبخ","score":84},
+{"product_name":"زيت ارغان","amazon_asin":"B09697KF51","sell_price":69,"rating":4.2,"reviews_count":700,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1794855607/51NJbGaQWWL._AC_SL1125_.jpg","niche":"عناية","score":84},
+{"product_name":"خلاط بلينديو من مولينكس","amazon_asin":"B09DGRJT9Z","sell_price":1600,"rating":4.2,"reviews_count":400,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1794856342/818-opJmXGL._AC_SL1500_.jpg","niche":"مطبخ","score":84},
+{"product_name":"سماعات أذن ريدمي","amazon_asin":"B08N5WP9NP","sell_price":1045,"rating":4.2,"reviews_count":3459,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1794857232/614FdOAx7NL._AC_SL1500_.jpg","niche":"إلكترونيات","score":84},
+{"product_name":"صابونة حمض الساليسليك","amazon_asin":"B08WJL45KJ","sell_price":30,"rating":4.1,"reviews_count":2000,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1794857865/61SRoM-MhWL._AC_SL1495_.jpg","niche":"عناية","score":82},
+{"product_name":"مزيل شعر الوجه الكهربائي بدون ألم من EVIEY","amazon_asin":"B0CYXLDJY4","sell_price":132.5,"rating":4.1,"reviews_count":14335,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795546636/71ooMwpAfZL._AC_SL1500_.jpg","niche":"عناية","score":82},
+{"product_name":"حافظة Easuny سيليكون لحماية ايربودز برو 2 (2022) - غطاء كامل + كارابينا - أسود","amazon_asin":"B0BG42TLKQ","sell_price":79,"rating":4.1,"reviews_count":2318,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795997152/61fsGDVOy8L._AC_SL1500_.jpg","niche":"إلكترونيات","score":82},
+{"product_name":"مكبر صوت كاريوكي Feix g للأطفال والكبار - وردي","amazon_asin":"B0DQKXVKGG","sell_price":293,"rating":4,"reviews_count":946,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795987825/71hdFE6k5EL._AC_SL1500_.jpg","niche":"أطفال","score":80},
+{"product_name":"عطر كلوب دي نوي انتنس للرجال من ارماف 105 مل","amazon_asin":"B00M3IFUMK","sell_price":1708.26,"rating":4,"reviews_count":76136,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795781051/61tkIxuiqvL._AC_SL1500_.jpg","niche":"هدايا","score":80},
+{"product_name":"محضرة طعام كينوود FDP65.400WH - 1000 واط - وعاء 3 لتر + مطحنة وكسر ثلج + قفل أمان","amazon_asin":"B08N1FQCFB","sell_price":5399,"rating":4,"reviews_count":374,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795967245/51lWLpgswtL._AC_SL1500_.jpg","niche":"مطبخ","score":80},
+{"product_name":"غلاية فريش الكهربائية 1.7 لتر EPK17051P - 2200 واط + حماية غليان جاف - صناعة مصرية","amazon_asin":"B01L93HDUQ","sell_price":799,"rating":4,"reviews_count":451,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795959005/51EURehAagL._AC_SL1500_.jpg","niche":"مطبخ","score":80}
+];
+
+const AFF = "?tag=halaliaeg-21";
+let activeNiche = "";
+
+function normAr(t){
+  return (t||"").replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه")
+    .replace(/[ىئ]/g,"ي").replace(/ؤ/g,"و")
+    .replace(/[\u064B-\u0652\u0670]/g,"").toLowerCase().trim();
+}
+
+function render(){
+  const q = normAr(document.getElementById("q").value);
+  const list = PRODUCTS.filter(p=>{
+    if(activeNiche && (p.niche||"")!==activeNiche) return false;
+    if(!q) return true;
+    return normAr(p.product_name).includes(q) || normAr(p.niche||"").includes(q);
+  });
+  const g = document.getElementById("grid");
+  if(!list.length){ g.innerHTML='<div class="empty">📭 لا نتائج — جرّبي كلمة أعم.</div>'; return; }
+  g.innerHTML = list.map(p=>`
+    <div class="pcard">
+      ${p.image_url?`<img src="${p.image_url}" alt="" loading="lazy">`:''}
+      <div class="body">
+        <div class="pname">${p.product_name}</div>
+        <div class="meta">⭐ ${p.rating||'-'} (${(p.reviews_count||0).toLocaleString('en')} مراجعة) · ${p.niche||''}</div>
+        <div class="price">${Number(p.sell_price).toLocaleString('en')} ج.م</div>
+        <a class="buy" href="https://www.amazon.eg/dp/${p.amazon_asin}${AFF}" rel="nofollow sponsored" target="_blank">شراء من أمازون</a>
+      </div>
+    </div>`).join('');
+}
+
+document.getElementById("cnt").textContent = `(${PRODUCTS.length} منتج)`;
+document.getElementById("q").addEventListener("input", render);
+document.getElementById("chips").addEventListener("click", e=>{
+  if(!e.target.classList.contains("chip")) return;
+  document.querySelectorAll(".chip").forEach(c=>c.classList.remove("active"));
+  e.target.classList.add("active");
+  activeNiche = e.target.dataset.n;
+  render();
+});
+render();
+</script>
 </body>
 </html>
