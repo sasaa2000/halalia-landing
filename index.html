@@ -2,6 +2,11 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
+<meta name="description" content="حلالية - منصة ذكاء اصطناعي ترشح لكِ منتجات حلال وآمنة من أمازون مصر. 43 منتجاً مفحوصة بتقييم عالي ومراجعات حقيقية.">
+<meta name="keywords" content="حلالية, تسوق حلال, أمازون مصر, منتجات آمنة, أمهات مصر, بوت تليجرام">
+<meta property="og:title" content="حلالية — تسوّقي حلال بثقة">
+<meta property="og:description" content="43 منتجاً موثقاً من أمازون مصر — بفحص ذكي للحلال والجودة">
+<meta property="og:image" content="https://res.cloudinary.com/uug8uagl/image/upload/v1795785455/81xh4UQ4IwL._AC_SX522_AIweblab1392912_T1_.jpg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>حلالية — تسوّقي حلال بثقة</title>
 <style>
@@ -113,7 +118,7 @@ const PRODUCTS = [
 {"product_name":"خلاط يدوي براون MultiQuick 5 MQ50.236M - 21 سرعة + تربو - 1000 واط - أبيض","amazon_asin":"B0D9VZG1NC","sell_price":3849,"rating":4.7,"reviews_count":897,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795967654/51-AfnGlnAL._AC_SL1500_.jpg","niche":"مطبخ","score":94},
 {"product_name":"قلاية هوائية من فيليبس","amazon_asin":"B0CWP7M17B","sell_price":6890,"rating":4.6,"reviews_count":5765,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1794858053/616ivBAxZtL._AC_SX679_AIweblab1392912_T1_.jpg","niche":"مطبخ","score":94},
 {"product_name":"لعبة ريل بيج كاتش التعليمية للاطفال من اديوكيشنال انسايتس","amazon_asin":"B0BRYQTZ8K","sell_price":299,"rating":4.7,"reviews_count":1167,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795545394/81PBnw5nhtL._AC_SL1500_.jpg","niche":"أطفال","score":94},
-{"product_name":"مجموعة هدايا سبا MHSMHL للنساء - 6 قطع","amazon_asin":"B0CB6Q6KL1","sell_price":3060,"rating":4.7,"reviews_count":1163,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795880557/81ma9T_KbdL._AC_SL1500_.jpg","niche":"عناية","score":94},
+{"product_name":"مجموعة هدايا سبا MHSMHL للنساء - 6 قطع","amazon_asin":"B0CB6Q6KL1","sell_price":3060,"rating":4.7,"reviews_count":1163,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1796238562/81ma9T_KbdL._AC_SL1500_.jpg","niche":"عناية","score":94},
 {"product_name":"أنكر Zolo باور بانك 20,000 مللي أمبير 45 واط بكابلات USB-C مدمجة","amazon_asin":"B0DSZKKJTK","sell_price":1899.7,"rating":4.6,"reviews_count":2098,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795897874/71gyS-4zUBL._AC_SL1500_.jpg","niche":"إلكترونيات","score":92},
 {"product_name":"شامبو سانوسان 2 في 1 للاطفال - جسم وشعر - 500 مل - صنع المانيا","amazon_asin":"B07F3B6W5L","sell_price":413.5,"rating":4.6,"reviews_count":1219,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795981271/71vsulEmynL._AC_SL1500_.jpg","niche":"أطفال","score":92},
 {"product_name":"عطر افنان 9 بي ام نايت اوت او دو برفان 100 مل","amazon_asin":"B0G449WC83","sell_price":1699.43,"rating":4.6,"reviews_count":2797,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795549059/714BaErchEL._AC_SL1500_.jpg","niche":"هدايا","score":92},
@@ -129,6 +134,7 @@ const PRODUCTS = [
 {"product_name":"ساعة كاسيو رجالية ستانلس ستيل بمينا أبيض MTP-V004D","amazon_asin":"B00THVPFCQ","sell_price":1668.77,"rating":4.4,"reviews_count":1431,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795628297/81hoel_-CXL._AC_SX679_AIweblab1392912_T1_.jpg","niche":"هدايا","score":88},
 {"product_name":"ساعة كاسيو انتايسر رجالية بمينا أزرق MTP-VD01D","amazon_asin":"B07BS3LCP1","sell_price":2218.22,"rating":4.4,"reviews_count":9973,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795629208/61CKZSwqOPL._AC_SY679_AIweblab1392912_T1_.jpg","niche":"هدايا","score":88},
 {"product_name":"حفاضات بامبرز بريميوم إكسترا كير مقاس 2 - عبوة توفير 96 حفاضة (3-8 كجم) بلوشن الألوفيرا","amazon_asin":"B0BF5BVRZC","sell_price":486,"rating":4.4,"reviews_count":4275,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795910797/819UWANuijL._AC_SL1500_.jpg","niche":"أطفال","score":88},
+{"product_name":"حفاضات بامبرز بريميوم إكسترا كير مقاس 3 - 84 حفاضة (6-10 كجم) بلوشن الألوفيرا","amazon_asin":"B0BF5C2S2Y","sell_price":499.99,"rating":4.4,"reviews_count":4325,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1796406065/81asxTK-mjL._AC_SL1500_.jpg","niche":"أطفال","score":88},
 {"product_name":"حفاضات بامبرز بريميوم إكسترا كير مقاس 6 - 48 حفاضة (16+ كجم) بلوشن الألوفيرا","amazon_asin":"B0976Z2D1G","sell_price":499.99,"rating":4.4,"reviews_count":4275,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795911123/81xwRgyCzWL._AC_SL1500_.jpg","niche":"أطفال","score":88},
 {"product_name":"حامل شاحن أنكر ماج جو لاسلكي للسيارة 15 واط Qi2 + زاوية 360 درجة","amazon_asin":"B0CQZLRYHR","sell_price":865,"rating":4.4,"reviews_count":515,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795953439/61kwgTDleqL._AC_SL1500_.jpg","niche":"إلكترونيات","score":88},
 {"product_name":"مطحنة مولينكس AR110830 كهربائية للتوابل والقهوة والمكسرات - 180 واط - أسود","amazon_asin":"B00K2Y421W","sell_price":1699,"rating":4.4,"reviews_count":1715,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795956112/71hCdSSRapL._AC_SL1500_.jpg","niche":"مطبخ","score":88},
@@ -173,7 +179,7 @@ function render(){
   if(!list.length){ g.innerHTML='<div class="empty">📭 لا نتائج — جرّبي كلمة أعم.</div>'; return; }
   g.innerHTML = list.map(p=>`
     <div class="pcard">
-      ${p.image_url?`<img src="${p.image_url}" alt="" loading="lazy">`:''}
+      ${p.image_url?`<img src="${p.image_url}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}
       <div class="body">
         <div class="pname">${p.product_name}</div>
         <div class="meta">⭐ ${p.rating||'-'} (${(p.reviews_count||0).toLocaleString('en')} مراجعة) · ${p.niche||''}</div>
