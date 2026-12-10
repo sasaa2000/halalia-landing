@@ -484,8 +484,15 @@ const buyUrl = p => `https://www.amazon.eg/dp/${p.amazon_asin}${AFF}`;
 const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const stars = r => "★".repeat(Math.round(r)) + "☆".repeat(5-Math.round(r));
 function normAr(t){
-  return (t||"").replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه").replace(/[ىئ]/g,"ي").replace(/ؤ/g,"و")
-    .replace(/[ً-ْٰ]/g,"").replace(/[«»"'‘’.,!؟?،:;()\-_/]/g," ").replace(/\s+/g," ").toLowerCase().trim();
+  t = (t||"").toLowerCase();
+  t = t.replace(/[\u0622\u0623\u0625\u0627]/g, "\u0627");
+  t = t.replace(/\u0629/g, "\u0647");
+  t = t.replace(/[\u0649\u0626]/g, "\u064A");
+  t = t.replace(/\u0624/g, "\u0648");
+  t = t.replace(/[\u064B-\u065F\u0670]/g, "");
+  t = t.replace(/[\u00AB\u00BB"\u2018\u2019.,!\u061F?\u060C:;()\-_/]/g, " ");
+  t = t.replace(/\s+/g, " ").trim();
+  return t;
 }
 
 /* ═══ الأقسام: لون وإيموجي ونص لكل قسم ═══ */
