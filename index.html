@@ -1,117 +1,428 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="t-all">
 <head>
 <meta charset="UTF-8">
-<meta name="description" content="حلالية - منصة ذكاء اصطناعي ترشح لكِ منتجات حلال وآمنة من أمازون مصر. 43 منتجاً مفحوصة بتقييم عالي ومراجعات حقيقية.">
-<meta name="keywords" content="حلالية, تسوق حلال, أمازون مصر, منتجات آمنة, أمهات مصر, بوت تليجرام">
-<meta property="og:title" content="حلالية — تسوّقي حلال بثقة">
-<meta property="og:description" content="43 منتجاً موثقاً من أمازون مصر — بفحص ذكي للحلال والجودة">
-<meta property="og:image" content="https://res.cloudinary.com/uug8uagl/image/upload/v1795785455/81xh4UQ4IwL._AC_SX522_AIweblab1392912_T1_.jpg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>حلالية — تسوّقي حلال بثقة</title>
+<meta name="description" content="حلالية بوت ذكاء اصطناعي على تليجرام يرشّح لكِ منتجات من أمازون مصر بعد فحص مكوّناتها، مع السعر والتقييم ورابط الشراء.">
+<meta name="keywords" content="حلالية, تسوق حلال, أمازون مصر, منتجات آمنة, أمهات مصر, بوت تليجرام">
+<meta property="og:type" content="website">
+<meta property="og:title" content="حلالية — تسوّقي حلال بثقة">
+<meta property="og:description" content="كتالوج منتجات موثّق من أمازون مصر، بفحص ذكي للمكوّنات والجودة.">
+<meta property="og:image" content="https://res.cloudinary.com/uug8uagl/image/upload/v1795785455/81xh4UQ4IwL._AC_SX522_AIweblab1392912_T1_.jpg">
+<meta name="theme-color" id="themeColor" content="#19C37D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌸%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--g:#0f7a4d;--g2:#0a5c3a;--bg:#f7faf8;--ink:#12241b}
+/* ───────── ثيمات الأقسام: لون لكل قسم ───────── */
+.t-all{--c:#19C37D;--c-soft:#DDF8EC;--c-deep:#0B6B52;--on:#06291e;--on-mute:rgba(6,41,30,.8)}
+.t-kids{--c:#2AA7FF;--c-soft:#DCF0FF;--c-deep:#0A5C9E;--on:#03233b;--on-mute:rgba(3,35,59,.8)}
+.t-gifts{--c:#FF5CA8;--c-soft:#FFE0EE;--c-deep:#A8185A;--on:#3a0020;--on-mute:rgba(58,0,32,.8)}
+.t-kitchen{--c:#FF8A1F;--c-soft:#FFE8D1;--c-deep:#A44A00;--on:#3b1a00;--on-mute:rgba(59,26,0,.8)}
+.t-electronics{--c:#7050F5;--c-soft:#E9E3FF;--c-deep:#4A2BC9;--on:#ffffff;--on-mute:rgba(255,255,255,.88)}
+.t-care{--c:#14D1BB;--c-soft:#D8F8F3;--c-deep:#087566;--on:#032b26;--on-mute:rgba(3,43,38,.8)}
+.t-home{--c:#FFC933;--c-soft:#FFF1C2;--c-deep:#7A5700;--on:#3a2900;--on-mute:rgba(58,41,0,.8)}
+.t-fav{--c:#FF5470;--c-soft:#FFE1E6;--c-deep:#B0143A;--on:#3a0010;--on-mute:rgba(58,0,16,.8)}
+
+:root{
+  --paper:#FAFAFD;
+  --ink:#1B1730;
+  --muted:#5E5A74;
+  --line:#E6E3F1;
+  --ok-bg:#dff5e8;--ok-fg:#0d6a40;
+  --warn-bg:#fff1cf;--warn-fg:#8a5a00;
+  --bad-bg:#fde1df;--bad-fg:#a0261f;
+  --display:"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
-.wrap{max-width:960px;margin:auto;padding:0 20px}
-header{background:linear-gradient(135deg,var(--g),var(--g2));color:#fff;padding:56px 0 64px;text-align:center}
-header h1{font-size:2.4rem;margin-bottom:8px}
-header p{font-size:1.15rem;opacity:.95}
-.cta{display:inline-block;margin-top:24px;background:#fff;color:var(--g2);font-weight:700;padding:14px 34px;border-radius:999px;text-decoration:none;font-size:1.1rem}
-section{padding:48px 0}
-h2{color:var(--g2);margin-bottom:20px;font-size:1.6rem;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
-.card h3{color:var(--g);margin-bottom:8px}
-.steps{counter-reset:s;list-style:none}
-.steps li{counter-increment:s;background:#fff;border-radius:12px;padding:16px 18px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-.steps li::before{content:counter(s);display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--g);color:#fff;align-items:center;justify-content:center;margin-left:10px;font-weight:700}
-.badges{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.badge{padding:10px 18px;border-radius:999px;font-weight:700}
-.b-halal{background:#e5f5ec;color:#0f7a4d}.b-doubt{background:#fff6e0;color:#9a6b00}.b-haram{background:#fde8e8;color:#a12626}
-.note{background:#fff;border-right:5px solid var(--g);border-radius:10px;padding:18px;margin-top:24px}
-footer{background:var(--g2);color:#fff;text-align:center;padding:28px 0;margin-top:40px}
-.searchbar{display:flex;gap:10px;max-width:560px;margin:0 auto 18px}
-.searchbar input{flex:1;padding:12px 16px;border:2px solid #d7e6dd;border-radius:10px;font-size:1rem}
-.searchbar input:focus{outline:none;border-color:var(--g)}
-.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:22px}
-.chip{padding:7px 16px;border-radius:999px;border:1.5px solid var(--g);color:var(--g);cursor:pointer;font-weight:600;background:#fff}
-.chip.active,.chip:hover{background:var(--g);color:#fff}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
-.pcard{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.07);display:flex;flex-direction:column}
-.pcard img{width:100%;height:170px;object-fit:contain;background:#fff;padding:8px}
-.pcard .body{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
-.pcard .pname{font-size:.92rem;font-weight:700;line-height:1.5;min-height:2.7em}
-.pcard .meta{font-size:.82rem;color:#5a6b60}
-.pcard .price{font-size:1.15rem;font-weight:800;color:var(--g2)}
-.pcard a.buy{margin-top:auto;text-align:center;background:var(--g);color:#fff;text-decoration:none;font-weight:700;padding:9px;border-radius:9px}
-.pcard a.buy:hover{background:var(--g2)}
-.empty{text-align:center;color:#5a6b60;padding:30px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.9;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.sw{transition:background-color .5s ease,color .5s ease,border-color .5s ease}
+
+/* progress */
+.prog{position:fixed;top:0;right:0;left:0;height:4px;z-index:40;background:var(--c);transform-origin:right;transform:scaleX(0);transition:background-color .5s}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:rgba(250,250,253,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{font-family:var(--display);font-weight:700;font-size:1.4rem;color:var(--c-deep);text-decoration:none;display:flex;align-items:center;gap:8px;transition:color .5s}
+.logo .lg{display:inline-block;animation:sway 3.2s ease-in-out infinite}
+.top nav{display:flex;align-items:center;gap:22px}
+.top nav a:not(.btn){text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem}
+.top nav a:not(.btn):hover{color:var(--c-deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--display);font-weight:600;text-decoration:none;border-radius:999px;padding:13px 28px;font-size:1rem;border:0;cursor:pointer;transition:transform .15s,background-color .3s,box-shadow .3s}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn-c{background:var(--c);color:var(--on)}
+.btn-c:hover{box-shadow:0 8px 20px -6px var(--c)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{box-shadow:0 10px 24px -8px rgba(27,23,48,.6)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
+.top .btn{padding:9px 20px;font-size:.92rem}
+
+/* hero */
+.hero{background-color:var(--c);color:var(--on);position:relative;overflow:hidden;transition:background-color .5s ease,color .5s ease}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.38),transparent 38%),radial-gradient(circle at 88% 85%,rgba(255,255,255,.28),transparent 42%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:56px;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 60' preserveAspectRatio='none'%3E%3Cpath d='M0 30c150 40 300 40 450 12s300-40 450-12 225 24 300 12v18H0z' fill='%23FAFAFD'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.floaters{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.floaters span{position:absolute;opacity:.55;animation:floaty var(--d,8s) ease-in-out infinite alternate;animation-delay:var(--dl,0s);will-change:transform}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:60px;padding-bottom:104px}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.55);color:var(--ink);font-weight:600;padding:5px 16px;border-radius:999px;margin-bottom:16px;font-size:.92rem;transition:opacity .25s,transform .25s}
+.kicker[hidden]{display:none}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2rem,4.8vw,3.4rem);line-height:1.4;margin-bottom:16px}
+.hero .lead{font-size:1.15rem;color:var(--on-mute);max-width:33em;margin-bottom:28px;min-height:3.8em}
+.swapme{transition:opacity .22s ease,transform .22s ease}
+.swapme.out{opacity:0;transform:translateY(8px)}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn-line{background:transparent;color:var(--on);border:2px solid currentColor}
+.hero .btn-line:hover{background:rgba(255,255,255,.3)}
+.trust{margin-top:30px;display:flex;gap:10px 20px;flex-wrap:wrap;color:var(--on-mute);font-size:.92rem;font-weight:500}
+.trust span::before{content:"✓";font-weight:700;margin-left:8px}
+
+/* phone */
+.phone{background:var(--c-soft);color:var(--ink);border-radius:32px;padding:14px;box-shadow:0 30px 60px -10px rgba(0,0,0,.3);max-width:360px;margin-inline:auto;width:100%;transition:background-color .5s;transform:rotate(-2deg)}
+.phone-head{display:flex;align-items:center;gap:10px;padding:8px 8px 12px;border-bottom:1px solid rgba(0,0,0,.08)}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--c);color:var(--on);display:grid;place-items:center;font-size:1.2rem;transition:background-color .5s}
+.phone-head b{font-family:var(--display);font-size:.98rem;display:block;line-height:1.3}
+.phone-head small{color:var(--muted);font-size:.78rem}
+.chat{padding:14px 4px 4px;display:flex;flex-direction:column;gap:10px;min-height:290px}
+.msg{padding:9px 14px;border-radius:18px;font-size:.9rem;line-height:1.7;animation:pop .35s both}
+.msg.me{background:var(--c-deep);color:#fff;align-self:flex-start;border-end-start-radius:4px}
+.msg.bot{background:#fff;align-self:stretch;border-end-end-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.dots{display:inline-flex;gap:5px;align-items:center;height:22px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--c-deep);animation:bounce 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+.mini{display:grid;grid-template-columns:48px 1fr;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);animation:pop .4s both;animation-delay:calc(var(--k)*160ms)}
+.mini.first{border-top:0}
+.mini img{width:48px;height:48px;object-fit:contain;background:#fff;border-radius:10px;border:1px solid var(--line)}
+.mini .n{font-size:.8rem;line-height:1.5;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mini .p{font-family:var(--display);font-weight:600;color:var(--c-deep);font-size:.88rem}
+.note-mini{font-size:.76rem;color:var(--muted);margin-top:4px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-34px;position:relative;z-index:2}
+.stat{background:#fff;border-radius:22px;padding:18px 20px;text-align:center;box-shadow:0 14px 30px -14px rgba(27,23,48,.25);border:1px solid var(--line)}
+.stat b{display:block;font-family:var(--display);font-size:2rem;line-height:1.3}
+.stat span{color:var(--muted);font-size:.92rem}
+.stat:nth-child(1) b{color:#E8368F}
+.stat:nth-child(2) b{color:#1C8EEA}
+.stat:nth-child(3) b{color:#E56F00}
+
+/* sections */
+section{padding:68px 0}
+.sec-head{max-width:640px;margin:0 auto 36px;text-align:center}
+.sec-head h2{font-family:var(--display);font-weight:700;color:var(--c-deep);font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.5;margin-bottom:8px;transition:color .5s}
+.sec-head p{color:var(--muted)}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{background:var(--c-soft);border:0;border-radius:28px;padding:22px 20px;cursor:pointer;text-align:right;display:flex;flex-direction:column;gap:2px;position:relative;overflow:hidden;transition:transform .25s cubic-bezier(.3,1.6,.5,1),box-shadow .25s}
+.tile:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 18px 30px -14px var(--c)}
+.tile::after{content:"";position:absolute;width:140px;height:140px;border-radius:50%;background:var(--c);opacity:.25;left:-40px;bottom:-50px}
+.tile .te{width:62px;height:62px;border-radius:20px;background:var(--c);display:grid;place-items:center;font-size:2rem;margin-bottom:10px;transition:transform .3s}
+.tile:hover .te{animation:wiggle .6s}
+.tile b{font-family:var(--display);color:var(--c-deep);font-size:1.2rem}
+.tile small{color:var(--muted);font-size:.88rem}
+.tile .tc{margin-top:8px;align-self:flex-start;background:var(--c);color:var(--on);font-weight:600;font-size:.8rem;padding:1px 12px;border-radius:999px;position:relative;z-index:1}
+
+/* catalog */
+#catalog{background-color:var(--c-soft);transition:background-color .5s}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.search{flex:1;min-width:240px;position:relative}
+.search input{width:100%;padding:14px 50px 14px 16px;border:2px solid transparent;border-radius:999px;font:inherit;background:#fff;color:var(--ink);box-shadow:0 4px 14px -8px rgba(27,23,48,.25)}
+.search input:focus{outline:none;border-color:var(--c-deep)}
+.search svg{position:absolute;right:18px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--c-deep)}
+select.sort{padding:14px 18px;border:2px solid transparent;border-radius:999px;font:inherit;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 4px 14px -8px rgba(27,23,48,.25)}
+select.sort:focus-visible{border-color:var(--c-deep)}
+.chipbar{position:sticky;top:66px;z-index:10;padding:10px 0;margin:0 -20px 8px;padding-inline:20px;background:linear-gradient(var(--c-soft) 70%,transparent);transition:background .5s}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-weight:600;padding:8px 18px;border-radius:999px;border:2px solid var(--c);background:#fff;color:var(--c-deep);cursor:pointer;transition:transform .2s cubic-bezier(.3,1.6,.5,1),background-color .25s,color .25s;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.chip:hover{transform:translateY(-2px)}
+.chip small{font-weight:500;opacity:.75}
+.chip[aria-pressed="true"]{background:var(--c);color:var(--on);transform:scale(1.05)}
+.count{color:var(--c-deep);font-weight:500;font-size:.92rem;margin:8px 2px 16px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.pcard{background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;border-top:6px solid var(--c);box-shadow:0 8px 22px -14px rgba(27,23,48,.35);transition:transform .25s cubic-bezier(.3,1.5,.5,1),box-shadow .25s}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 22px 34px -16px var(--c)}
+.pcard.enter{animation:pop .45s both;animation-delay:calc(var(--i)*35ms)}
+.pimg{height:190px;display:grid;place-items:center;padding:16px;position:relative;background:linear-gradient(var(--c-soft),#fff 80%)}
+.pimg img{max-height:100%;width:100%;object-fit:contain;transition:transform .3s}
+.pcard:hover .pimg img{transform:scale(1.07)}
+.ribbon{position:absolute;top:12px;right:0;background:var(--c);color:var(--on);font-size:.74rem;font-weight:600;padding:2px 12px 2px 14px;border-start-start-radius:999px;border-end-start-radius:999px;z-index:1}
+.heart{position:absolute;top:8px;left:10px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#C9C4DA;font-size:1.3rem;cursor:pointer;box-shadow:0 3px 10px rgba(27,23,48,.18);transition:transform .2s cubic-bezier(.3,1.8,.5,1),color .2s;z-index:2;display:grid;place-items:center;line-height:1}
+.heart:hover{transform:scale(1.15)}
+.heart[aria-pressed="true"]{color:#FF3D6A;animation:beat .4s}
+.bit{position:absolute;pointer-events:none;color:#FF3D6A;font-size:1rem;animation:burst .8s ease-out forwards;z-index:3}
+.pbody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{align-self:flex-start;background:var(--c-soft);color:var(--c-deep);font-size:.76rem;font-weight:600;padding:1px 12px;border-radius:999px}
+.pname{font-size:.94rem;font-weight:600;line-height:1.65;min-height:3.3em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rate{display:flex;align-items:center;gap:8px;font-size:.84rem;color:var(--muted)}
+.stars{color:#F5A800;letter-spacing:1px;font-size:.95rem}
+.price{font-family:var(--display);font-weight:700;font-size:1.3rem;color:var(--c-deep);margin-top:auto}
+.price small{font-size:.75rem;font-weight:500;color:var(--muted);margin-inline-start:4px}
+.buy{display:block;text-align:center;background:var(--c);color:var(--on);text-decoration:none;font-family:var(--display);font-weight:600;padding:11px;border-radius:999px;font-size:.95rem;transition:background-color .2s,color .2s}
+.buy:hover{background:var(--c-deep);color:#fff}
+.empty{grid-column:1/-1;text-align:center;padding:48px 20px;background:#fff;border-radius:24px;color:var(--muted)}
+.empty b{display:block;color:var(--c-deep);font-family:var(--display);font-size:1.15rem;margin-bottom:6px}
+.empty button{margin-top:14px}
+.ad-note{margin-top:26px;font-size:.86rem;color:var(--c-deep);text-align:center}
+
+/* steps */
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps li{counter-increment:s;padding:26px 24px;border-radius:26px;background:var(--c-soft)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--c);color:var(--on);font-family:var(--display);font-weight:700;margin-bottom:12px;font-size:1.1rem}
+.steps h3{font-family:var(--display);font-size:1.08rem;color:var(--c-deep);margin-bottom:4px}
+.steps p{color:var(--muted);font-size:.95rem}
+.steps code{background:#fff;color:var(--c-deep);padding:1px 8px;border-radius:8px;font-size:.9em;direction:ltr;unicode-bidi:embed}
+
+/* feats */
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.feat{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:22px;background:#fff;border-radius:26px;border:2px solid var(--c-soft);transition:transform .25s cubic-bezier(.3,1.5,.5,1),border-color .25s}
+.feat:hover{transform:translateY(-4px);border-color:var(--c)}
+.feat .ic{width:56px;height:56px;border-radius:18px;background:var(--c);display:grid;place-items:center;font-size:1.6rem}
+.feat h3{font-family:var(--display);color:var(--c-deep);font-size:1.08rem;margin-bottom:2px}
+.feat p{color:var(--muted);font-size:.95rem}
+
+/* method */
+.method{background-color:var(--c-deep);color:#fff;transition:background-color .5s}
+.method .sec-head h2{color:#fff}
+.method .sec-head p{color:rgba(255,255,255,.82)}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:0 auto}
+.lvl{border-radius:24px;padding:22px;background:#fff;color:var(--ink)}
+.lvl .dot{display:inline-flex;gap:8px;font-family:var(--display);font-weight:600;padding:4px 14px;border-radius:999px;font-size:.92rem;margin-bottom:8px}
+.lvl.ok .dot{background:var(--ok-bg);color:var(--ok-fg)}
+.lvl.mid .dot{background:var(--warn-bg);color:var(--warn-fg)}
+.lvl.no .dot{background:var(--bad-bg);color:var(--bad-fg)}
+.lvl p{font-size:.93rem;color:var(--muted)}
+.disclaimer{max-width:900px;margin:24px auto 0;padding:20px 24px;border:2px dashed rgba(255,255,255,.45);border-radius:22px;color:rgba(255,255,255,.92);font-size:.95rem}
+.disclaimer b{color:#fff}
+
+/* cta */
+.cta-box{background-color:var(--c);color:var(--on);border-radius:36px;padding:56px 24px;text-align:center;position:relative;overflow:hidden;transition:background-color .5s,color .5s}
+.cta-box::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 10% 20%,rgba(255,255,255,.35),transparent 40%),radial-gradient(circle at 92% 90%,rgba(255,255,255,.3),transparent 40%)}
+.cta-box>*{position:relative}
+.cta-box h2{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.5;margin-bottom:8px}
+.cta-box p{color:var(--on-mute);margin-bottom:24px}
+.cta-box .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+footer{background-color:var(--c-deep);color:rgba(255,255,255,.85);text-align:center;padding:30px 0;font-size:.92rem;transition:background-color .5s}
+footer b{color:#fff}
+
+/* faq */
+.faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
+.faq details{background:var(--c-soft);border-radius:20px;padding:0 20px;transition:background-color .5s}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-family:var(--display);font-weight:600;color:var(--c-deep);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;background:var(--c);color:var(--on);display:grid;place-items:center;font-size:1.2rem;line-height:1;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 18px;color:var(--ink)}
+
+/* floating bot button (mobile) */
+.fab{display:none;position:fixed;bottom:16px;left:50%;z-index:35;background:var(--c);color:var(--on);font-family:var(--display);font-weight:700;text-decoration:none;padding:13px 26px;border-radius:999px;box-shadow:0 12px 28px -8px rgba(27,23,48,.5);transform:translate(-50%,90px);opacity:0;transition:transform .35s cubic-bezier(.3,1.4,.5,1),opacity .3s,background-color .5s;white-space:nowrap;align-items:center;gap:8px}
+.fab.show{transform:translate(-50%,0);opacity:1}
+
+/* keyframes */
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes floaty{from{transform:translateY(0) rotate(-8deg)}to{transform:translateY(-26px) rotate(10deg)}}
+@keyframes sway{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg) scale(1.08)}}
+@keyframes bounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg) scale(1.1)}60%{transform:rotate(10deg) scale(1.1)}}
+@keyframes beat{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.3)}}
+
+@media(max-width:860px){
+  .fab{display:inline-flex}
+  footer{padding-bottom:84px}
+  .floaters span{opacity:.3}
+  .hero .wrap{grid-template-columns:1fr;gap:36px;padding-top:40px;padding-bottom:88px}
+  .hero .lead{min-height:0}
+  .phone{transform:none}
+  .stats{margin-top:-26px;gap:10px}
+  .stat{padding:14px 8px}.stat b{font-size:1.5rem}.stat span{font-size:.8rem}
+  .tiles{grid-template-columns:repeat(2,1fr);gap:12px}
+  .steps,.levels,.feats{grid-template-columns:1fr}
+  .top nav a:not(.btn){display:none}
+  section{padding:48px 0}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .floaters{display:none}
+}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"هل حلالية جهة إفتاء؟","acceptedAnswer":{"@type":"Answer","text":"لا. حلالية أداة إرشاد، والتصنيف استرشادي مبني على قوائم مكوّنات معلنة. عند الشك راجعي الشركة المصنّعة أو جهة مختصة."}},
+{"@type":"Question","name":"كيف تُصنَّف المنتجات؟","acceptedAnswer":{"@type":"Answer","text":"إلى ثلاثة مستويات: حلال (موثوق)، يحتاج تحقق، غير حلال، وفق منهجية معلنة مبنية على قوائم المكوّنات."}},
+{"@type":"Question","name":"هل أشتري من حلالية مباشرة؟","acceptedAnswer":{"@type":"Answer","text":"لا. البوت يرشّح فقط، والشراء من أمازون مصر، والشحن والإرجاع على أمازون."}},
+{"@type":"Question","name":"هل أدفع شيئاً إضافياً عند الشراء من روابطكم؟","acceptedAnswer":{"@type":"Answer","text":"لا. روابط المنتجات روابط عمولة (#إعلان) بدون أي تكلفة إضافية عليكِ."}},
+{"@type":"Question","name":"هل السعر المعروض نهائي؟","acceptedAnswer":{"@type":"Answer","text":"السعر تقريبي وقد يتغير على أمازون، فراجعيه في صفحة المنتج قبل الشراء."}},
+{"@type":"Question","name":"هل يوجد دعم بشري عبر البوت؟","acceptedAnswer":{"@type":"Answer","text":"لا يوجد دعم بشري عبر البوت."}}
+]}
+</script>
 </head>
 <body>
-<header>
-<div class="wrap">
-<h1>🌸 حلالية</h1>
-<p>منصة الذكاء الاصطناعي التي ترشّح لكِ منتجات حلال من أمازون مصر — بثقة وشفافية</p>
-<a class="cta" href="https://t.me/Halalia_bot">افتحي البوت في تليجرام ←</a>
-</div>
+<div class="prog" id="prog"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><span class="lg" aria-hidden="true">🌸</span> حلالية</a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="#sections">الأقسام</a>
+      <a href="#catalog">الكتالوج</a>
+      <a href="#how">كيف تعمل</a>
+      <a href="#method">المنهجية</a>
+      <a class="btn btn-c sw" href="https://t.me/Halalia_bot">افتحي البوت</a>
+    </nav>
+  </div>
 </header>
 
-<section id="catalog"><div class="wrap">
-<h2>🛍️ كتالوج حلالية الموثّق <span id="cnt" style="font-size:.9rem;color:#5a6b60"></span></h2>
-<div class="searchbar">
-<input id="q" type="search" placeholder="ابحثي: بامبرز، عطر، خلاط، JBL...">
+<main>
+<div class="hero" id="hero">
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker swapme" id="kicker" hidden></span>
+      <h1 class="swapme" id="h1">تسوّقي من أمازون مصر وأنتِ مطمئنة على ما تشترينه</h1>
+      <p class="lead swapme" id="lead">حلالية بوت على تليجرام يفحص مكوّنات المنتجات، ويعرض لكِ الحالة والسعر والتقييم ورابط الشراء في بطاقة واحدة.</p>
+      <div class="actions">
+        <a class="btn btn-ink" href="https://t.me/Halalia_bot">افتحي البوت في تليجرام</a>
+        <a class="btn btn-line" href="#catalog">تصفّحي المنتجات</a>
+      </div>
+      <div class="trust">
+        <span>تصنيف بمنهجية معلنة</span>
+        <span>الشراء والشحن على أمازون</span>
+        <span>بدون تكلفة إضافية عليكِ</span>
+      </div>
+    </div>
+    <div class="phone" aria-label="مثال على محادثة مع البوت">
+      <div class="phone-head">
+        <div class="avatar" aria-hidden="true">🌸</div>
+        <div><b>حلالية</b><small>بوت · مثال توضيحي</small></div>
+      </div>
+      <div class="chat" id="chat" aria-live="polite"></div>
+    </div>
+  </div>
 </div>
-<div class="chips" id="chips">
-<span class="chip active" data-n="">الكل</span>
-<span class="chip" data-n="أطفال">أطفال</span>
-<span class="chip" data-n="إلكترونيات">إلكترونيات</span>
-<span class="chip" data-n="مطبخ">مطبخ</span>
-<span class="chip" data-n="هدايا">هدايا</span>
-<span class="chip" data-n="عناية">عناية</span>
-<span class="chip" data-n="منزل">منزل</span>
+
+<div class="wrap">
+  <div class="stats" id="stats">
+    <div class="stat"><b data-to="0" id="s1">0</b><span>منتجاً مختاراً</span></div>
+    <div class="stat"><b data-to="6">0</b><span>أقسام، لكل قسم لونه</span></div>
+    <div class="stat"><b data-to="3">0</b><span>مستويات لفحص المكوّنات</span></div>
+  </div>
 </div>
-<div class="pgrid" id="grid"></div>
+
+<section id="sections"><div class="wrap">
+  <div class="sec-head">
+    <h2>اختاري قسمكِ</h2>
+    <p>لكل قسم لون يميّزه، فتعرفينه من النظرة الأولى.</p>
+  </div>
+  <div class="tiles" id="tiles"></div>
+</div></section>
+
+<section id="catalog" class="sw"><div class="wrap">
+  <div class="sec-head">
+    <h2 id="catTitle">كتالوج حلالية الموثّق</h2>
+    <p id="catSub">منتجات مختارة من أمازون مصر بتقييم عالٍ ومراجعات حقيقية.</p>
+  </div>
+  <div class="tools">
+    <div class="search">
+      <label class="sr" for="q">ابحثي في الكتالوج</label>
+      <input id="q" type="search" placeholder="ابحثي: بامبرز، عطر، خلاط، JBL..." autocomplete="off">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </div>
+    <label class="sr" for="sort">ترتيب المنتجات</label>
+    <select class="sort" id="sort">
+      <option value="score">الأنسب أولاً</option>
+      <option value="rating">الأعلى تقييماً</option>
+      <option value="low">السعر: من الأقل</option>
+      <option value="high">السعر: من الأعلى</option>
+    </select>
+  </div>
+  <div class="chipbar"><div class="chips" id="chips" role="group" aria-label="تصفية حسب القسم"></div></div>
+  <div class="count" id="cnt" aria-live="polite"></div>
+  <div class="pgrid" id="grid"></div>
+  <p class="ad-note">روابط الشراء روابط عمولة (#إعلان) بدون أي تكلفة إضافية عليكِ. الأسعار تقريبية وقد تتغير على أمازون. المفضلة تُحفظ في هذا المتصفح فقط.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sec-head">
+    <h2>ثلاث خطوات من البحث إلى الشراء</h2>
+    <p>لا حساب ولا تسجيل. تكتبين اسم المنتج ويصلكِ الرد فوراً.</p>
+  </div>
+  <ol class="steps">
+    <li class="t-gifts"><h3>اكتبي ما تبحثين عنه</h3><p>افتحي البوت واكتبي <code>/shop</code> أو اسم أي منتج.</p></li>
+    <li class="t-kids"><h3>راجعي بطاقة المنتج</h3><p>تجدين الحالة والسعر التقريبي والتقييم ورابط أمازون.</p></li>
+    <li class="t-kitchen"><h3>اشتري من أمازون مباشرة</h3><p>اضغطي الرابط وأكملي الطلب هناك. الشحن والإرجاع على أمازون.</p></li>
+  </ol>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><h2>لماذا حلالية؟</h2></div>
+  <div class="feats">
+    <div class="feat t-care"><div class="ic" aria-hidden="true">🔍</div><div><h3>فحص ذكي للمكوّنات</h3><p>نصنّف كل منتج إلى حلال أو يحتاج تحقق أو غير حلال وفق منهجية معلنة.</p></div></div>
+    <div class="feat t-electronics"><div class="ic" aria-hidden="true">⚖️</div><div><h3>مقارنة قبل الشراء</h3><p>قارني بين منتجين بالسعر والتقييم والدرجة التجارية.</p></div></div>
+    <div class="feat t-gifts"><div class="ic" aria-hidden="true">💾</div><div><h3>مفضلة وتنبيهات</h3><p>احفظي منتجاتك وتلقّي تنبيهاً عند انخفاض السعر.</p></div></div>
+    <div class="feat t-home"><div class="ic" aria-hidden="true">🎁</div><div><h3>هدايا لكل مناسبة</h3><p>اقتراحات حسب المناسبة: عروس، عيد الأم، منزل وغيرها.</p></div></div>
+  </div>
+</div></section>
+
+<section class="method sw" id="method"><div class="wrap">
+  <div class="sec-head">
+    <h2>كيف نصنّف المنتجات</h2>
+    <p>ثلاثة مستويات واضحة، مبنية على قوائم المكوّنات المعلنة.</p>
+  </div>
+  <div class="levels">
+    <div class="lvl ok"><span class="dot">🟢 حلال (موثوق)</span><p>المكوّنات معلنة ولا يظهر فيها ما يخالف.</p></div>
+    <div class="lvl mid"><span class="dot">🟡 يحتاج تحقق</span><p>مكوّن غير واضح المصدر. راجعي الشركة المصنّعة قبل الشراء.</p></div>
+    <div class="lvl no"><span class="dot">🔴 غير حلال</span><p>يحتوي على مكوّن محرّم أو مشتق منه.</p></div>
+  </div>
+  <div class="disclaimer"><b>تنبيه:</b> حلالية أداة إرشاد وليست جهة إفتاء. التصنيف استرشادي مبني على قوائم مكوّنات معلنة، وعند الشك راجعي الشركة المصنّعة أو جهة مختصة. البوت يرشّح فقط ولا يبيع مباشرة، ولا يوجد دعم بشري عبره.</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-head"><h2>أسئلة شائعة</h2></div>
+  <div class="faq">
+    <details><summary>هل حلالية جهة إفتاء؟</summary><p>لا. حلالية أداة إرشاد، والتصنيف استرشادي مبني على قوائم مكوّنات معلنة. عند الشك راجعي الشركة المصنّعة أو جهة مختصة.</p></details>
+    <details><summary>كيف تُصنَّف المنتجات؟</summary><p>إلى ثلاثة مستويات: حلال (موثوق)، يحتاج تحقق، غير حلال، وفق منهجية معلنة مبنية على قوائم المكوّنات.</p></details>
+    <details><summary>هل أشتري من حلالية مباشرة؟</summary><p>لا. البوت يرشّح فقط، والشراء من أمازون مصر، والشحن والإرجاع على أمازون.</p></details>
+    <details><summary>هل أدفع شيئاً إضافياً عند الشراء من روابطكم؟</summary><p>لا. روابط المنتجات روابط عمولة (#إعلان) بدون أي تكلفة إضافية عليكِ.</p></details>
+    <details><summary>هل السعر المعروض نهائي؟</summary><p>السعر تقريبي وقد يتغير على أمازون، فراجعيه في صفحة المنتج قبل الشراء.</p></details>
+    <details><summary>هل يوجد دعم بشري عبر البوت؟</summary><p>لا يوجد دعم بشري عبر البوت.</p></details>
+  </div>
 </div></section>
 
 <section><div class="wrap">
-<h2>لماذا حلالية؟</h2>
-<div class="grid">
-<div class="card"><h3>🔍 فحص حلال ذكي</h3>تصنيف المكونات إلى حلال / يحتاج تحقق / غير حلال وفق منهجية معلنة.</div>
-<div class="card"><h3>⚖️ مقارنة عادلة</h3>قارني منتجين بالسعر والتقييم والدرجة التجارية قبل الشراء.</div>
-<div class="card"><h3>💾 مفضلة وتنبيهات</h3>احفظي منتجاتك وتلقّي تنبيهاً عند انخفاض السعر.</div>
-<div class="card"><h3>🎁 هدايا مناسبة</h3>اقتراحات ذكية حسب المناسبة: عروس، عيد الأم، منزل والمزيد.</div>
-</div>
+  <div class="cta-box">
+    <h2>جرّبي حلالية في أول طلب لكِ</h2>
+    <p>اكتبي اسم المنتج في البوت، أو تابعي القناة لتصلكِ العروض يومياً.</p>
+    <div class="actions">
+      <a class="btn btn-ink" href="https://t.me/Halalia_bot">افتحي البوت في تليجرام</a>
+      <a class="btn btn-white" href="https://t.me/halalia_egypt">تابعي قناة العروض اليومية</a>
+    </div>
+  </div>
 </div></section>
-
-<section><div class="wrap">
-<h2>كيف تعمل؟</h2>
-<ol class="steps">
-<li>افتحي البوت واكتبي /shop أو اسم أي منتج.</li>
-<li>يعرض البوت بطاقة المنتج: الحالة، السعر التقريبي، التقييم، ورابط أمازون.</li>
-<li>اضغطي الرابط لتشتري من أمازون مباشرة — الشحن والإرجاع على أمازون.</li>
-</ol>
-</div></section>
-
-<section><div class="wrap">
-<h2>منهجية التصنيف</h2>
-<div class="badges">
-<span class="badge b-halal">🟢 حلال (موثوق)</span>
-<span class="badge b-doubt">🟡 يحتاج تحقق</span>
-<span class="badge b-haram">🔴 غير حلال</span>
-</div>
-<div class="note">⚖️ حلالية أداة إرشاد وليست جهة إفتاء. التصنيف استرشادي مبني على قوائم مكونات معلنة؛ عند الشك راجعي الشركة المصنعة أو جهة مختصة. البوت يرشّح فقط ولا يبيع مباشرة، ولا يوجد دعم بشري عبره. روابط المنتجات روابط عمولة (#إعلان) بدون تكلفة إضافية عليك.</div>
-</div></section>
-
-<section style="text-align:center;padding:10px 20px 44px"><a href="https://t.me/halalia_egypt" style="display:inline-block;background:#0a5c3a;color:#fff;font-weight:700;padding:14px 34px;border-radius:999px;text-decoration:none;font-size:1.05rem">📣 تابع قناة العروض اليومية</a></section>
+</main>
 
 <footer>
-<div class="wrap">© 2026 حلالية — ملكية فكرية حصرية لـ أ. جمال الدين زيدان</div>
+  <div class="wrap">© 2026 حلالية — ملكية فكرية حصرية لـ <b>أ. جمال الدين زيدان</b></div>
 </footer>
 
+<a class="fab" id="fab" href="https://t.me/Halalia_bot"><span aria-hidden="true">🌸</span> افتحي البوت</a>
+
 <script>
-/* ═══ بيانات الكتالوج مضمّنة — لا fetch، لا server، لا 404 ═══ */
 const PRODUCTS = [
 {"product_name":"شنطة ظهر اجلود النسائية جلد صناعي - بني (مع محفظة)","amazon_asin":"B0F12GHJ7Z","sell_price":800,"rating":4.7,"reviews_count":432,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795785455/81xh4UQ4IwL._AC_SX522_AIweblab1392912_T1_.jpg","niche":"هدايا","score":94},
 {"product_name":"مكبر صوت JBL Go 4 بلوتوث مقاوم للماء - أرجواني","amazon_asin":"B0CX5F5QXQ","sell_price":1799,"rating":4.7,"reviews_count":25703,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795786612/71A5FlepakL._AC_SL1500_.jpg","niche":"إلكترونيات","score":94},
@@ -138,7 +449,6 @@ const PRODUCTS = [
 {"product_name":"حفاضات بامبرز بانتس (بنطلون) مقاس 5 - 70 حفاضة (12-18 كجم) بلوشن زيت الزيتون","amazon_asin":"B0976ZF83N","sell_price":449.99,"rating":4.2,"reviews_count":1396,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1796405844/71CjsVEv6hL._AC_SL1500_.jpg","niche":"أطفال","score":84},
 {"product_name":"حفاضات بامبرز بانتس (بنطلون) مقاس 4 - 80 حفاضة بلوشن زيت الزيتون","amazon_asin":"B097713S53","sell_price":449.99,"rating":4.2,"reviews_count":1396,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1796405660/71XkeHepC1L._AC_SY450_AIweblab1392912_T1_.jpg","niche":"أطفال","score":84},
 {"product_name":"كريم بلانكي كيدز لطفح الحفاض - 75 مل - زنك وبابونج وزبدة شيا - خالٍ من العطور","amazon_asin":"B09KM6Q2WQ","sell_price":60.35,"rating":4.3,"reviews_count":371,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1796409280/6181yT1BfGL._AC_SL1500_.jpg","niche":"أطفال","score":86},
-{"product_name":"مرطب بلانكي اليومي للأطفال - 150 مل - ألوفيرا وبابونج وشيا - خالٍ من البارابين","amazon_asin":"B0CFRKPVLL","sell_price":92.00,"rating":4.5,"reviews_count":924,"image_url":"https://m.media-amazon.com/images/I/41FbI-XcfBL._AC_SL1500_.jpg","niche":"أطفال","score":90},
 {"product_name":"حفاضات بامبرز بريميوم إكسترا كير مقاس 6 - 48 حفاضة (16+ كجم) بلوشن الألوفيرا","amazon_asin":"B0976Z2D1G","sell_price":499.99,"rating":4.4,"reviews_count":4275,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795911123/81xwRgyCzWL._AC_SL1500_.jpg","niche":"أطفال","score":88},
 {"product_name":"حامل شاحن أنكر ماج جو لاسلكي للسيارة 15 واط Qi2 + زاوية 360 درجة","amazon_asin":"B0CQZLRYHR","sell_price":865,"rating":4.4,"reviews_count":515,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795953439/61kwgTDleqL._AC_SL1500_.jpg","niche":"إلكترونيات","score":88},
 {"product_name":"مطحنة مولينكس AR110830 كهربائية للتوابل والقهوة والمكسرات - 180 واط - أسود","amazon_asin":"B00K2Y421W","sell_price":1699,"rating":4.4,"reviews_count":1715,"image_url":"https://res.cloudinary.com/uug8uagl/image/upload/v1795956112/71hCdSSRapL._AC_SL1500_.jpg","niche":"مطبخ","score":88},
@@ -164,45 +474,279 @@ const PRODUCTS = [
 ];
 
 const AFF = "?tag=halaliaeg-21";
-let activeNiche = "";
-
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $ = id => document.getElementById(id);
+const fmt = n => Number(n).toLocaleString('en',{maximumFractionDigits:2});
+const thumb = (u,w) => (u||"").replace("/upload/","/upload/w_"+w+",c_limit,q_auto,f_auto/");
+const IMGERR = "if(!this.dataset.f){this.dataset.f=1;this.src=this.dataset.o}else{this.style.visibility='hidden'}";
+const buyUrl = p => `https://www.amazon.eg/dp/${p.amazon_asin}${AFF}`;
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const stars = r => "★".repeat(Math.round(r)) + "☆".repeat(5-Math.round(r));
 function normAr(t){
-  return (t||"").replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه")
-    .replace(/[ىئ]/g,"ي").replace(/ؤ/g,"و")
-    .replace(/[\u064B-\u0652\u0670]/g,"").toLowerCase().trim();
+  return (t||"").replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه").replace(/[ىئ]/g,"ي").replace(/ؤ/g,"و")
+    .replace(/[ً-ْٰ]/g,"").toLowerCase().trim();
 }
 
-function render(){
-  const q = normAr(document.getElementById("q").value);
-  const list = PRODUCTS.filter(p=>{
-    if(activeNiche && (p.niche||"")!==activeNiche) return false;
+/* ═══ الأقسام: لون وإيموجي ونص لكل قسم ═══ */
+const THEMES = {
+  all:{label:"الكل",emoji:"🌸",
+    h1:"تسوّقي من أمازون مصر وأنتِ مطمئنة على ما تشترينه",
+    lead:"حلالية بوت على تليجرام يفحص مكوّنات المنتجات، ويعرض لكِ الحالة والسعر والتقييم ورابط الشراء في بطاقة واحدة.",
+    cat:"كتالوج حلالية الموثّق",sub:"منتجات مختارة من أمازون مصر بتقييم عالٍ ومراجعات حقيقية.",
+    fl:["🌸","🛍️","🧸","🎁","🍳","🎧"],query:"/shop",demoTitle:"أفضل المنتجات"},
+  kids:{niche:"أطفال",label:"أطفال",emoji:"🧸",tile:"حفاضات وعناية وألعاب",
+    h1:"كل ما يحتاجه صغيركِ، بعد فحص المكوّنات",
+    lead:"حفاضات وشامبو وألعاب مختارة بتقييم عالٍ ومراجعات حقيقية، وبطاقة واضحة لكل منتج.",
+    cat:"قسم الأطفال",sub:"حفاضات وعناية وألعاب لصغيركِ.",fl:["🧸","🍼","🎈","🧩","🐥","⭐"],query:"/shop أطفال",demoTitle:"نتائج قسم الأطفال"},
+  electronics:{niche:"إلكترونيات",label:"إلكترونيات",emoji:"🎧",tile:"سماعات وشواحن وساعات",
+    h1:"أجهزة تثقين بها، مرتّبة بتقييمات المشترين",
+    lead:"سماعات وشواحن وساعات ذكية، مع السعر والتقييم ورابط أمازون في بطاقة واحدة.",
+    cat:"قسم الإلكترونيات",sub:"سماعات وشواحن وساعات ذكية.",fl:["🎧","⚡","📱","🔋","⌚","✨"],query:"/shop إلكترونيات",demoTitle:"نتائج قسم الإلكترونيات"},
+  kitchen:{niche:"مطبخ",label:"مطبخ",emoji:"🍳",tile:"خلاطات وغلايات وقلايات",
+    h1:"مطبخكِ يستحق أدوات تعيش طويلاً",
+    lead:"خلاطات وغلايات وقلايات بتقييمات المشترين الحقيقية على أمازون مصر.",
+    cat:"قسم المطبخ",sub:"خلاطات وغلايات وقلايات وأكثر.",fl:["🍳","🥘","🍋","🧁","🥄","🔥"],query:"/shop مطبخ",demoTitle:"نتائج قسم المطبخ"},
+  gifts:{niche:"هدايا",label:"هدايا",emoji:"🎁",tile:"عطور وساعات وحقائب",
+    h1:"هدية تُفرح من تحبين، وتطمئنين عليها",
+    lead:"عطور وساعات وحقائب لكل مناسبة، بسعر وتقييم واضحين قبل الشراء.",
+    cat:"قسم الهدايا",sub:"عطور وساعات وحقائب لكل مناسبة.",fl:["🎁","💐","🎀","💝","🎉","✨"],query:"/shop هدايا",demoTitle:"نتائج قسم الهدايا"},
+  care:{niche:"عناية",label:"عناية",emoji:"🧴",tile:"عناية وجمال",
+    h1:"عنايتكِ بنفسكِ، بمكوّنات معلنة",
+    lead:"منتجات عناية وجمال مختارة، وفي البوت تعرفين حالة مكوّنات كل منتج قبل الشراء.",
+    cat:"قسم العناية",sub:"عناية وجمال بمكوّنات معلنة.",fl:["🧴","🌿","💆‍♀️","🌷","🫧","✨"],query:"/shop عناية",demoTitle:"نتائج قسم العناية"},
+  home:{niche:"منزل",label:"منزل",emoji:"🛏️",tile:"مفروشات ولحف",
+    h1:"بيتكِ أدفأ بمفروشات مريحة",
+    lead:"ملاءات ولحف بتقييمات عالية ومراجعات حقيقية.",
+    cat:"قسم المنزل",sub:"مفروشات ولحف لبيت أدفأ.",fl:["🛏️","🪴","🕯️","🧺","🏡","☀️"],query:"/shop منزل",demoTitle:"نتائج قسم المنزل"},
+  fav:{label:"مفضلتي",emoji:"♥",
+    h1:"منتجاتكِ المفضلة في مكان واحد",
+    lead:"احفظي ما أعجبكِ بالضغط على القلب. تُحفظ المفضلة في هذا المتصفح فقط.",
+    cat:"مفضلتي",sub:"المنتجات التي أضفتِها إلى المفضلة.",fl:["💖","💝","💕","💗","✨","🌸"],query:"/shop",demoTitle:"أفضل المنتجات"}
+};
+const ORDER = ["all","kids","electronics","kitchen","gifts","care","home","fav"];
+const SLUG = {}; Object.keys(THEMES).forEach(k=>{ if(THEMES[k].niche) SLUG[THEMES[k].niche]=k; });
+const themeOf = p => SLUG[p.niche] || "all";
+
+/* المفضلة */
+let favs = new Set();
+try{ favs = new Set(JSON.parse(localStorage.getItem("halalia_favs")||"[]")); }catch(e){}
+function saveFavs(){ try{ localStorage.setItem("halalia_favs", JSON.stringify([...favs])); }catch(e){} }
+
+let slug = "all";
+
+/* ═══ الواجهة ═══ */
+function renderTiles(){
+  $("tiles").innerHTML = ORDER.filter(k=>THEMES[k].niche).map(k=>{
+    const t = THEMES[k], n = PRODUCTS.filter(p=>p.niche===t.niche).length;
+    return `<button type="button" class="tile t-${k}" data-slug="${k}">
+      <span class="te" aria-hidden="true">${t.emoji}</span><b>${t.label}</b><small>${t.tile}</small><span class="tc">${n} منتج</span></button>`;
+  }).join("");
+}
+function renderChips(){
+  $("chips").innerHTML = ORDER.map(k=>{
+    const t = THEMES[k];
+    const c = k==="all" ? PRODUCTS.length : k==="fav" ? favs.size : PRODUCTS.filter(p=>p.niche===t.niche).length;
+    return `<button type="button" class="chip t-${k}" data-slug="${k}" aria-pressed="${k===slug}">${t.emoji} ${t.label}<small>${c}</small></button>`;
+  }).join("");
+}
+
+function currentList(){
+  const q = normAr($("q").value), sort = $("sort").value;
+  let list = PRODUCTS.filter(p=>{
+    if(slug==="fav"){ if(!favs.has(p.amazon_asin)) return false; }
+    else if(slug!=="all" && themeOf(p)!==slug) return false;
     if(!q) return true;
     return normAr(p.product_name).includes(q) || normAr(p.niche||"").includes(q);
   });
-  const g = document.getElementById("grid");
-  if(!list.length){ g.innerHTML='<div class="empty">📭 لا نتائج — جرّبي كلمة أعم.</div>'; return; }
-  g.innerHTML = list.map(p=>`
-    <div class="pcard">
-      ${p.image_url?`<img src="${p.image_url}" alt="" loading="lazy" onerror="this.style.display='none'">`:''}
-      <div class="body">
-        <div class="pname">${p.product_name}</div>
-        <div class="meta">⭐ ${p.rating||'-'} (${(p.reviews_count||0).toLocaleString('en')} مراجعة) · ${p.niche||''}</div>
-        <div class="price">${Number(p.sell_price).toLocaleString('en')} ج.م</div>
-        <a class="buy" href="https://www.amazon.eg/dp/${p.amazon_asin}${AFF}" rel="nofollow sponsored" target="_blank">شراء من أمازون</a>
-      </div>
-    </div>`).join('');
+  return list.slice().sort((a,b)=>{
+    if(sort==="rating") return b.rating-a.rating || b.reviews_count-a.reviews_count;
+    if(sort==="low") return a.sell_price-b.sell_price;
+    if(sort==="high") return b.sell_price-a.sell_price;
+    return b.score-a.score;
+  });
 }
 
-document.getElementById("cnt").textContent = `(${PRODUCTS.length} منتج)`;
-document.getElementById("q").addEventListener("input", render);
-document.getElementById("chips").addEventListener("click", e=>{
-  if(!e.target.classList.contains("chip")) return;
-  document.querySelectorAll(".chip").forEach(c=>c.classList.remove("active"));
-  e.target.classList.add("active");
-  activeNiche = e.target.dataset.n;
-  render();
+function render(animate){
+  const list = currentList();
+  const total = slug==="fav" ? favs.size : slug==="all" ? PRODUCTS.length : PRODUCTS.filter(p=>themeOf(p)===slug).length;
+  $("cnt").textContent = list.length===total ? `${total} منتج` : `${list.length} من ${total} منتج`;
+  const g = $("grid");
+  if(!list.length){
+    const isFav = slug==="fav" && !favs.size;
+    g.innerHTML = `<div class="empty"><b>${isFav?"لم تضيفي شيئاً بعد":"لا توجد نتائج لهذا البحث"}</b>${isFav?"اضغطي القلب على أي منتج لتجديه هنا.":"جرّبي كلمة أعم، أو اختاري قسماً آخر."}<br><button type="button" class="btn btn-c" id="reset">عرض كل المنتجات</button></div>`;
+    $("reset").onclick = ()=>{ $("q").value=""; setTheme("all"); };
+    return;
+  }
+  g.innerHTML = list.map((p,i)=>{
+    const t = themeOf(p), th = THEMES[t], on = favs.has(p.amazon_asin);
+    return `
+    <article class="pcard t-${t}${animate?" enter":""}" style="--i:${Math.min(i,12)}">
+      <div class="pimg">
+        ${p.rating>=4.6?'<span class="ribbon">الأعلى تقييماً</span>':''}
+        <button type="button" class="heart" data-asin="${p.amazon_asin}" aria-pressed="${on}" aria-label="${on?"إزالة من المفضلة":"إضافة إلى المفضلة"}">♥</button>
+        <img src="${esc(thumb(p.image_url,480))}" data-o="${esc(p.image_url||"")}" alt="${esc(p.product_name)}" loading="lazy" width="480" height="480" onerror="${IMGERR}">
+      </div>
+      <div class="pbody">
+        <span class="tag">${th.emoji} ${esc(p.niche||"")}</span>
+        <h3 class="pname">${esc(p.product_name)}</h3>
+        <div class="rate"><span class="stars" aria-hidden="true">${stars(p.rating)}</span><span>${p.rating} (${(p.reviews_count||0).toLocaleString('en')} مراجعة)</span></div>
+        <div class="price">${fmt(p.sell_price)}<small>ج.م</small></div>
+        <a class="buy" href="${buyUrl(p)}" rel="nofollow sponsored noopener" target="_blank">شراء من أمازون</a>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+/* ═══ محادثة البوت المتحركة ═══ */
+let demoTimers = [];
+function runDemo(){
+  demoTimers.forEach(clearTimeout); demoTimers = [];
+  const t = THEMES[slug], chat = $("chat");
+  const items = (slug==="all"||slug==="fav" ? PRODUCTS : PRODUCTS.filter(p=>themeOf(p)===slug))
+    .slice().sort((a,b)=>b.score-a.score || b.rating-a.rating).slice(0,3);
+  const result = `<div style="font-weight:600;margin-bottom:4px">${t.demoTitle}</div>` +
+    items.map((p,k)=>`<div class="mini${k===0?" first":""}" style="--k:${k}"><img src="${esc(thumb(p.image_url,120))}" data-o="${esc(p.image_url)}" alt="" onerror="${IMGERR}"><div><div class="n">${esc(p.product_name)}</div><div class="p">${fmt(p.sell_price)} ج.م</div></div></div>`).join("") +
+    `<div class="note-mini">لكل منتج بطاقة بالحالة والسعر والتقييم ورابط أمازون.</div>`;
+  const qp = t.query.split(" ");
+  chat.innerHTML = `<div class="msg me"><bdi dir="ltr">${qp[0]}</bdi> ${qp.slice(1).join(" ")}</div>`;
+  if(reduce){ chat.insertAdjacentHTML("beforeend",`<div class="msg bot">${result}</div>`); return; }
+  demoTimers.push(setTimeout(()=>chat.insertAdjacentHTML("beforeend",`<div class="msg bot" id="typing"><span class="dots"><i></i><i></i><i></i></span></div>`),350));
+  demoTimers.push(setTimeout(()=>{ const ty=$("typing"); if(ty){ ty.id=""; ty.innerHTML=result; } },1350));
+}
+
+/* ═══ أيقونات عائمة ═══ */
+function buildFloaters(){
+  const box = $("floaters"); box.innerHTML = "";
+  if(reduce) return;
+  const em = THEMES[slug].fl, mob = window.innerWidth<860;
+  for(let i=0;i<(mob?5:11);i++){
+    const s = document.createElement("span");
+    s.textContent = em[i%em.length];
+    const strip = Math.random()<.3;
+    s.style.left = (mob ? Math.random()*92 : (strip ? Math.random()*92 : 2+Math.random()*40)) + "%";
+    s.style.top = (strip ? (Math.random()<.5 ? 3+Math.random()*8 : 78+Math.random()*10) : 8+Math.random()*72) + "%";
+    s.style.fontSize = (26+Math.random()*24) + "px";
+    s.style.setProperty("--d",(6+Math.random()*5)+"s");
+    s.style.setProperty("--dl",(-Math.random()*8)+"s");
+    box.appendChild(s);
+  }
+}
+
+/* ═══ تبديل القسم: يتغيّر كل شيء ═══ */
+function swapText(el, html){
+  if(reduce){ el.innerHTML = html; return; }
+  el.classList.add("out");
+  setTimeout(()=>{ el.innerHTML = html; el.classList.remove("out"); },220);
+}
+function setTheme(next, opts){
+  opts = opts || {};
+  if(!THEMES[next]) next = "all";
+  const changed = next!==slug;
+  slug = next;
+  document.documentElement.className = "t-"+slug;
+  const t = THEMES[slug];
+  $("themeColor").setAttribute("content", getComputedStyle(document.documentElement).getPropertyValue("--c").trim());
+  swapText($("h1"), esc(t.h1));
+  swapText($("lead"), esc(t.lead));
+  const k = $("kicker");
+  if(slug==="all"){ k.hidden = true; }
+  else { k.hidden = false; swapText(k, `${t.emoji} أنتِ الآن في: ${esc(t.cat)}`); }
+  $("catTitle").textContent = (slug==="all" ? "" : t.emoji+" ") + t.cat;
+  $("catSub").textContent = t.sub;
+  if(changed){ buildFloaters(); runDemo(); }
+  renderChips();
+  render(changed);
+  if(opts.url){
+    history.replaceState(null,"", slug==="all" ? location.pathname+location.search : "#"+slug);
+  }
+  if(opts.scroll){
+    $("catalog").scrollIntoView({behavior: reduce?"auto":"smooth", block:"start"});
+  }
+}
+
+/* ═══ أحداث ═══ */
+$("tiles").addEventListener("click", e=>{
+  const b = e.target.closest(".tile"); if(!b) return;
+  setTheme(b.dataset.slug, {url:true, scroll:true});
 });
-render();
+$("chips").addEventListener("click", e=>{
+  const b = e.target.closest(".chip"); if(!b) return;
+  setTheme(b.dataset.slug, {url:true});
+});
+$("q").addEventListener("input", ()=>render(false));
+$("sort").addEventListener("change", ()=>render(true));
+window.addEventListener("hashchange", ()=>{
+  const h = location.hash.replace("#","");
+  if(THEMES[h]) setTheme(h); else if(!h) setTheme("all");
+});
+
+$("grid").addEventListener("click", e=>{
+  const h = e.target.closest(".heart"); if(!h) return;
+  const a = h.dataset.asin;
+  const on = !favs.has(a);
+  on ? favs.add(a) : favs.delete(a);
+  saveFavs();
+  h.setAttribute("aria-pressed", on);
+  h.setAttribute("aria-label", on ? "إزالة من المفضلة" : "إضافة إلى المفضلة");
+  if(on && !reduce){
+    const box = h.parentElement;
+    for(let i=0;i<7;i++){
+      const s = document.createElement("span");
+      s.className = "bit"; s.textContent = "♥";
+      s.style.left = (h.offsetLeft+14)+"px"; s.style.top = (h.offsetTop+12)+"px";
+      s.style.setProperty("--dx",(Math.random()*90-45)+"px");
+      s.style.setProperty("--dy",(-30-Math.random()*50)+"px");
+      box.appendChild(s);
+      setTimeout(()=>s.remove(),850);
+    }
+  }
+  renderChips();
+  if(slug==="fav" && !on){ render(false); }
+  else { $("cnt").textContent = $("cnt").textContent; }
+});
+
+/* شريط التقدم */
+let ticking = false;
+function onScroll(){
+  if(ticking) return; ticking = true;
+  requestAnimationFrame(()=>{
+    const h = document.documentElement;
+    const p = h.scrollTop / Math.max(1,(h.scrollHeight - h.clientHeight));
+    $("prog").style.transform = `scaleX(${Math.min(1,Math.max(0,p))})`;
+    $("fab").classList.toggle("show", h.scrollTop > 520);
+    ticking = false;
+  });
+}
+window.addEventListener("scroll", onScroll, {passive:true});
+
+/* عدّاد الأرقام */
+function countUp(){
+  const els = document.querySelectorAll("#stats b");
+  els[0].dataset.to = PRODUCTS.length;
+  const run = el=>{
+    const to = +el.dataset.to;
+    if(reduce){ el.textContent = to; return; }
+    const t0 = performance.now(), dur = 1200;
+    const step = now=>{
+      const k = Math.min(1,(now-t0)/dur), e = 1-Math.pow(1-k,3);
+      el.textContent = Math.round(to*e);
+      if(k<1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  if(!("IntersectionObserver" in window)){ els.forEach(run); return; }
+  const io = new IntersectionObserver(es=>{
+    es.forEach(en=>{ if(en.isIntersecting){ els.forEach(run); io.disconnect(); } });
+  },{threshold:.4});
+  io.observe($("stats"));
+}
+
+/* ═══ تشغيل ═══ */
+renderTiles();
+const start = location.hash.replace("#","");
+setTheme(THEMES[start] ? start : "all");
+if(slug==="all"){ buildFloaters(); runDemo(); }
+countUp();
 </script>
 </body>
 </html>
