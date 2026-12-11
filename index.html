@@ -267,6 +267,9 @@ footer b{color:#fff}
 .pimg img{max-height:100%!important;width:100%!important;object-fit:contain!important}
 .pbody{width:100%!important}
 .buy{position:relative!important;z-index:5!important}
+.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
+.social a{color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:7px 18px;border:1.5px solid rgba(255,255,255,.45);border-radius:999px;transition:background-color .25s,border-color .25s}
+.social a:hover{background:rgba(255,255,255,.16);border-color:#fff}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -418,13 +421,21 @@ footer b{color:#fff}
     <div class="actions">
       <a class="btn btn-ink" href="https://t.me/Halalia_bot">افتحي البوت في تليجرام</a>
       <a class="btn btn-white" href="https://t.me/halalia_egypt">تابعي قناة العروض اليومية</a>
+      <a class="btn btn-line" data-fb href="https://www.facebook.com/" target="_blank" rel="noopener">تابعينا على فيسبوك</a>
     </div>
   </div>
 </div></section>
 </main>
 
 <footer>
-  <div class="wrap">© 2026 حلالية — ملكية فكرية حصرية لـ <b>أ. جمال الدين زيدان</b></div>
+  <div class="wrap">
+    <div class="social">
+      <a href="https://t.me/Halalia_bot" target="_blank" rel="noopener">🤖 البوت</a>
+      <a href="https://t.me/halalia_egypt" target="_blank" rel="noopener">📣 القناة</a>
+      <a data-fb href="https://www.facebook.com/" target="_blank" rel="noopener">📘 فيسبوك</a>
+    </div>
+    © 2026 حلالية — ملكية فكرية حصرية لـ <b>أ. جمال الدين زيدان</b>
+  </div>
 </footer>
 
 <a class="fab" id="fab" href="https://t.me/Halalia_bot"><span aria-hidden="true">🌸</span> افتحي البوت</a>
@@ -482,6 +493,7 @@ const PRODUCTS = [
 ];
 
 const AFF = "?tag=halaliaeg-21";
+const FB_PAGE = "https://www.facebook.com/profile.php?id=61597040099505"; /* ← الصق عنوان صفحتك هنا مرة واحدة */
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = id => document.getElementById(id);
 const fmt = n => Number(n).toLocaleString('en',{maximumFractionDigits:2});
@@ -766,6 +778,7 @@ renderTiles();
 const start = location.hash.replace("#","");
 setTheme(THEMES[start] ? start : "all");
 if(slug==="all"){ buildFloaters(); runDemo(); }
+document.querySelectorAll("[data-fb]").forEach(a=>a.href=FB_PAGE);
 countUp();
 </script>
 </body>
