@@ -260,6 +260,13 @@ footer b{color:#fff}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .floaters{display:none}
 }
+
+/* === repair overrides (last wins) === */
+.pcard{flex-direction:column!important}
+.pimg{height:190px!important;overflow:hidden!important}
+.pimg img{max-height:100%!important;width:100%!important;object-fit:contain!important}
+.pbody{width:100%!important}
+.buy{position:relative!important;z-index:5!important}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
