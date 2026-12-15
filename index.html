@@ -631,6 +631,9 @@ function currentList(){
 }
 
 function halalBadge(p){
+  const bt = p.badge_type || p.halal_status;
+  if(bt==="safety") return '<span class="tag" style="background:var(--ok-bg);color:var(--ok-fg)">🛡️ آمن • مطابق للمواصفات</span>';
+  if(bt==="ingredients") return '<span class="tag" style="background:var(--ok-bg);color:var(--ok-fg)">🧪 آمن • مكوّنات مفحوصة</span>';
   if(p.halal_status==="halal") return '<span class="tag" style="background:var(--ok-bg);color:var(--ok-fg)">🟢 حلال موثّق</span>';
   if(p.halal_status==="doubtful") return '<span class="tag" style="background:var(--warn-bg);color:var(--warn-fg)">🟡 يحتاج تحقق</span>';
   return '';
