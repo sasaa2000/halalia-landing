@@ -1,47 +1,783 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>حلالية | دليلك الذكي لأفضل منتجات الجمال</title>
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background: #f9f9f9; color: #333; text-align: center; }
-        .hero { background: #1a2a3a; color: white; padding: 60px 20px; }
-        .hero h1 { font-size: 2.5em; margin-bottom: 10px; color: #f1c40f; }
-        .hero p { font-size: 1.2em; opacity: 0.9; max-width: 600px; margin: 0 auto; }
-        .cta-button { display: inline-block; background: #e74c3c; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-size: 1.2em; margin-top: 20px; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
-        .features { padding: 50px 20px; }
-        .feature-item { margin: 20px auto; max-width: 600px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
-        .feature-item h3 { color: #2c3e50; }
-        .trust { background: #ecf0f1; padding: 40px 20px; font-style: italic; color: #555; border-top: 2px solid #f1c40f; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حلالية — اعرفي هل المنتج حلال وجيّد قبل أن تدفعي</title>
+<meta name="description" content="حلالية بوت ذكي على تليجرام للنساء: يفحص حلال وحرام المنتجات، ويقرأ المراجعات السلبية ليحذّرك من العيوب، ولا يرشّح من أمازون مصر إلا ما حصل على 4 نجوم فأكثر وأكثر من 200 مراجعة.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="حلالية — تسوّقي حلال بثقة">
+<meta property="og:description" content="اعرفي هل المنتج حلال وجيّد قبل أن تدفعي ثمنه. فحص حلال وحرام وفلتر جودة صارم.">
+<meta property="og:image" content="https://res.cloudinary.com/uug8uagl/image/upload/v1795785455/81xh4UQ4IwL._AC_SX522_AIweblab1392912_T1_.jpg">
+<meta name="theme-color" content="#06382A">
+<link rel="canonical" href="https://sasaa2000.github.io/halalia-landing/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌸%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"ما معايير اختيار المنتجات؟","acceptedAnswer":{"@type":"Answer","text":"لا نعرض إلا ما حصل على تقييم 4 نجوم فأكثر وأكثر من 200 مراجعة، ثم يفحص البوت حلال وحرام المنتج ويقرأ مراجعاته السلبية ليحذّرك من عيوبه."}},
+{"@type":"Question","name":"هل حلالية جهة إفتاء؟","acceptedAnswer":{"@type":"Answer","text":"لا. حلالية أداة إرشاد، والتصنيف استرشادي مبني على قوائم مكوّنات معلنة. عند الشك راجعي الشركة المصنّعة أو جهة مختصة."}},
+{"@type":"Question","name":"هل أشتري من حلالية مباشرة؟","acceptedAnswer":{"@type":"Answer","text":"لا. البوت يرشّح فقط، والشراء من أمازون مصر، والشحن والإرجاع على أمازون."}},
+{"@type":"Question","name":"هل أدفع شيئاً إضافياً عند الشراء من روابطكم؟","acceptedAnswer":{"@type":"Answer","text":"لا. روابط المنتجات روابط عمولة (#إعلان) بدون أي تكلفة إضافية عليكِ."}},
+{"@type":"Question","name":"هل السعر المعروض نهائي؟","acceptedAnswer":{"@type":"Answer","text":"السعر تقريبي وقد يتغير على أمازون، فراجعيه في صفحة المنتج قبل الشراء."}},
+{"@type":"Question","name":"هل يوجد دعم بشري عبر البوت؟","acceptedAnswer":{"@type":"Answer","text":"لا يوجد دعم بشري عبر البوت."}}
+]}
+</script>
+<style>
+:root{
+  --paper:#FFF9F1;--paper-a:rgba(255,249,241,.92);
+  --ink:#2B1B22;--muted:#6E5B62;--line:#F0E1D5;
+  --gr:#0B6B52;--gr-n:#06382A;
+  --rose:#F7D4DE;--rose-s:#FEF0F4;--rose-d:#A3315F;
+  --g1:#FBE9A6;--g2:#EDBF45;--g3:#C99312;--gdark:#7A5600;--gink:#2B1D00;
+  --gold:linear-gradient(135deg,var(--g1) 0%,var(--g2) 45%,var(--g3) 100%);
+  --display:"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+}
+/* ألوان أقسام المتجر */
+.t-all{--c:#E9B93A;--c-rgb:233,185,58;--c-soft:#FFF4D6;--c-deep:#0B6B52;--on:#2B1D00}
+.t-care{--c:#4CCDBB;--c-rgb:76,205,187;--c-soft:#DDF7F3;--c-deep:#0C7468;--on:#032B26}
+.t-kids{--c:#4DB0F2;--c-rgb:77,176,242;--c-soft:#E1F1FD;--c-deep:#134F8C;--on:#04233D}
+.t-gifts{--c:#F07AAE;--c-rgb:240,122,174;--c-soft:#FDE4EF;--c-deep:#A3265F;--on:#3A0020}
+.t-kitchen{--c:#FF8F73;--c-rgb:255,143,115;--c-soft:#FFE9E2;--c-deep:#B03F22;--on:#3D1004}
+.t-home{--c:#A9C75A;--c-rgb:169,199,90;--c-soft:#EFF5DC;--c-deep:#4F6B1B;--on:#1F2B05}
+.t-electronics{--c:#9A86F2;--c-rgb:154,134,242;--c-soft:#ECE8FF;--c-deep:#5238B8;--on:#1B0F4A}
+.t-fav{--c:#F0647F;--c-rgb:240,100,127;--c-soft:#FFE3E8;--c-deep:#A81C42;--on:#3A0010}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.9;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gr);outline-offset:3px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+section{padding:76px 0}
+.sec-head{max-width:660px;margin:0 auto 38px;text-align:center}
+.sec-head h2{text-wrap:balance;font-family:var(--display);font-weight:700;color:var(--gr);font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.5;margin-bottom:8px}
+.sec-head h2::after{content:"";display:block;width:72px;height:4px;border-radius:4px;background:var(--gold);margin:12px auto 0}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--display);font-weight:600;text-decoration:none;border-radius:999px;padding:15px 32px;font-size:1.05rem;border:0;cursor:pointer;position:relative;overflow:hidden;transition:transform .15s,box-shadow .3s,background-color .3s}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn-main{background:var(--gr-n);color:var(--g1);box-shadow:0 12px 26px -10px rgba(6,56,42,.8),0 0 0 3px var(--paper),0 0 0 5px var(--g2)}
+.btn-main:hover{box-shadow:0 16px 30px -10px rgba(6,56,42,.9),0 0 0 3px var(--paper),0 0 0 5px var(--g2)}
+.btn-main::after,.buy::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);transform:translateX(-130%);animation:glint 4.8s ease-in-out infinite;pointer-events:none}
+.btn-gold,.buy{background:var(--gold);color:var(--gink)}
+.btn-gold:hover,.buy:hover{box-shadow:0 10px 24px -8px rgba(201,147,18,.9);transform:translateY(-1px)}
+.btn-line{background:transparent;color:var(--gr-n);border:2px solid var(--gr-n)}
+.btn-line:hover{background:rgba(255,255,255,.7)}
+.btn-big{padding:18px 40px;font-size:1.15rem}
+.micro{margin-top:10px;font-size:.88rem;color:var(--muted)}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:var(--paper-a);backdrop-filter:blur(12px);border-bottom:2px solid transparent;border-image:var(--gold) 1}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{font-family:var(--display);font-weight:700;font-size:1.4rem;color:var(--gr);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .lg{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(237,191,69,.28);animation:sway 3.2s ease-in-out infinite}
+.top nav{display:flex;align-items:center;gap:22px}
+.top nav a:not(.btn){text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem}
+.top nav a:not(.btn):hover{color:var(--gr)}
+.top .btn{padding:9px 20px;font-size:.92rem;box-shadow:none}
+.prog{position:fixed;top:0;right:0;left:0;height:4px;z-index:50;background:var(--gold);transform-origin:right;transform:scaleX(0)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 76px;background:radial-gradient(circle at 88% 12%,rgba(247,212,222,.9),transparent 42%),radial-gradient(circle at 8% 90%,rgba(237,191,69,.28),transparent 45%),var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center}
+.hero-grid>.copy>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
+.hero-grid>.copy>*:nth-child(2){animation-delay:.08s}
+.hero-grid>.copy>*:nth-child(3){animation-delay:.16s}
+.hero-grid>.copy>*:nth-child(4){animation-delay:.24s}
+.hero-grid>.copy>*:nth-child(5){animation-delay:.32s}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--g2);color:var(--rose-d);font-weight:600;padding:5px 18px;border-radius:999px;margin-bottom:18px;font-size:.95rem}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.05rem,4.4vw,3.2rem);line-height:1.5;text-wrap:balance;color:var(--gr-n);margin-bottom:16px}
+.hero .lead{font-size:1.15rem;color:#4A3A41;max-width:34em;margin-bottom:26px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.ticks{list-style:none;margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 20px;color:#4A3A41;font-size:.93rem;font-weight:500}
+.ticks li::before{content:"✓";margin-left:8px;font-weight:700;color:var(--gdark)}
+
+/* stage: arch + phone */
+.stage{position:relative;max-width:380px;margin-inline:auto;width:100%;padding:34px 0 20px}
+.stage::before{content:"";position:absolute;inset:0 6% 0;border-radius:999px 999px 36px 36px;background:linear-gradient(165deg,#FBD9E3 0%,#FFE9AE 100%);border:3px solid var(--g2);box-shadow:0 30px 60px -24px rgba(122,86,0,.5)}
+.phone{position:relative;background:#fff;border-radius:30px;padding:14px;margin:0 10px;box-shadow:0 24px 50px -16px rgba(43,27,34,.45);transform:rotate(-2deg);animation:rise .9s .25s cubic-bezier(.2,.7,.2,1) backwards;color:#1F1A12}
+.phone-head{display:flex;align-items:center;gap:10px;padding:6px 6px 12px;border-bottom:1px solid #F1E7DB}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font-size:1.2rem}
+.phone-head b{font-family:var(--display);font-size:.98rem;display:block;line-height:1.3}
+.phone-head small{color:#6B6153;font-size:.78rem}
+.chat{padding:12px 2px 2px;display:flex;flex-direction:column;gap:10px;min-height:300px}
+.msg{padding:9px 14px;border-radius:18px;font-size:.9rem;line-height:1.7;animation:pop .35s backwards}
+.msg.me{background:var(--gr);color:#fff;align-self:flex-start;border-end-start-radius:4px}
+.msg.bot{background:var(--rose-s);align-self:stretch;border-end-end-radius:4px}
+.dots{display:inline-flex;gap:5px;align-items:center;height:22px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--g3);animation:bounce 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+.bcard{display:grid;grid-template-columns:58px 1fr;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:8px;margin:6px 0;animation:pop .4s backwards}
+.bcard img{width:58px;height:58px;object-fit:contain;border-radius:10px;border:1px solid #F1E7DB;background:#fff}
+.bcard .n{font-size:.8rem;line-height:1.5;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bcard .r{font-size:.78rem;color:#6B6153}
+.bcard .r b{color:#C98A00}
+.bcard .p{font-family:var(--display);font-weight:700;color:var(--gr);font-size:.92rem}
+.chk{font-size:.8rem;color:#3d3238;padding-right:2px;animation:pop .4s backwards}
+.chk:nth-of-type(2){animation-delay:.2s}.chk:nth-of-type(3){animation-delay:.4s}
+.fchip{position:absolute;background:#fff;border:2px solid var(--g2);border-radius:999px;padding:5px 14px;font-size:.8rem;font-weight:600;color:var(--gr-n);box-shadow:0 10px 22px -10px rgba(43,27,34,.45);animation:floaty 5s ease-in-out infinite alternate;white-space:nowrap;z-index:2}
+.fchip.a{top:6px;left:-14px}
+.fchip.b{top:-6px;right:-4px;animation-delay:-2s}
+.fchip.c{bottom:0;right:4px;animation-delay:-3.5s}
+
+/* marquee */
+.band{background:var(--gold);color:var(--gink);overflow:hidden;border-block:1px solid rgba(122,86,0,.4)}
+.mq{display:flex;width:max-content;animation:mq var(--mqd,90s) linear infinite}
+.band:hover .mq,.band:focus-within .mq{animation-play-state:paused}
+.mq a{display:flex;align-items:center;gap:10px;padding:9px 24px;text-decoration:none;color:inherit;white-space:nowrap;border-right:1px solid rgba(122,86,0,.28)}
+.mq a:hover .mn{text-decoration:underline}
+.mq img{width:44px;height:44px;border-radius:50%;object-fit:contain;background:#fff;flex:none;border:2px solid rgba(255,255,255,.7)}
+.mq .mn{max-width:190px;overflow:hidden;text-overflow:ellipsis;font-weight:600;font-size:.88rem}
+.mq .mp{font-family:var(--display);font-weight:700;font-size:.9rem}
+
+/* proof stats */
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.pf{background:#fff;border-radius:22px;padding:18px 12px;text-align:center;border:1px solid var(--line);border-top:5px solid var(--g2);box-shadow:0 14px 28px -18px rgba(60,40,0,.4)}
+.pf b{display:block;font-family:var(--display);font-size:2rem;line-height:1.3;color:var(--gr)}
+.pf span{color:var(--muted);font-size:.9rem}
+
+/* pain */
+.pain{background:var(--rose-s)}
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pn{background:#fff;border-radius:26px;padding:26px 22px;border:2px solid var(--rose)}
+.pn .e{font-size:2rem;display:block;margin-bottom:6px}
+.pn h3{font-family:var(--display);color:var(--rose-d);font-size:1.1rem;margin-bottom:4px}
+.pn p{color:var(--muted);font-size:.96rem}
+.solve{max-width:720px;margin:34px auto 0;text-align:center;font-family:var(--display);font-size:1.25rem;color:var(--gr-n);font-weight:600;line-height:1.8}
+.solve span{display:inline-block;background:var(--gold);padding:0 14px;border-radius:12px;color:var(--gink)}
+
+/* steps */
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps li{counter-increment:s;padding:28px 24px;border-radius:28px 28px 28px 28px;background:#fff;border:2px solid var(--line);position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50% 50% 50% 8px;background:var(--gold);color:var(--gink);font-family:var(--display);font-weight:700;margin-bottom:12px;font-size:1.15rem}
+.steps h3{font-family:var(--display);font-size:1.1rem;color:var(--gr);margin-bottom:4px}
+.steps p{color:var(--muted);font-size:.96rem}
+.steps code{background:var(--rose-s);color:var(--rose-d);padding:1px 8px;border-radius:8px;font-size:.9em;direction:ltr;unicode-bidi:embed}
+.after{text-align:center;margin-top:34px}
+
+/* shop */
+.shop{background-color:var(--c-soft);transition:background-color .5s;box-shadow:inset 0 4px 0 var(--g2)}
+.shop .sec-head h2{color:var(--c-deep);transition:color .5s}
+.qnote{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;margin:-14px auto 22px;font-weight:600;color:var(--c-deep);font-size:.92rem}
+.qnote span::before{content:"✓";margin-left:7px;color:var(--gdark);font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:26px}
+.tile{background:#fff;border:2px solid transparent;border-radius:24px;padding:14px 8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .25s cubic-bezier(.3,1.6,.5,1),border-color .25s,box-shadow .25s}
+.tile:hover{transform:translateY(-5px);border-color:var(--g2);box-shadow:0 14px 24px -14px var(--c)}
+.tile .te{width:54px;height:54px;border-radius:18px;background:var(--c);display:grid;place-items:center;font-size:1.7rem;margin-bottom:4px;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--g2)}
+.tile b{font-family:var(--display);color:var(--c-deep);font-size:.98rem}
+.tile small{color:var(--muted);font-size:.8rem}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.search{flex:1;min-width:240px;position:relative}
+.search input{width:100%;padding:14px 50px 14px 16px;border:2px solid transparent;border-radius:999px;font:inherit;background:#fff;color:var(--ink);box-shadow:0 4px 14px -8px rgba(60,40,0,.3)}
+.search input:focus{outline:none;border-color:var(--g2);box-shadow:0 0 0 4px rgba(237,191,69,.3)}
+.search svg{position:absolute;right:18px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--c-deep)}
+select.sort{padding:14px 18px;border:2px solid transparent;border-radius:999px;font:inherit;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 4px 14px -8px rgba(60,40,0,.3)}
+.chipbar{position:sticky;top:68px;z-index:10;padding:10px 20px;margin:0 -20px 8px;background:linear-gradient(var(--c-soft) 70%,transparent);transition:background .5s}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-weight:600;padding:8px 18px;border-radius:999px;border:2px solid var(--c);background:#fff;color:var(--c-deep);cursor:pointer;transition:transform .2s cubic-bezier(.3,1.6,.5,1),background-color .25s,color .25s;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.chip:hover{transform:translateY(-2px)}
+.chip small{font-weight:500;opacity:.75}
+.chip[aria-pressed="true"]{background:var(--c);color:var(--on);transform:scale(1.05);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--g2)}
+.count{color:var(--c-deep);font-weight:500;font-size:.92rem;margin:8px 2px 16px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.pcard{background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;position:relative;border:1px solid var(--line);border-top:6px solid var(--c);box-shadow:0 8px 22px -14px rgba(60,40,0,.4);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 24px 36px -16px rgba(201,147,18,.65)}
+.pcard.enter{animation:pop .5s backwards;animation-delay:calc(var(--i)*40ms)}
+.pcard.top{border:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--ang),var(--g3),var(--g1),var(--g2),var(--c),var(--g1),var(--g3)) border-box;animation:spin 5s linear infinite}
+.pcard.top.enter{animation:pop .5s backwards,spin 5s linear infinite;animation-delay:calc(var(--i)*40ms),0s}
+.pimg{height:190px;display:grid;place-items:center;padding:16px;position:relative;background:linear-gradient(var(--c-soft),#fff 80%)}
+.pimg img{max-height:100%;width:100%;object-fit:contain;transition:transform .35s}
+.pcard:hover .pimg img{transform:scale(1.08)}
+.ribbon{position:absolute;top:12px;right:0;background:var(--gold);color:var(--gink);font-size:.74rem;font-weight:700;padding:2px 12px 2px 14px;border-start-start-radius:999px;border-end-start-radius:999px;z-index:3}
+.heart{position:absolute;top:8px;left:10px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#CFC6B4;font-size:1.3rem;cursor:pointer;box-shadow:0 3px 10px rgba(60,40,0,.2);transition:transform .2s cubic-bezier(.3,1.8,.5,1),color .2s;z-index:3;display:grid;place-items:center;line-height:1}
+.heart:hover{transform:scale(1.15)}
+.heart[aria-pressed="true"]{color:#FF3D6A;animation:beat .4s}
+.bit{position:absolute;pointer-events:none;font-size:1rem;animation:burst .9s ease-out forwards;z-index:4}
+.pbody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{align-self:flex-start;background:var(--c-soft);color:var(--c-deep);font-size:.76rem;font-weight:600;padding:1px 12px;border-radius:999px}
+.tag.him{background:#FFF1CF;color:#7A5600}
+.pname{font-size:.94rem;font-weight:600;line-height:1.65;min-height:3.3em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rate{display:flex;align-items:center;gap:8px;font-size:.84rem;color:var(--muted)}
+.stars{color:#E3A400;letter-spacing:1px;font-size:.95rem}
+.price{font-family:var(--display);font-weight:700;font-size:1.3rem;color:var(--c-deep);margin-top:auto}
+.price small{font-size:.75rem;font-weight:500;color:var(--muted);margin-inline-start:4px}
+.buy{display:block;text-align:center;text-decoration:none;font-family:var(--display);font-weight:700;padding:11px;border-radius:999px;font-size:.95rem;position:relative;overflow:hidden;transition:box-shadow .3s,transform .15s}
+.empty{grid-column:1/-1;text-align:center;padding:48px 20px;background:#fff;border-radius:24px;color:var(--muted)}
+.empty b{display:block;color:var(--c-deep);font-family:var(--display);font-size:1.15rem;margin-bottom:6px}
+.empty button{margin-top:14px}
+.ad-note{margin-top:26px;font-size:.86rem;color:var(--c-deep);text-align:center}
+
+/* method */
+.method{background:var(--gr-n);color:#fff}
+.method .sec-head h2{color:var(--g1)}
+.method .sec-head p{color:rgba(255,255,255,.86)}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:0 auto}
+.lvl{border-radius:24px;padding:22px;background:#fff;color:var(--ink);border-top:5px solid var(--g2)}
+.lvl .dot{display:inline-flex;gap:8px;font-family:var(--display);font-weight:600;padding:4px 14px;border-radius:999px;font-size:.92rem;margin-bottom:8px}
+.lvl.ok .dot{background:#dff5e8;color:#0d6a40}
+.lvl.mid .dot{background:#fff1cf;color:#8a5a00}
+.lvl.no .dot{background:#fde1df;color:#a0261f}
+.lvl p{font-size:.93rem;color:var(--muted)}
+.disclaimer{max-width:900px;margin:24px auto 0;padding:20px 24px;border:2px dashed var(--g2);border-radius:22px;color:rgba(255,255,255,.94);font-size:.95rem}
+.disclaimer b{color:var(--g1)}
+.trustq{max-width:780px;margin:44px auto 0;padding:30px 28px;text-align:center;border-radius:28px;background:#fff;border:2px solid var(--g2);position:relative;color:var(--gr)}
+.trustq::before{content:"✦";position:absolute;top:-17px;left:50%;transform:translateX(-50%);width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--gink);display:grid;place-items:center;font-size:1rem}
+.trustq blockquote{font-family:var(--display);font-size:1.12rem;line-height:1.9;font-weight:500}
+
+/* faq */
+.faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
+.faq details{background:#fff;border-radius:20px;padding:0 20px;border:2px solid var(--line);transition:border-color .25s}
+.faq details[open]{border-color:var(--g2)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-family:var(--display);font-weight:600;color:var(--gr);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--gink);display:grid;place-items:center;font-size:1.2rem;line-height:1;font-weight:700;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 18px;color:var(--ink)}
+
+/* final cta */
+.final{padding-top:20px}
+.cta-box{border-radius:40px;padding:60px 24px;text-align:center;position:relative;overflow:hidden;background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.7),transparent 40%),linear-gradient(150deg,#FBD9E3,#FFE9AE)}
+.cta-box::before,.cta-box::after{content:"✦";position:absolute;color:var(--g3);opacity:.5;font-size:2.2rem;animation:floaty 5s ease-in-out infinite alternate}
+.cta-box::before{top:22px;right:8%}.cta-box::after{bottom:22px;left:8%;animation-delay:-2.5s}
+.cta-box h2{font-family:var(--display);color:var(--gr-n);font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.5;margin-bottom:10px;position:relative}
+.cta-box p{color:#4A3A41;margin-bottom:26px;position:relative}
+.cta-box .cta-row{justify-content:center;position:relative}
+.cta-box .micro{position:relative}
+
+footer{background:var(--gr-n);color:rgba(255,255,255,.88);padding:34px 0;font-size:.92rem;text-align:center}
+footer b{color:var(--g1)}
+footer a{color:var(--g1)}
+footer p+p{margin-top:6px;font-size:.84rem;opacity:.85}
+
+/* mobile dock */
+.dock{display:none;position:fixed;bottom:0;right:0;left:0;z-index:40;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--paper-a);backdrop-filter:blur(12px);border-top:2px solid var(--g2);transform:translateY(110%);transition:transform .35s cubic-bezier(.3,1.2,.5,1)}
+.dock.show{transform:none}
+.dock .btn{flex:1;padding:12px 10px;font-size:.98rem;box-shadow:none}
+.dock .btn-main{flex:1.4}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rd,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes floaty{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-12px) rotate(3deg)}}
+@keyframes sway{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(10deg) scale(1.08)}}
+@keyframes bounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+@keyframes beat{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.4)}}
+@keyframes glint{0%,55%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes spin{to{--ang:360deg}}
+
+@media(max-width:900px){
+  section{padding:54px 0}
+  .hero{padding:34px 0 52px}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .proof{grid-template-columns:repeat(2,1fr)}
+  .pains,.steps,.levels{grid-template-columns:1fr}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  .top nav a:not(.btn){display:none}
+  .dock{display:flex}
+  footer{padding-bottom:96px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .fchip.a{left:0}.fchip.b{right:0}
+  .btn-big{padding:16px 30px}
+  .cta-row .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .band{overflow-x:auto}
+}
+</style>
 </head>
 <body>
-    <section class="hero">
-        <h1>حلالية 🌟</h1>
-        <p>بوتك الذكي لاكتشاف أفضل منتجات الجمال والعناية.. بلا خداع ولا ضجيج.</p>
-        <a href="https://t.me/Ecom_Arabic_AI_BOT" class="cta-button">جرب البوت الآن على تليجرام</a>
-        <p style="margin-top:14px">
-        <a href="products.html" style="color:#f1c40f;text-decoration:none;font-weight:bold">تصفحي المنتجات المختارة</a>
-        &nbsp;•&nbsp;
-        <a href="https://t.me/halalia_egypt" style="color:#f1c40f;text-decoration:none;font-weight:bold">قناة حلالية</a>
-        </p>
-    </section>
+<div class="prog" id="prog"></div>
 
-    <section class="features">
-        <h2>لماذا حلالية؟</h2>
-        <div class="feature-item">
-            <h3>🔍 فلتر جودة صارم</h3>
-            <p>لا نعرض إلا ما حصل على تقييم 4 نجوم فأكثر، وأكثر من 200 مراجعة إيجابية.</p>
-        </div>
-        <div class="feature-item">
-            <h3>🤖 ذكاء اصطناعي يحلل العيوب</h3>
-            <p>بوتنا يقرأ المراجعات السلبية ليحذرك من المنتجات التي لا تستحق أموالك.</p>
-        </div>
-    </section>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><span class="lg" aria-hidden="true">🌸</span> حلالية</a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="#how">كيف تعمل</a>
+      <a href="#shop">المنتجات</a>
+      <a href="#method">المنهجية</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a class="btn btn-main" href="https://t.me/Ecom_Arabic_AI_BOT" data-ev="cta_nav_bot">افتحي البوت</a>
+    </nav>
+  </div>
+</header>
 
-    <section class="trust">
-        <p>"مشروع مبني على الشفافية والخبرة.. بإشراف وتحليل جمال الدين زيدان"</p>
-    </section>
+<main>
+<section class="hero" style="padding-bottom:76px">
+  <div class="wrap hero-grid">
+    <div class="copy">
+      <span class="kicker">🌸 مساحة تسوّق للنساء</span>
+      <h1>اعرفي هل المنتج حلال وجيّد.. قبل أن تدفعي ثمنه</h1>
+      <p class="lead">حلالية بوت ذكي على تليجرام يفحص حلال وحرام المنتجات، ويقرأ المراجعات السلبية ليحذّرك من العيوب، ولا يرشّح لكِ من أمازون مصر إلا ما حصل على 4 نجوم فأكثر وأكثر من 200 مراجعة.</p>
+      <div class="cta-row">
+        <a class="btn btn-main btn-big" href="https://t.me/Ecom_Arabic_AI_BOT" data-ev="cta_hero_bot">جرّبي البوت الآن</a>
+        <a class="btn btn-line btn-big" href="#shop" data-ev="cta_hero_shop">شاهدي المنتجات المختارة</a>
+      </div>
+      <ul class="ticks">
+        <li>تقييم 4 نجوم فأكثر</li>
+        <li>أكثر من 200 مراجعة</li>
+        <li>فحص حلال وحرام</li>
+        <li>فحص المراجعات السلبية</li>
+      </ul>
+    </div>
+    <div class="stage">
+      <span class="fchip a" id="fa">⭐ تقييم عالٍ</span>
+      <span class="fchip b">🔎 فحص حلال وحرام</span>
+      <span class="fchip c">🛡️ تحذير من العيوب</span>
+      <div class="phone" aria-label="مثال على محادثة مع البوت">
+        <div class="phone-head">
+          <div class="avatar" aria-hidden="true">🌸</div>
+          <div><b>حلالية</b><small>بوت · مثال توضيحي</small></div>
+        </div>
+        <div class="chat" id="chat" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" dir="ltr" aria-label="منتجات مختارة"><div class="mq" id="mq"></div></div>
+
+<div class="wrap">
+  <div class="proof" id="proof">
+    <div class="pf"><b data-to="0" id="p1">0</b><span>منتجاً اجتاز الفلتر</span></div>
+    <div class="pf"><b data-to="4" data-suffix="★">0</b><span>أقل تقييم مقبول</span></div>
+    <div class="pf"><b data-to="200" data-suffix="+">0</b><span>مراجعة على الأقل لكل منتج</span></div>
+    <div class="pf"><b data-to="3">0</b><span>مستويات لفحص الحلال</span></div>
+  </div>
+</div>
+
+<section class="pain" style="margin-top:76px"><div class="wrap">
+  <div class="sec-head">
+    <h2>هل مررتِ بهذا من قبل؟</h2>
+    <p>التسوّق الإلكتروني مرهق حين لا تعرفين بمن تثقين.</p>
+  </div>
+  <div class="pains">
+    <div class="pn"><span class="e" aria-hidden="true">😕</span><h3>منتج بتقييم لامع.. وخيّب أملكِ</h3><p>دفعتِ ثمنه ثم اكتشفتِ العيوب التي كانت مخبّأة في المراجعات السلبية.</p></div>
+    <div class="pn"><span class="e" aria-hidden="true">🤔</span><h3>لا تعرفين هل مكوّناته حلال</h3><p>قوائم المكوّنات طويلة وغامضة، ولا وقت لديكِ لتفتيشها بنفسكِ.</p></div>
+    <div class="pn"><span class="e" aria-hidden="true">⏳</span><h3>ضاع وقتكِ بين مئات المراجعات</h3><p>قارنتِ وقرأتِ ساعات، ثم اشتريتِ وأنتِ غير مطمئنة.</p></div>
+  </div>
+  <p class="solve">حلالية تختصر عليكِ هذا كله في <span>بطاقة واحدة واضحة</span> قبل أن تدفعي.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sec-head">
+    <h2>ثلاث خطوات من السؤال إلى الشراء</h2>
+    <p>لا حساب ولا تسجيل. تكتبين اسم المنتج ويصلكِ الرد فوراً.</p>
+  </div>
+  <ol class="steps">
+    <li><h3>اكتبي ما تبحثين عنه</h3><p>افتحي البوت على تليجرام واكتبي <code>/shop</code> أو اسم أي منتج.</p></li>
+    <li><h3>اقرئي بطاقة المنتج</h3><p>تجدين الحالة (حلال أو يحتاج تحقق أو غير حلال) والسعر والتقييم وتحذيرات العيوب.</p></li>
+    <li><h3>اشتري من أمازون مباشرة</h3><p>اضغطي الرابط وأكملي الطلب هناك. الشحن والإرجاع على أمازون.</p></li>
+  </ol>
+  <div class="after">
+    <a class="btn btn-main btn-big" href="https://t.me/Ecom_Arabic_AI_BOT" data-ev="cta_steps_bot">ابدئي الآن على تليجرام</a>
+    <p class="micro">اكتبي <bdi dir="ltr">/shop</bdi> في المحادثة وابدئي</p>
+  </div>
+</div></section>
+
+<section class="shop t-all" id="shop"><div class="wrap">
+  <div class="sec-head">
+    <h2 id="catTitle">منتجات اجتازت الفلتر</h2>
+    <p id="catSub">اختاري قسمكِ، وكل منتج فيه اجتاز فلتر الجودة قبل أن يصل إليكِ.</p>
+  </div>
+  <div class="qnote"><span>تقييم 4 نجوم فأكثر</span><span>أكثر من 200 مراجعة</span><span>فحص حلال وحرام</span><span>فحص المراجعات السلبية</span></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="tools">
+    <div class="search">
+      <label class="sr" for="q">ابحثي في المنتجات</label>
+      <input id="q" type="search" placeholder="ابحثي: بامبرز، عطر، خلاط..." autocomplete="off">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </div>
+    <label class="sr" for="sort">ترتيب المنتجات</label>
+    <select class="sort" id="sort">
+      <option value="score">الأنسب أولاً</option>
+      <option value="rating">الأعلى تقييماً</option>
+      <option value="low">السعر: من الأقل</option>
+      <option value="high">السعر: من الأعلى</option>
+    </select>
+  </div>
+  <div class="chipbar"><div class="chips" id="chips" role="group" aria-label="تصفية حسب القسم"></div></div>
+  <div class="count" id="cnt" aria-live="polite"></div>
+  <div class="pgrid" id="grid"></div>
+  <p class="ad-note">روابط الشراء روابط عمولة (#إعلان) بدون أي تكلفة إضافية عليكِ. الأسعار تقريبية وقد تتغير على أمازون. المفضلة تُحفظ في هذا المتصفح فقط.</p>
+</div></section>
+
+<section class="method" id="method"><div class="wrap">
+  <div class="sec-head">
+    <h2>كيف نصنّف المنتجات</h2>
+    <p>ثلاثة مستويات واضحة، مبنية على قوائم المكوّنات المعلنة.</p>
+  </div>
+  <div class="levels">
+    <div class="lvl ok"><span class="dot">🟢 حلال (موثوق)</span><p>المكوّنات معلنة ولا يظهر فيها ما يخالف.</p></div>
+    <div class="lvl mid"><span class="dot">🟡 يحتاج تحقق</span><p>مكوّن غير واضح المصدر. راجعي الشركة المصنّعة قبل الشراء.</p></div>
+    <div class="lvl no"><span class="dot">🔴 غير حلال</span><p>يحتوي على مكوّن محرّم أو مشتق منه.</p></div>
+  </div>
+  <div class="disclaimer"><b>تنبيه:</b> حلالية أداة إرشاد وليست جهة إفتاء. التصنيف استرشادي مبني على قوائم مكوّنات معلنة، وعند الشك راجعي الشركة المصنّعة أو جهة مختصة. البوت يرشّح فقط ولا يبيع مباشرة، ولا يوجد دعم بشري عبره.</div>
+  <figure class="trustq"><blockquote>مشروع مبني على الشفافية والخبرة.. بإشراف وتحليل جمال الدين زيدان</blockquote></figure>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-head"><h2>أسئلة شائعة</h2></div>
+  <div class="faq">
+    <details><summary>ما معايير اختيار المنتجات؟</summary><p>لا نعرض إلا ما حصل على تقييم 4 نجوم فأكثر وأكثر من 200 مراجعة، ثم يفحص البوت حلال وحرام المنتج ويقرأ مراجعاته السلبية ليحذّرك من عيوبه.</p></details>
+    <details><summary>هل حلالية جهة إفتاء؟</summary><p>لا. حلالية أداة إرشاد، والتصنيف استرشادي مبني على قوائم مكوّنات معلنة. عند الشك راجعي الشركة المصنّعة أو جهة مختصة.</p></details>
+    <details><summary>هل أشتري من حلالية مباشرة؟</summary><p>لا. البوت يرشّح فقط، والشراء من أمازون مصر، والشحن والإرجاع على أمازون.</p></details>
+    <details><summary>هل أدفع شيئاً إضافياً عند الشراء من روابطكم؟</summary><p>لا. روابط المنتجات روابط عمولة (#إعلان) بدون أي تكلفة إضافية عليكِ.</p></details>
+    <details><summary>هل السعر المعروض نهائي؟</summary><p>السعر تقريبي وقد يتغير على أمازون، فراجعيه في صفحة المنتج قبل الشراء.</p></details>
+    <details><summary>هل يوجد دعم بشري عبر البوت؟</summary><p>لا يوجد دعم بشري عبر البوت.</p></details>
+  </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <div class="cta-box">
+    <h2>اشتري وأنتِ مطمئنة، من أول طلب</h2>
+    <p>افتحي البوت واسأليه عن أي منتج، أو تابعي القناة لتصلكِ العروض المختارة يومياً.</p>
+    <div class="cta-row">
+      <a class="btn btn-main btn-big" href="https://t.me/Ecom_Arabic_AI_BOT" data-ev="cta_final_bot">افتحي البوت في تليجرام</a>
+      <a class="btn btn-line btn-big" href="https://t.me/halalia_egypt" data-ev="cta_final_channel">تابعي قناة العروض اليومية</a>
+    </div>
+    <p class="micro">الشراء من أمازون مصر، والشحن والإرجاع عليها.</p>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 حلالية — ملكية فكرية حصرية لـ <b>أ. جمال الدين زيدان</b></p>
+    <p>روابط المنتجات روابط عمولة (#إعلان) بدون تكلفة إضافية عليكِ. <a href="https://t.me/halalia_egypt">قناة العروض</a></p>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn btn-main" href="https://t.me/Ecom_Arabic_AI_BOT" data-ev="cta_dock_bot">افتحي البوت</a>
+  <a class="btn btn-line" href="#shop" data-ev="cta_dock_shop">المنتجات</a>
+</div>
+
+<script>
+const PRODUCTS = [
+{"product_name": "خلاط يدوي براون MultiQuick 5 MQ50.236M - 21 سرعة + تربو - 1000 واط - أبيض", "amazon_asin": "B0D9VZG1NC", "sell_price": 3849.0, "rating": 4.7, "reviews_count": 897, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795967654/51-AfnGlnAL._AC_SL1500_.jpg", "niche": "مطبخ", "score": 94.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "شنطة ظهر اجلود النسائية جلد صناعي - بني (مع محفظة)", "amazon_asin": "B0F12GHJ7Z", "sell_price": 800.0, "rating": 4.7, "reviews_count": 432, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795785455/81xh4UQ4IwL._AC_SX522_AIweblab1392912_T1_.jpg", "niche": "هدايا", "score": 94.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "لعبة ريل بيج كاتش التعليمية للاطفال من اديوكيشنال انسايتس", "amazon_asin": "B0BRYQTZ8K", "sell_price": 299.0, "rating": 4.7, "reviews_count": 1167, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795545394/81PBnw5nhtL._AC_SL1500_.jpg", "niche": "أطفال", "score": 94.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "مجموعة هدايا سبا MHSMHL للنساء - 6 قطع", "amazon_asin": "B0CB6Q6KL1", "sell_price": 3060.0, "rating": 4.7, "reviews_count": 1163, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795880557/81ma9T_KbdL._AC_SL1500_.jpg", "niche": "عناية", "score": 94.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "مكبر صوت JBL Go 4 بلوتوث مقاوم للماء - أرجواني", "amazon_asin": "B0CX5F5QXQ", "sell_price": 1799.0, "rating": 4.7, "reviews_count": 25703, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795786612/71A5FlepakL._AC_SL1500_.jpg", "niche": "إلكترونيات", "score": 94.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "قلاية هوائية من فيليبس", "amazon_asin": "B0CWP7M17B", "sell_price": 6890.0, "rating": 4.6, "reviews_count": 5765, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1794858053/616ivBAxZtL._AC_SX679_AIweblab1392912_T1_.jpg", "niche": "مطبخ", "score": 94.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "أقراص فيري بلاتينيوم بلس لغسالة الصحون برائحة الليمون - 20 كبسولة", "amazon_asin": "B08R9YL1M3", "sell_price": 231.94, "rating": 4.6, "reviews_count": 5085, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797180424/61qur6PEbXL._AC_SL1028_.jpg", "niche": "منزل", "score": 92.0, "halal_status": "halal", "badge_type": "ingredients"},
+{"product_name": "أنكر Zolo باور بانك 20,000 مللي أمبير 45 واط بكابلات USB-C مدمجة", "amazon_asin": "B0DSZKKJTK", "sell_price": 1899.7, "rating": 4.6, "reviews_count": 2098, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795897874/71gyS-4zUBL._AC_SL1500_.jpg", "niche": "إلكترونيات", "score": 92.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "بلسم الفيف جليكوليك جلوس مع 4% حمض الجليكوليك للشعر الباهت والمسامي من لوريال باريس - 200 مل", "amazon_asin": "B0F83LWV4V", "sell_price": 124.5, "rating": 4.6, "reviews_count": 256, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797100280/51F-Gvvm1qL._AC_SL1300_.jpg", "niche": "عناية", "score": 92.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "سائل غسيل الأطباق فائق التركيز برائحة الليمون من فيري - 620 مل", "amazon_asin": "B09VFJM9W7", "sell_price": 134.25, "rating": 4.6, "reviews_count": 533, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797178722/61BqZv0lIYL._AC_SL1000_.jpg", "niche": "منزل", "score": 92.0, "halal_status": "halal", "badge_type": "ingredients"},
+{"product_name": "شامبو سانوسان 2 في 1 للاطفال - جسم وشعر - 500 مل - صنع المانيا", "amazon_asin": "B07F3B6W5L", "sell_price": 413.5, "rating": 4.6, "reviews_count": 1219, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795981271/71vsulEmynL._AC_SL1500_.jpg", "niche": "أطفال", "score": 92.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "عطر افنان 9 بي ام نايت اوت او دو برفان 100 مل", "amazon_asin": "B0G449WC83", "sell_price": 1699.43, "rating": 4.6, "reviews_count": 2797, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795549059/714BaErchEL._AC_SL1500_.jpg", "niche": "هدايا", "score": 92.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "لوشن سيرافي المرطب للبشرة الجافة إلى الجافة جداً (وجه وجسم) - 236 مل", "amazon_asin": "B07CG2TD9F", "sell_price": 481.91, "rating": 4.6, "reviews_count": 46748, "image_url": "https://m.media-amazon.com/images/I/610n18gsZgL._AC_SL1500_.jpg", "niche": "عناية", "score": 92.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "لوشن مكثف للجسم من دوف، 400 مل", "amazon_asin": "B00XAN64G8", "sell_price": 489.99, "rating": 4.6, "reviews_count": 1172, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797103141/51Pe4b0OQYL._AC_SL1500_.jpg", "niche": "عناية", "score": 92.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "ساعة ريدمي ووتش 6 الذكية - شاشة AMOLED 2.07 بوصة - رمادي فضي", "amazon_asin": "B0GQLM2HG7", "sell_price": 6400.0, "rating": 4.5, "reviews_count": 1841, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795949516/71WjQogW18L._AC_SL1500_.jpg", "niche": "إلكترونيات", "score": 92.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "بلسم او جي اكس مغذي بحليب جوز الهند للشعر الجاف والتالف - 385 مل", "amazon_asin": "B000TG850M", "sell_price": 280.0, "rating": 4.5, "reviews_count": 7708, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797097614/61XRloX5qrL._AC_SL1500_.jpg", "niche": "عناية", "score": 90.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "شاحن من أنكر", "amazon_asin": "B0DXLBNG6K", "sell_price": 700.0, "rating": 4.5, "reviews_count": 900, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1794857559/51oVMnn7TnL._AC_SL1200_.jpg", "niche": "إلكترونيات", "score": 90.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "شامبو بلانكي 3 في 1 للاطفال - شامبو+بلسم+غسول جسم - 200 مل - صنع مصر", "amazon_asin": "B0BL3YYSVG", "sell_price": 79.27, "rating": 4.5, "reviews_count": 655, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795980644/51TsK2coKgL._AC_SL1080_.jpg", "niche": "أطفال", "score": 90.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "طقم ملاءات بير هوم كوين 4 قطع مايكروفايبر - رمادي", "amazon_asin": "B0DGGZK3S2", "sell_price": 648.9, "rating": 4.5, "reviews_count": 60791, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795548906/819mJ6G7q-L._AC_SL1500_.jpg", "niche": "منزل", "score": 90.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "عطر 9 للنساء من افنان، او دي بارفان، 100 مل", "amazon_asin": "B07WC4TDJJ", "sell_price": 1650.0, "rating": 4.5, "reviews_count": 968, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795889657/51GOrj8FGKL._AC_SL1080_.jpg", "niche": "عناية", "score": 90.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "عطر افنان 9 بي ام للرجال او دو بارفان 100 مل - خالي من الكحول", "amazon_asin": "B07RTQ4VM7", "sell_price": 1655.16, "rating": 4.5, "reviews_count": 29650, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795549059/714BaErchEL._AC_SL1500_.jpg", "niche": "هدايا", "score": 90.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "لوشن ترطيب بزيت اللوز وفيتامين إي للجسم والبشرة شديدة الجفاف من نيفيا - 400 مل", "amazon_asin": "B00BUR4WR4", "sell_price": 286.37, "rating": 4.5, "reviews_count": 1684, "image_url": "https://m.media-amazon.com/images/I/41ytGWxf-GL._AC_SL1500_.jpg", "niche": "عناية", "score": 90.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "مرطب بلانكي اليومي للأطفال - 150 مل - ألوفيرا وبابونج وشيا - خالٍ من البارابين", "amazon_asin": "B0CFRKPVLL", "sell_price": 92.0, "rating": 4.5, "reviews_count": 924, "image_url": "https://m.media-amazon.com/images/I/41FbI-XcfBL._AC_SL1500_.jpg", "niche": "أطفال", "score": 90.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "نيستل طقم لحاف كوين 7 قطع - رمادي (سرير في حقيبة)", "amazon_asin": "B0DCKH6VV7", "sell_price": 1600.73, "rating": 4.5, "reviews_count": 535, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795783811/81E3GWyH4OL._AC_SL1500_.jpg", "niche": "منزل", "score": 90.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "بلسم إلفيف إكسترا أورديناري أويل للشعر العادي إلى الجاف من لوريال باريس - 360 مل", "amazon_asin": "B084JHK8TK", "sell_price": 185.99, "rating": 4.4, "reviews_count": 345, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797100150/41PpAGSxffL._AC_SL1080_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم الفيف لفرد الشعر بالكيراتين للشعر الطويل والمجعد من لوريال باريس - 200 مل", "amazon_asin": "B08Z173JFD", "sell_price": 107.99, "rating": 4.4, "reviews_count": 375, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797101352/41HeI-qd0gL._AC_SL1080_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم الفيف هيالورون مويستشر 72 ساعة للشعر الجاف من لوريال باريس - 360 مل", "amazon_asin": "B0CJWTCSKF", "sell_price": 180.0, "rating": 4.4, "reviews_count": 1106, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797100421/51robJEkanL._AC_SL1080_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم او جي اكس بزيت الأرغان المغربي لجميع أنواع الشعر - 385 مل", "amazon_asin": "B006B6SDTW", "sell_price": 317.42, "rating": 4.4, "reviews_count": 8923, "image_url": "https://m.media-amazon.com/images/I/51gAnz5C+0L._AC_SL1500_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم او جي اكس بيوتين وكولاجين لتكثيف الشعر - 385 مل", "amazon_asin": "B00MXZ66VM", "sell_price": 270.0, "rating": 4.4, "reviews_count": 8525, "image_url": "https://m.media-amazon.com/images/I/71em2nxO9-L._AC_SL1500_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم دوف للإصلاح المكثف للشعر التالف - 350 مل", "amazon_asin": "B07MVYTNSW", "sell_price": 162.0, "rating": 4.4, "reviews_count": 767, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797101003/41ldYbG8iBL._AC_SL1024_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "جونسون كريم مرطب للجسم بالجلسرين وزبدة الشيا - 170 جم", "amazon_asin": "B07LBTBSSF", "sell_price": 92.0, "rating": 4.4, "reviews_count": 358, "image_url": "https://m.media-amazon.com/images/I/410GyTvlRLL._AC_SL1500_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "حامل شاحن أنكر ماج جو لاسلكي للسيارة 15 واط Qi2 + زاوية 360 درجة", "amazon_asin": "B0CQZLRYHR", "sell_price": 865.0, "rating": 4.4, "reviews_count": 515, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795953439/61kwgTDleqL._AC_SL1500_.jpg", "niche": "إلكترونيات", "score": 88.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "حفاضات بامبرز بريميوم إكسترا كير مقاس 1 - 60 قطعة (2-5 كجم) بخلاصة الصبار", "amazon_asin": "B08WJM9FRQ", "sell_price": 374.99, "rating": 4.4, "reviews_count": 4275, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795910444/81Klo50a8nL._AC_SY450_AIweblab1392912_T1_.jpg", "niche": "أطفال", "score": 88.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "حفاضات بامبرز بريميوم إكسترا كير مقاس 2 - عبوة توفير 96 حفاضة (3-8 كجم) بلوشن الألوفيرا", "amazon_asin": "B0BF5BVRZC", "sell_price": 486.0, "rating": 4.4, "reviews_count": 4275, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795910797/819UWANuijL._AC_SL1500_.jpg", "niche": "أطفال", "score": 88.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "حفاضات بامبرز بريميوم إكسترا كير مقاس 3 - 84 حفاضة (6-10 كجم) بلوشن الألوفيرا", "amazon_asin": "B0BF5C2S2Y", "sell_price": 499.99, "rating": 4.4, "reviews_count": 4325, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1796406065/81asxTK-mjL._AC_SL1500_.jpg", "niche": "أطفال", "score": 88.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "حفاضات بامبرز بريميوم إكسترا كير مقاس 6 - 48 حفاضة (16+ كجم) بلوشن الألوفيرا", "amazon_asin": "B0976Z2D1G", "sell_price": 499.99, "rating": 4.4, "reviews_count": 4275, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795911123/81xwRgyCzWL._AC_SL1500_.jpg", "niche": "أطفال", "score": 88.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "سائل غسيل الأطباق بريل بلسم بالجلسرين فائق اسائل غسيل الأطباق بريل بلسم بالجلسرين فائق التركيز - 600 مل", "amazon_asin": "B08WJNMSC4", "sell_price": 44.5, "rating": 4.4, "reviews_count": 693, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797179279/31YOAHwrIaL._AC_.jpg", "niche": "منزل", "score": 88.0, "halal_status": "halal", "badge_type": "ingredients"},
+{"product_name": "سائل غسيل الأطباق من بريل كولد باور بالليمون الأخضر - 4 لتر", "amazon_asin": "B0DCBVB3TH", "sell_price": 194.99, "rating": 4.4, "reviews_count": 986, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797176230/51FYDk7aI2L._AC_.jpg", "niche": "منزل", "score": 88.0, "halal_status": "halal", "badge_type": "ingredients"},
+{"product_name": "ساعة كاسيو انتايسر رجالية بمينا أزرق MTP-VD01D", "amazon_asin": "B07BS3LCP1", "sell_price": 2218.22, "rating": 4.4, "reviews_count": 9973, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795629208/61CKZSwqOPL._AC_SY679_AIweblab1392912_T1_.jpg", "niche": "هدايا", "score": 88.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "ساعة كاسيو رجالية ستانلس ستيل بمينا أبيض MTP-V004D", "amazon_asin": "B00THVPFCQ", "sell_price": 1668.77, "rating": 4.4, "reviews_count": 1431, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795628297/81hoel_-CXL._AC_SX679_AIweblab1392912_T1_.jpg", "niche": "هدايا", "score": 88.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "شامبو او جي اكس بيوتين وكولاجين لتكثيف الشعر وتقويته - 577 مل", "amazon_asin": "B09DDRD2PQ", "sell_price": 387.0, "rating": 4.4, "reviews_count": 881, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797097405/71em2nxO9-L._AC_SL1500_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "شامبو بندولين للاطفال 450 مل - خالٍ من السلفات والبارابين - صنع مصر", "amazon_asin": "B096L7853M", "sell_price": 214.0, "rating": 4.4, "reviews_count": 1838, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795980882/71ybpxU1rQL._AC_SL1200_.jpg", "niche": "أطفال", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "شامبو جونسون للاطفال 750 مل - لا دموع - خالٍ من الكحول", "amazon_asin": "B0881VJPM9", "sell_price": 195.0, "rating": 4.4, "reviews_count": 536, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795980438/81nhx-o8LWL._AC_SL1500_.jpg", "niche": "أطفال", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "كيس قناع تقوية الشعر بخلاصة الصبار وزيت الأرجان المغربي من الوفيرا - 250 جم", "amazon_asin": "B0FHKQNF6F", "sell_price": 97.0, "rating": 4.4, "reviews_count": 234, "image_url": "https://m.media-amazon.com/images/I/41LYIjKaUqL._AC_SL1500_.jpg", "niche": "عناية", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "مطحنة مولينكس AR110830 كهربائية للتوابل والقهوة والمكسرات - 180 واط - أسود", "amazon_asin": "B00K2Y421W", "sell_price": 1699.0, "rating": 4.4, "reviews_count": 1715, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795956112/71hCdSSRapL._AC_SL1500_.jpg", "niche": "مطبخ", "score": 88.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "مناديل بامبرز فريش كلين المبللة للأطفال - 256 قطعة (3+1 مجاني)", "amazon_asin": "B01KORLFZM", "sell_price": 542.0, "rating": 4.4, "reviews_count": 406, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795945134/61p0To-zJ7L._AC_SL1200_.jpg", "niche": "أطفال", "score": 88.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "ألعاب مونتيسوري خشبية للفرز والتركيب للأطفال 1-3 سنوات - 20 قطعة", "amazon_asin": "B094D42LRN", "sell_price": 66.0, "rating": 4.3, "reviews_count": 9656, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1794854284/81QTZvHlj4L._AC_SL1500_.jpg", "niche": "أطفال", "score": 86.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "باور بانك أنكر 10,000 مللي أمبير بشحن سريع 22.5 واط + كابل مدمج", "amazon_asin": "B0F98WB7MY", "sell_price": 1066.0, "rating": 4.3, "reviews_count": 52, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795948691/61C9Pxk1ImL._AC_SL1500_.jpg", "niche": "إلكترونيات", "score": 86.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "بلسم تريسيميه كيراتين سموث للتحكم في التجعد 72 ساعة - 400 مل", "amazon_asin": "B088MNCMGP", "sell_price": 197.75, "rating": 4.3, "reviews_count": 985, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797100575/5127pcUEi5L._AC_SL1100_.jpg", "niche": "عناية", "score": 86.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "سائل غسيل الأطباق بريل كولد باور بالليمون الأخضر - 2.5 لتر", "amazon_asin": "B08FHJH6JS", "sell_price": 128.99, "rating": 4.3, "reviews_count": 1462, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797176483/61prLQoYqtL._AC_SL1500_.jpg", "niche": "منزل", "score": 86.0, "halal_status": "halal", "badge_type": "ingredients"},
+{"product_name": "سماعات JBL Tune 520BT لاسلكية فوق الأذن - صوت جهوري نقي + بطارية 57 ساعة - أسود", "amazon_asin": "B0BYWMLVG1", "sell_price": 2050.0, "rating": 4.3, "reviews_count": 12750, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795955089/512LuQyL3BL._AC_SL1500_.jpg", "niche": "إلكترونيات", "score": 86.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "شامبو كابيكسي المضاد لتساقط الشعر بمكونات طبيعية (Capixyl + صبار + بيوتين) - 250 مل", "amazon_asin": "B0B3F5G6RX", "sell_price": 269.94, "rating": 4.3, "reviews_count": 301, "image_url": "https://m.media-amazon.com/images/I/61OqFonwOML._AC_SL1500_.jpg", "niche": "عناية", "score": 86.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "شنطة رولنز كروس بودي صغيرة للنساء - محفظة هاتف بحزام كتف", "amazon_asin": "B08FBBTNMD", "sell_price": 351.0, "rating": 4.3, "reviews_count": 3172, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795544936/71j6dmljScL._AC_SX679_AIweblab1392912_T1_.jpg", "niche": "هدايا", "score": 86.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "كريم بلانكي كيدز لطفح الحفاض - 75 مل - زنك وبابونج وزبدة شيا - خالٍ من العطور", "amazon_asin": "B09KM6Q2WQ", "sell_price": 60.35, "rating": 4.3, "reviews_count": 371, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1796409280/6181yT1BfGL._AC_SL1500_.jpg", "niche": "أطفال", "score": 86.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "لوشن الجسم من ايفا باشن للبشرة الجافة - 240 مل", "amazon_asin": "B0BGSWSVCS", "sell_price": 90.0, "rating": 4.3, "reviews_count": 343, "image_url": "https://m.media-amazon.com/images/I/51rqpZ8XyCL._AC_SL1500_.jpg", "niche": "عناية", "score": 86.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم زيت الأرجان من بوبانا للشعر التالف - 400 مل", "amazon_asin": "B0114EBGBC", "sell_price": 84.0, "rating": 4.2, "reviews_count": 372, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797099870/413pcstec3L._AC_SL1080_.jpg", "niche": "عناية", "score": 84.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم فريز أوف ليف إن للشعر المجعد من ذا هير اديكت - 250 مل", "amazon_asin": "B0B59SWP4F", "sell_price": 231.0, "rating": 4.2, "reviews_count": 293, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797101972/71yMphJfzUL._AC_SL1500_.jpg", "niche": "عناية", "score": 84.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم مرطب إلفيف هايالورون مويستشر يحبس الرطوبة 72 ساعة من لوريال باريس - 200 مل", "amazon_asin": "B09SV8JY7L", "sell_price": 118.0, "rating": 4.2, "reviews_count": 1199, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797100725/51pct4zqhSL._AC_SL1080_.jpg", "niche": "عناية", "score": 84.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "حفاضات بامبرز بانتس (بنطلون) مقاس 4 - 80 حفاضة بلوشن زيت الزيتون", "amazon_asin": "B097713S53", "sell_price": 449.99, "rating": 4.2, "reviews_count": 1396, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1796405660/71XkeHepC1L._AC_SY450_AIweblab1392912_T1_.jpg", "niche": "أطفال", "score": 84.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "حفاضات بامبرز بانتس (بنطلون) مقاس 5 - 70 حفاضة (12-18 كجم) بلوشن زيت الزيتون", "amazon_asin": "B0976ZF83N", "sell_price": 449.99, "rating": 4.2, "reviews_count": 1396, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1796405844/71CjsVEv6hL._AC_SL1500_.jpg", "niche": "أطفال", "score": 84.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "خلاط بلينديو من مولينكس", "amazon_asin": "B09DGRJT9Z", "sell_price": 1600.0, "rating": 4.2, "reviews_count": 400, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1794856342/818-opJmXGL._AC_SL1500_.jpg", "niche": "مطبخ", "score": 84.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "زيت ارغان", "amazon_asin": "B09697KF51", "sell_price": 69.0, "rating": 4.2, "reviews_count": 700, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1794855607/51NJbGaQWWL._AC_SL1125_.jpg", "niche": "عناية", "score": 84.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "سماعات أذن ريدمي", "amazon_asin": "B08N5WP9NP", "sell_price": 1045.0, "rating": 4.2, "reviews_count": 3459, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1794857232/614FdOAx7NL._AC_SL1500_.jpg", "niche": "إلكترونيات", "score": 84.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "شامبو ضد القشرة من سيلينجنا - 120 مل", "amazon_asin": "B08WJNDDB9", "sell_price": 135.0, "rating": 4.2, "reviews_count": 1366, "image_url": "https://m.media-amazon.com/images/I/61fKaAqsTkL._AC_SL1500_.jpg", "niche": "عناية", "score": 84.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "شامبو نيزابيكس ضد القشرة والحكة - 80 مل", "amazon_asin": "B0CQ9FVBM4", "sell_price": 95.89, "rating": 4.2, "reviews_count": 657, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797099050/31NUF26-haL._AC_.jpg", "niche": "عناية", "score": 84.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "شامبو هيبتا بانثينول لترميم وتقوية الشعر - 300 مل", "amazon_asin": "B0FM8L1G5S", "sell_price": 189.0, "rating": 4.2, "reviews_count": 164, "image_url": "https://m.media-amazon.com/images/I/61OqFonwOML._AC_SL1500_.jpg", "niche": "عناية", "score": 84.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "غلاية ميانتا الكهربائية EK201737A - 1.7 لتر / 2200 واط - أسود - ضمان سنتين", "amazon_asin": "B0CK8G58BP", "sell_price": 929.0, "rating": 4.2, "reviews_count": 310, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795959235/614plNLHSjL._AC_SL1500_.jpg", "niche": "مطبخ", "score": 84.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "كيس قناع الشعر بالصبار من ايفا مع بروتينات الصبار والزبادي 250 مل", "amazon_asin": "B0B74JWMQ6", "sell_price": 57.0, "rating": 4.2, "reviews_count": 1024, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797101636/71k3xf_9ahL._AC_SL1500_.jpg", "niche": "عناية", "score": 84.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم بزيت جوز الهند من بوبانا للشعر الجاف - 400 مل", "amazon_asin": "B0114EAUNC", "sell_price": 83.0, "rating": 4.1, "reviews_count": 528, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797100021/51OqHAcL1iL._AC_SL1080_.jpg", "niche": "عناية", "score": 82.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "بلسم كلينك من ايفا للشعر المجعد بزبدة الشيا وبذر الكتان - 230 مل", "amazon_asin": "B09V7XKQ1D", "sell_price": 97.0, "rating": 4.1, "reviews_count": 452, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797100866/51RiloID1sL._AC_SL1000_.jpg", "niche": "عناية", "score": 82.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "حافظة Easuny سيليكون لحماية ايربودز برو 2 (2022) - غطاء كامل + كارابينا - أسود", "amazon_asin": "B0BG42TLKQ", "sell_price": 79.0, "rating": 4.1, "reviews_count": 2318, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795997152/61fsGDVOy8L._AC_SL1500_.jpg", "niche": "إلكترونيات", "score": 82.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "شامبو ألو إيفا لتقوية الشعر بالصبار وزيت الأرجان المغربي - 230 مل", "amazon_asin": "B08ZYCXGWN", "sell_price": 57.0, "rating": 4.1, "reviews_count": 1444, "image_url": "https://m.media-amazon.com/images/I/41kU8d13AxL._AC_SL1500_.jpg", "niche": "عناية", "score": 82.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "شامبو بوبانا بزيت جوز الهند للشعر الجاف والمجعد - 400 مل", "amazon_asin": "B0114EAKD2", "sell_price": 90.0, "rating": 4.1, "reviews_count": 596, "image_url": "https://m.media-amazon.com/images/I/51OqHAcL1iL._AC_SL1080_.jpg", "niche": "عناية", "score": 82.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "صابونة حمض الساليسليك", "amazon_asin": "B08WJL45KJ", "sell_price": 30.0, "rating": 4.1, "reviews_count": 2000, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1794857865/61SRoM-MhWL._AC_SL1495_.jpg", "niche": "عناية", "score": 82.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "لوشن روت تو إند ليف إن للشعر الجاف والتالف بزبدة الشيا والأرغان والجوجوبا - 400 مل", "amazon_asin": "B0CQHPMPD8", "sell_price": 149.0, "rating": 4.1, "reviews_count": 464, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797101499/51pp7oEslAL._AC_SL1245_.jpg", "niche": "عناية", "score": 82.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "لوشن للجسم بالفراولة من كير اند مور، 150 مل", "amazon_asin": "B0DD2LNP6R", "sell_price": 82.0, "rating": 4.1, "reviews_count": 331, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797103300/71FEjCoNTBL._AC_SL1500_.jpg", "niche": "عناية", "score": 82.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "مزيل شعر الوجه الكهربائي بدون ألم من EVIEY", "amazon_asin": "B0CYXLDJY4", "sell_price": 132.5, "rating": 4.1, "reviews_count": 14335, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795546636/71ooMwpAfZL._AC_SL1500_.jpg", "niche": "عناية", "score": 82.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "بلسم عميق لترطيب الأفوكادو بزيت الأرغان من بيو سوفت - 250 مل", "amazon_asin": "B0C5YXKG93", "sell_price": 116.0, "rating": 4.0, "reviews_count": 398, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1797101135/61_e_E8fE2L._AC_SL1352_.jpg", "niche": "عناية", "score": 80.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "عطر كلوب دي نوي انتنس للرجال من ارماف 105 مل", "amazon_asin": "B00M3IFUMK", "sell_price": 1708.26, "rating": 4.0, "reviews_count": 76136, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795781051/61tkIxuiqvL._AC_SL1500_.jpg", "niche": "هدايا", "score": 80.0, "halal_status": "halal", "badge_type": "halal"},
+{"product_name": "غلاية فريش الكهربائية 1.7 لتر EPK17051P - 2200 واط + حماية غليان جاف - صناعة مصرية", "amazon_asin": "B01L93HDUQ", "sell_price": 799.0, "rating": 4.0, "reviews_count": 451, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795959005/51EURehAagL._AC_SL1500_.jpg", "niche": "مطبخ", "score": 80.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "محضرة طعام كينوود FDP65.400WH - 1000 واط - وعاء 3 لتر + مطحنة وكسر ثلج + قفل أمان", "amazon_asin": "B08N1FQCFB", "sell_price": 5399.0, "rating": 4.0, "reviews_count": 374, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795967245/51lWLpgswtL._AC_SL1500_.jpg", "niche": "مطبخ", "score": 80.0, "halal_status": "halal", "badge_type": "safety"},
+{"product_name": "مكبر صوت كاريوكي Feix g للأطفال والكبار - وردي", "amazon_asin": "B0DQKXVKGG", "sell_price": 293.0, "rating": 4.0, "reviews_count": 946, "image_url": "https://res.cloudinary.com/uug8uagl/image/upload/v1795987825/71hdFE6k5EL._AC_SL1500_.jpg", "niche": "أطفال", "score": 80.0, "halal_status": "halal", "badge_type": "safety"}
+];
+
+const BADGE = {halal:"\u{1F7E2} \u062D\u0644\u0627\u0644 \u0645\u0648\u062B\u0642", safety:"\u{1F6E1}\uFE0F \u0622\u0645\u0646 \u2022 \u0645\u0637\u0627\u0628\u0642 \u0644\u0644\u0645\u0648\u0627\u0635\u0641\u0627\u062A", ingredients:"\u{1F9EA} \u0622\u0645\u0646 \u2022 \u0645\u0643\u0648\u0651\u0646\u0627\u062A \u0645\u0641\u062D\u0648\u0635\u0629"};
+const AFF = "?tag=halaliaeg-21";
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $ = id => document.getElementById(id);
+const fmt = n => Number(n).toLocaleString('en',{maximumFractionDigits:2});
+const thumb = (u,w) => (u||"").replace("/upload/","/upload/w_"+w+",c_limit,q_auto,f_auto/");
+const IMGERR = "if(!this.dataset.f){this.dataset.f=1;this.src=this.dataset.o}else{this.style.visibility='hidden'}";
+const buyUrl = p => `https://www.amazon.eg/dp/${p.amazon_asin}${AFF}`;
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const stars = r => "★".repeat(Math.round(r)) + "☆".repeat(5-Math.round(r));
+function normAr(t){
+  return (t||"").replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه").replace(/[ىئ]/g,"ي").replace(/ؤ/g,"و")
+    .replace(/[\u064B-\u0652\u0670]/g,"").toLowerCase().trim();
+}
+/* منتجات لرجل: تظهر بعلامة «هدية له» */
+const HIM = new Set(["B07RTQ4VM7","B00THVPFCQ","B07BS3LCP1","B00M3IFUMK"]);
+
+/* قياس بسيط للنقرات: يعمل مع Plausible أو Google Analytics إن وُجدا */
+function track(name,extra){
+  try{
+    if(window.plausible) window.plausible(name,{props:extra||{}});
+    if(window.gtag) window.gtag("event",name,extra||{});
+    if(window.dataLayer) window.dataLayer.push(Object.assign({event:name},extra||{}));
+  }catch(e){}
+}
+document.addEventListener("click",e=>{
+  const a = e.target.closest("[data-ev]"); if(!a) return;
+  track(a.dataset.ev, a.dataset.asin?{asin:a.dataset.asin}:undefined);
+});
+
+/* الأقسام */
+const THEMES = {
+  all:{label:"الكل",emoji:"🌸",cat:"منتجات اجتازت الفلتر",sub:"اختاري قسمكِ، وكل منتج فيه اجتاز فلتر الجودة قبل أن يصل إليكِ.",query:"/shop",title:"أفضل المنتجات"},
+  care:{niche:"عناية",label:"عناية وجمال",emoji:"🧴",tile:"عنايتكِ بنفسكِ",cat:"عناية وجمال",sub:"عناية وجمال بمكوّنات معلنة.",query:"/shop عناية",title:"نتائج قسم العناية"},
+  kids:{niche:"أطفال",label:"أطفالكِ",emoji:"🧸",tile:"حفاضات وعناية وألعاب",cat:"قسم الأطفال",sub:"حفاضات وعناية وألعاب لصغاركِ.",query:"/shop أطفال",title:"نتائج قسم الأطفال"},
+  gifts:{niche:"هدايا",label:"هدايا",emoji:"🎁",tile:"عطور وساعات وحقائب",cat:"قسم الهدايا",sub:"عطور وساعات وحقائب لكل مناسبة، ولمن تحبين.",query:"/shop هدايا",title:"نتائج قسم الهدايا"},
+  kitchen:{niche:"مطبخ",label:"مطبخكِ",emoji:"🍳",tile:"خلاطات وغلايات وقلايات",cat:"قسم المطبخ",sub:"خلاطات وغلايات وقلايات بتقييمات المشترين الحقيقية.",query:"/shop مطبخ",title:"نتائج قسم المطبخ"},
+  home:{niche:"منزل",label:"بيتكِ",emoji:"🛏️",tile:"مفروشات ولحف",cat:"قسم المنزل",sub:"مفروشات ولحف لبيت أدفأ.",query:"/shop منزل",title:"نتائج قسم المنزل"},
+  electronics:{niche:"إلكترونيات",label:"إلكترونيات",emoji:"🎧",tile:"سماعات وشواحن وساعات",cat:"قسم الإلكترونيات",sub:"سماعات وشواحن وساعات ذكية.",query:"/shop إلكترونيات",title:"نتائج قسم الإلكترونيات"},
+  fav:{label:"مفضلتي",emoji:"♥",cat:"مفضلتي",sub:"المنتجات التي أضفتِها إلى المفضلة.",query:"/shop",title:"أفضل المنتجات"}
+};
+const ORDER = ["all","care","kids","gifts","kitchen","home","electronics","fav"];
+const SLUG = {}; Object.keys(THEMES).forEach(k=>{ if(THEMES[k].niche) SLUG[THEMES[k].niche]=k; });
+const themeOf = p => SLUG[p.niche] || "all";
+const countOf = k => k==="all" ? PRODUCTS.length : k==="fav" ? favs.size : PRODUCTS.filter(p=>themeOf(p)===k).length;
+
+let favs = new Set();
+try{ favs = new Set(JSON.parse(localStorage.getItem("halalia_favs")||"[]")); }catch(e){}
+function saveFavs(){ try{ localStorage.setItem("halalia_favs", JSON.stringify([...favs])); }catch(e){} }
+let slug = "all";
+
+function renderTiles(){
+  $("tiles").innerHTML = ORDER.filter(k=>THEMES[k].niche).map(k=>{
+    const t = THEMES[k];
+    return `<button type="button" class="tile t-${k}" data-slug="${k}"><span class="te" aria-hidden="true">${t.emoji}</span><b>${t.label}</b><small>${countOf(k)} منتج</small></button>`;
+  }).join("");
+}
+function renderChips(){
+  $("chips").innerHTML = ORDER.map(k=>{
+    const t = THEMES[k];
+    return `<button type="button" class="chip t-${k}" data-slug="${k}" aria-pressed="${k===slug}">${t.emoji} ${t.label}<small>${countOf(k)}</small></button>`;
+  }).join("");
+}
+function currentList(){
+  const q = normAr($("q").value), sort = $("sort").value;
+  const list = PRODUCTS.filter(p=>{
+    if(slug==="fav"){ if(!favs.has(p.amazon_asin)) return false; }
+    else if(slug!=="all" && themeOf(p)!==slug) return false;
+    if(!q) return true;
+    return normAr(p.product_name).includes(q) || normAr(p.niche||"").includes(q);
+  });
+  return list.sort((a,b)=>{
+    if(sort==="rating") return b.rating-a.rating || b.reviews_count-a.reviews_count;
+    if(sort==="low") return a.sell_price-b.sell_price;
+    if(sort==="high") return b.sell_price-a.sell_price;
+    return b.score-a.score;
+  });
+}
+function render(animate){
+  const list = currentList(), total = countOf(slug);
+  $("cnt").textContent = list.length===total ? `${total} منتج` : `${list.length} من ${total} منتج`;
+  const g = $("grid");
+  if(!list.length){
+    const isFav = slug==="fav" && !favs.size;
+    g.innerHTML = `<div class="empty"><b>${isFav?"لم تضيفي شيئاً بعد":"لا توجد نتائج لهذا البحث"}</b>${isFav?"اضغطي القلب على أي منتج لتجديه هنا.":"جرّبي كلمة أعم، أو اختاري قسماً آخر."}<br><button type="button" class="btn btn-gold" id="reset">عرض كل المنتجات</button></div>`;
+    $("reset").onclick = ()=>{ $("q").value=""; setTheme("all"); };
+    return;
+  }
+  g.innerHTML = list.map((p,i)=>{
+    const t = themeOf(p), th = THEMES[t], on = favs.has(p.amazon_asin), top = p.rating>=4.6, him = HIM.has(p.amazon_asin);
+    return `
+    <article class="pcard t-${t}${top?" top":""}${animate?" enter":""}" style="--i:${Math.min(i,12)}">
+      <div class="pimg">
+        ${top?'<span class="ribbon">★ الأعلى تقييماً</span>':''}
+        <button type="button" class="heart" data-asin="${p.amazon_asin}" aria-pressed="${on}" aria-label="${on?"إزالة من المفضلة":"إضافة إلى المفضلة"}">♥</button>
+        <img src="${esc(thumb(p.image_url,480))}" data-o="${esc(p.image_url||"")}" alt="${esc(p.product_name)}" loading="lazy" width="480" height="480" onerror="${IMGERR}">
+      </div>
+      <div class="pbody">
+        <span class="tag${him?" him":""}">${him?"🎁 هدية له":th.emoji+" "+esc(p.niche||"")}</span>
+        <span class="tag" style="background:var(--rose-s);color:var(--rose-d)">${BADGE[p.badge_type]||""}</span>
+        <h3 class="pname">${esc(p.product_name)}</h3>
+        <div class="rate"><span class="stars" aria-hidden="true">${stars(p.rating)}</span><span>${p.rating} (${(p.reviews_count||0).toLocaleString('en')} مراجعة)</span></div>
+        <div class="price">${fmt(p.sell_price)}<small>ج.م</small></div>
+        <a class="buy" href="${buyUrl(p)}" rel="nofollow sponsored noopener" target="_blank" data-ev="buy_click" data-asin="${p.amazon_asin}">اشتري من أمازون</a>
+      </div>
+    </article>`;
+  }).join("");
+}
+function setTheme(next,opts){
+  opts = opts || {};
+  if(!THEMES[next]) next = "all";
+  slug = next;
+  const t = THEMES[slug];
+  $("shop").className = "shop t-"+slug;
+  $("catTitle").textContent = (slug==="all" ? "" : t.emoji+" ") + t.cat;
+  $("catSub").textContent = t.sub;
+  renderChips(); render(true);
+  if(opts.scroll) $("grid").scrollIntoView({behavior: reduce?"auto":"smooth", block:"start"});
+}
+
+/* شريط ذهبي */
+function renderBand(){
+  const src = PRODUCTS.slice().sort((a,b)=>b.score-a.score);
+  const mk = hid => src.map(p=>`<a href="${buyUrl(p)}" target="_blank" rel="nofollow sponsored noopener" dir="rtl" data-ev="buy_click_band" data-asin="${p.amazon_asin}"${hid?' aria-hidden="true" tabindex="-1"':''}><img src="${esc(thumb(p.image_url,96))}" data-o="${esc(p.image_url)}" alt="" width="44" height="44" onerror="${IMGERR}"><span class="mn">${esc(p.product_name)}</span><span class="mp">${fmt(p.sell_price)} ج.م</span></a>`).join("");
+  $("mq").innerHTML = mk(false)+mk(true);
+  $("mq").style.setProperty("--mqd",(src.length*3.4)+"s");
+}
+
+/* محادثة البوت التوضيحية: تدور على الأقسام */
+const DEMO = ["care","kids","gifts","kitchen"]; let di = -1, demoTimers = [], cycT = null;
+function runDemo(k){
+  demoTimers.forEach(clearTimeout); demoTimers = [];
+  const t = THEMES[k], chat = $("chat");
+  const p = PRODUCTS.filter(x=>themeOf(x)===k && !HIM.has(x.amazon_asin)).sort((a,b)=>b.score-a.score||b.reviews_count-a.reviews_count)[0];
+  if(!p) return;
+  const qp = t.query.split(" ");
+  chat.innerHTML = `<div class="msg me"><bdi dir="ltr">${qp[0]}</bdi> ${qp.slice(1).join(" ")}</div>`;
+  const result = `<div style="font-weight:600">${t.title}</div>
+    <div class="bcard"><img src="${esc(thumb(p.image_url,120))}" data-o="${esc(p.image_url)}" alt="" onerror="${IMGERR}"><div><div class="n">${esc(p.product_name)}</div><div class="r"><b>★ ${p.rating}</b> · ${(p.reviews_count).toLocaleString('en')} مراجعة</div><div class="p">${fmt(p.sell_price)} ج.م</div></div></div>
+    <div class="chk">✓ اجتاز فلتر الجودة (4 نجوم+ و200+ مراجعة)</div>
+    <div class="chk">🔎 حالة الحلال وتحذيرات العيوب: تظهر لكِ داخل البوت</div>`;
+  if(reduce){ chat.insertAdjacentHTML("beforeend",`<div class="msg bot">${result}</div>`); return; }
+  demoTimers.push(setTimeout(()=>chat.insertAdjacentHTML("beforeend",`<div class="msg bot" id="typing"><span class="dots"><i></i><i></i><i></i></span></div>`),350));
+  demoTimers.push(setTimeout(()=>{ const ty=$("typing"); if(ty){ ty.id=""; ty.innerHTML=result; } },1350));
+}
+
+/* أحداث */
+$("tiles").addEventListener("click",e=>{ const b=e.target.closest(".tile"); if(b) setTheme(b.dataset.slug,{scroll:true}); });
+$("chips").addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(b) setTheme(b.dataset.slug); });
+$("q").addEventListener("input",()=>render(false));
+$("sort").addEventListener("change",()=>render(true));
+$("grid").addEventListener("click",e=>{
+  const h = e.target.closest(".heart"); if(!h) return;
+  const a = h.dataset.asin, on = !favs.has(a);
+  on ? favs.add(a) : favs.delete(a); saveFavs();
+  h.setAttribute("aria-pressed",on);
+  h.setAttribute("aria-label", on?"إزالة من المفضلة":"إضافة إلى المفضلة");
+  if(on){ track("favorite_add",{asin:a}); }
+  if(on && !reduce){
+    const box = h.parentElement;
+    for(let i=0;i<10;i++){
+      const s = document.createElement("span");
+      s.className = "bit"; s.textContent = i%2?"✦":"♥";
+      s.style.color = i%2?"#EDBF45":"#FF3D6A";
+      s.style.left = (h.offsetLeft+14)+"px"; s.style.top = (h.offsetTop+12)+"px";
+      s.style.setProperty("--dx",(Math.random()*110-55)+"px");
+      s.style.setProperty("--dy",(-30-Math.random()*60)+"px");
+      box.appendChild(s); setTimeout(()=>s.remove(),950);
+    }
+  }
+  renderChips();
+  if(slug==="fav" && !on) render(false);
+});
+window.addEventListener("hashchange",()=>{ const h=location.hash.replace("#",""); if(THEMES[h]) setTheme(h,{scroll:true}); });
+
+/* تقدّم + الشريط السفلي */
+let ticking = false;
+window.addEventListener("scroll",()=>{
+  if(ticking) return; ticking = true;
+  requestAnimationFrame(()=>{
+    const h = document.documentElement;
+    $("prog").style.transform = `scaleX(${Math.min(1,Math.max(0,h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)))})`;
+    $("dock").classList.toggle("show", h.scrollTop > 480);
+    ticking = false;
+  });
+},{passive:true});
+
+/* عدّاد الأرقام */
+function countUp(){
+  const els = document.querySelectorAll("#proof b");
+  $("p1").dataset.to = PRODUCTS.length;
+  const run = el=>{
+    const to = +el.dataset.to, suf = el.dataset.suffix||"";
+    if(reduce){ el.textContent = to+suf; return; }
+    const t0 = performance.now(), dur = 1300;
+    const step = now=>{ const k=Math.min(1,(now-t0)/dur), e=1-Math.pow(1-k,3); el.textContent = Math.round(to*e)+suf; if(k<1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  if(!("IntersectionObserver" in window)){ els.forEach(run); return; }
+  const io = new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ els.forEach(run); io.disconnect(); } }); },{threshold:.4});
+  io.observe($("proof"));
+}
+/* ظهور تدريجي */
+function setupReveal(){
+  if(reduce || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("js");
+  const els = document.querySelectorAll(".sec-head,.pn,.solve,.steps li,.after,.pf,.tile,.lvl,.faq details,.cta-box,.disclaimer,.trustq");
+  const io = new IntersectionObserver(es=>{
+    es.forEach(en=>{
+      if(!en.isIntersecting) return;
+      const el = en.target; io.unobserve(el); el.classList.add("in");
+      setTimeout(()=>el.classList.remove("rv","in"),900);
+    });
+  },{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+  els.forEach((el,i)=>{ el.classList.add("rv"); el.style.setProperty("--rd",((i%3)*90)+"ms"); io.observe(el); });
+  setTimeout(()=>els.forEach(el=>el.classList.add("in")),6000);
+}
+
+/* تشغيل */
+renderTiles(); renderBand();
+const start = location.hash.replace("#","");
+setTheme(THEMES[start] ? start : "all");
+runDemo("care");
+if(!reduce) cycT = setInterval(()=>{ if(document.hidden) return; di=(di+1)%DEMO.length; runDemo(DEMO[di]); },7500);
+countUp(); setupReveal();
+</script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 import re, json, io
-s = io.open('products.html', encoding='utf-8').read()
+s = io.open('index.html', encoding='utf-8').read()
 m = re.search(r'const PRODUCTS\s*=\s*\[(.*?)\]\s*;', s, re.S)
 if not m:
     print('ERROR: PRODUCTS array not found')
