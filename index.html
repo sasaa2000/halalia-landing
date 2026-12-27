@@ -311,6 +311,13 @@ footer p+p{margin-top:6px;font-size:.84rem;opacity:.85}
   body::after{animation:none}
 }
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-73YQK2TK06"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-73YQK2TK06');
+</script>
 </head>
 <body>
 <div class="prog" id="prog"></div>
@@ -557,7 +564,7 @@ const $=id=>document.getElementById(id);
 const fmt=n=>Number(n).toLocaleString('en',{maximumFractionDigits:2});
 const thumb=(u,w)=>(u||"").replace("/upload/","/upload/w_"+w+",h_"+w+",c_pad,g_center,b_white,q_auto,f_auto/");
 const IMGERR="if(!this.dataset.f){this.dataset.f=1;this.src=this.dataset.o}else{this.style.visibility='hidden'}";
-const buyUrl=p=>`https://www.amazon.eg/dp/${p.amazon_asin}${AFF}`;
+const buyUrl=p=>`https://www.amazon.eg/dp/${p.amazon_asin}${AFF}&ascsubtag=web-${p.amazon_asin}`;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const stars=r=>"★".repeat(Math.round(r))+"☆".repeat(5-Math.round(r));
 function normAr(t){return (t||"").replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه").replace(/[ىئ]/g,"ي").replace(/ؤ/g,"و").replace(/[\u064B-\u0652\u0670]/g,"").toLowerCase().trim();}
