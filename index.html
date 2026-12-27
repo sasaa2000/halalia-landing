@@ -555,7 +555,7 @@ const BADGE={halal:"🟢 حلال موثّق",safety:"🛡️ آمن • مطا�
 const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $=id=>document.getElementById(id);
 const fmt=n=>Number(n).toLocaleString('en',{maximumFractionDigits:2});
-const thumb=(u,w)=>(u||"").replace("/upload/","/upload/w_"+w+",c_limit,q_auto,f_auto/");
+const thumb=(u,w)=>(u||"").replace("/upload/","/upload/w_"+w+",h_"+w+",c_pad,g_center,b_white,q_auto,f_auto/");
 const IMGERR="if(!this.dataset.f){this.dataset.f=1;this.src=this.dataset.o}else{this.style.visibility='hidden'}";
 const buyUrl=p=>`https://www.amazon.eg/dp/${p.amazon_asin}${AFF}`;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
