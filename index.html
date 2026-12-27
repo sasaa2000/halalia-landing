@@ -309,6 +309,15 @@ html::-webkit-scrollbar-thumb:hover{background:#C99312}
 .pcard:hover{transform:translateY(-6px)!important}
 .pcard.top{background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from 210deg,#C99312,#FBE9A6,#EDBF45,var(--c,#E9B93A),#FBE9A6,#C99312) border-box}
 </style>
+<style id="hl-cardmedia">
+.pcard{overflow:hidden!important;display:flex!important;flex-direction:column!important}
+.pimg{position:relative!important;flex:0 0 190px!important;height:190px!important;min-height:190px!important;max-height:190px!important;overflow:hidden!important;padding:0!important;display:block!important}
+.pimg img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;padding:14px!important;transform:none!important;transition:none!important}
+.pcard:hover .pimg img{transform:none!important}
+.pbody{position:relative!important;z-index:2!important;background:#fff!important;flex:1 1 auto!important}
+.ribbon{z-index:3!important}
+.heart{z-index:3!important}
+</style>
 </head>
 <body>
 <div class="prog" id="prog"></div>
