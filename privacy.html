@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — حلالية</title>
+<meta name="description" content="سياسة خصوصية حلالية: البيانات التي نجمعها في البوت والموقع، من يعالجها، مدة الاحتفاظ بها، وكيفية حذفها عبر /delete ثم /confirmdelete.">
+<meta name="theme-color" content="#06382A">
+<link rel="canonical" href="https://sasaa2000.github.io/halalia-landing/privacy.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌸%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Readex+Pro:wght@700&display=swap" rel="stylesheet">
+<script>
+window.HALALIA_CONFIG={GA4_ID:"G-73YQK2TK06",META_PIXEL_ID:"",PLAUSIBLE_DOMAIN:""};
+(function(c){try{
+ if(c.GA4_ID){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(c.GA4_ID);document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};window.gtag("js",new Date());window.gtag("config",c.GA4_ID);}
+ if(c.PLAUSIBLE_DOMAIN){var p=document.createElement("script");p.defer=true;p.dataset.domain=c.PLAUSIBLE_DOMAIN;p.src="https://plausible.io/js/script.js";document.head.appendChild(p);}
+ if(c.META_PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments);};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");window.fbq("init",c.META_PIXEL_ID);window.fbq("track","PageView");}
+}catch(e){}})(window.HALALIA_CONFIG);
+</script>
+<style>
+:root{
+  --paper:#FFF9F1; --paper-2:#FFF3E4; --surface:#FFFFFF;
+  --ink:#2B1B22; --muted:#6E5B62; --line:#F0E1D5;
+  --gr:#0B6B52; --gr-n:#06382A; --gr-soft:#DFF3EC;
+  --rose-s:#FEF0F4; --rose-d:#A3315F;
+  --g1:#FBE9A6; --g2:#EDBF45; --g3:#C99312; --gdark:#7A5600; --gink:#2B1D00;
+  --gold:linear-gradient(135deg,var(--g1),var(--g2) 45%,var(--g3));
+  --display:"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  --nav-h:66px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 24px)}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.95;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(60% 50% at 85% 8%,rgba(247,212,222,.5),transparent 60%),
+  radial-gradient(50% 45% at 8% 90%,rgba(237,191,69,.25),transparent 60%),
+  linear-gradient(180deg,var(--paper),var(--paper-2));}
+img{max-width:100%;display:block}
+a{color:var(--gr)}
+:focus-visible{outline:3px solid var(--gr);outline-offset:3px;border-radius:8px}
+.wrap{max-width:880px;margin:auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:30;background:rgba(255,249,241,.92);backdrop-filter:blur(12px);border-bottom:2px solid transparent;border-image:var(--gold) 1}
+.top .wrap{max-width:1120px;display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);gap:12px}
+.logo{font-family:var(--display);font-weight:700;font-size:1.4rem;color:var(--gr);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo .lg{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold)}
+.top nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.top nav a{text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem}
+.top nav a:hover{color:var(--gr)}
+.top nav a[aria-current="page"]{color:var(--gr);border-bottom:2px solid var(--g2);padding-bottom:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--display);font-weight:600;text-decoration:none;border-radius:999px;padding:12px 26px;font-size:1rem;border:0;cursor:pointer}
+.btn-main{background:var(--gr-n);color:var(--g1);box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--g2)}
+.btn-gold{background:var(--gold);color:var(--gink)}
+main{padding:44px 0 64px}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:2px solid var(--g2);color:var(--rose-d);font-weight:600;padding:4px 16px;border-radius:999px;margin-bottom:14px;font-size:.9rem}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.5;color:var(--gr-n);margin-bottom:12px}
+.lead{color:#4A3A41;font-size:1.08rem;max-width:46em}
+.updated{color:var(--muted);font-size:.88rem;margin-top:10px}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px 22px;margin-top:22px}
+.toc b{font-family:var(--display);color:var(--gr-n)}
+.toc ol{padding-inline-start:22px;margin-top:6px;columns:2;column-gap:26px}
+.toc a{color:var(--gr);text-decoration-thickness:1px;text-underline-offset:3px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px 28px;margin-top:18px;box-shadow:0 14px 34px -24px rgba(43,27,34,.35)}
+.card h2{font-family:var(--display);font-weight:700;color:var(--gr);font-size:1.28rem;margin-bottom:10px}
+.card h3{font-family:var(--display);font-weight:700;color:var(--gr-n);font-size:1.02rem;margin:14px 0 4px}
+.card p,.card li{color:#3B2D33}
+.card ul,.card ol{padding-inline-start:22px;margin-top:6px}
+.card li+li{margin-top:5px}
+.table-wrap{overflow-x:auto;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:.94rem;min-width:520px}
+th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--rose-s);color:var(--gr-n);font-weight:700}
+.note{background:#FFF7E0;border:1px solid #F1D58A;border-radius:16px;padding:14px 18px;margin-top:14px;font-size:.95rem}
+code{background:#F7EFE6;padding:1px 7px;border-radius:6px;font-family:Consolas,monospace;font-size:.92em;direction:ltr;display:inline-block}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+footer{margin-top:44px;padding:26px 0 34px;text-align:center;color:var(--muted);font-size:.9rem}
+footer p+p{margin-top:6px;font-size:.84rem}
+footer .foot-nav{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:12px}
+footer .foot-nav a{color:var(--gdark);text-decoration-thickness:1px;text-underline-offset:4px}
+@media(max-width:640px){.top nav a:not(.btn){display:none}.card{padding:20px 18px}.toc ol{columns:1}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="lg" aria-hidden="true">🌸</span> حلالية</a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="index.html#how">كيف تعمل</a>
+      <a href="index.html#shop">المنتجات</a>
+      <a href="about.html">عن حلالية</a>
+      <a href="privacy.html" aria-current="page">الخصوصية</a>
+      <a href="terms.html">الشروط</a>
+      <a class="btn btn-main" href="https://t.me/Ecom_Arabic_AI_BOT">افتحي البوت</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <span class="kicker">🔒 الخصوصية</span>
+    <h1>سياسة الخصوصية</h1>
+    <p class="lead">خصوصيتكِ أمانة لدينا. توضّح هذه السياسة البيانات التي نجمعها عند استخدامكِ بوت حلالية أو صفحة المنتجات، وكيف نستخدمها ونحميها، وكيف يمكنكِ حذفها.</p>
+    <p class="updated">آخر تحديث: 28 ديسمبر 2026</p>
+
+    <nav class="toc" aria-label="محتويات سياسة الخصوصية">
+      <b>محتويات الصفحة</b>
+      <ol>
+        <li><a href="#collect">البيانات التي نجمعها</a></li>
+        <li><a href="#use">كيف نستخدم البيانات</a></li>
+        <li><a href="#site">الموقع الإلكتروني والتحليلات</a></li>
+        <li><a href="#processors">المعالجون والأطراف الثالثة</a></li>
+        <li><a href="#retention">الاحتفاظ والحذف</a></li>
+        <li><a href="#delete">كيف تحذفين بياناتك؟</a></li>
+        <li><a href="#rights">حقوقكِ والتواصل</a></li>
+      </ol>
+    </nav>
+
+    <section class="card" id="collect" aria-labelledby="collect-title">
+      <h2 id="collect-title">1. البيانات التي نجمعها</h2>
+      <h3>عبر البوت على تليجرام</h3>
+      <ul>
+        <li><b>معرّف تليجرام الرقمي (Telegram ID)</b> وبيانات الحساب العامة التي يوفّرها تليجرام عند استخدام البوت: الاسم الأول، اسم المستخدم إن وُجد، رمز اللغة.</li>
+        <li><b>المنتجات المفضلة</b> والتقييمات والبلاغات وتنبيهات الأسعار وقوائم الرغبات والنقاط وسجل النشاطات المرتبطة باستخدامكِ للبوت.</li>
+        <li><b>الرسائل المُرسلة إلى البوت</b> (مثل أسماء المنتجات في أوامر البحث والحفظ والإبلاغ) لمعالجتها وتنفيذ طلبكِ.</li>
+        <li><b>سجل النقرات على روابط العمولة</b>: معرّف المنتج، معرّف المستخدم الداخلي، وقت النقر، ووسم العمولة.</li>
+      </ul>
+      <h3>بيانات لا نطلبها</h3>
+      <ul>
+        <li>لا نطلب اسمكِ الحقيقي ولا رقم هاتفكِ ولا موقعكِ الجغرافي ولا بيانات الدفع. الدفع يتم بالكامل عبر أمازون مصر.</li>
+        <li>لا نتتبّع تصفّحكِ خارج البوت أو موقع حلالية.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="use" aria-labelledby="use-title">
+      <h2 id="use-title">2. كيف نستخدم البيانات؟</h2>
+      <ul>
+        <li>تشغيل البوت: عرض المنتجات، حفظ المفضلة، التقييمات، البلاغات، وقوائم الرغبات.</li>
+        <li>تحسين التوصيات وترتيب المنتجات داخل البوت.</li>
+        <li>إحصاءات استخدام مجمّعة وتقارير للمالك عن أداء البوت والنقرات على روابط العمولة.</li>
+        <li>حماية الخدمة من إساءة الاستخدام.</li>
+      </ul>
+      <p style="margin-top:8px">لا نبيع بياناتكِ الشخصية، ولا نشاركها مع أطراف ثالثة إلا بالقدر اللازم لتشغيل الخدمات المذكورة أدناه أو إذا طُلب منا ذلك بموجب القانون.</p>
+    </section>
+
+    <section class="card" id="site" aria-labelledby="site-title">
+      <h2 id="site-title">3. الموقع الإلكتروني والتحليلات</h2>
+      <ul>
+        <li><b>المفضلة في المتصفح:</b> عند الضغط على القلب في صفحة المنتجات تُحفظ مفضلتكِ في التخزين المحلي لمتصفحكِ فقط، ولا تُرسل إلى خادمنا.</li>
+        <li><b>التحليلات:</b> نستخدم Google Analytics 4 (المعرّف <span dir="ltr">G-73YQK2TK06</span>) لفهم زيارات الصفحة والنقرات على الروابط بشكل مجمّع. تعمل Google كمعالج بيانات لأغراض القياس، وتطبّق Google سياساتها الخاصة بالخصوصية والملفات التعريفية. لا نستخدم حاليًا Meta Pixel ولا Plausible.</li>
+        <li><b>الخطوط والصور:</b> تُحمَّل الخطوط من Google Fonts، وبعض صور المنتجات من شبكة Cloudinary، وبعضها من ملفات الموقع نفسه.</li>
+        <li><b>روابط أمازون:</b> عند الضغط على رابط منتج تنتقلين إلى موقع أمازون مصر، وتخضع زيارتكِ وتعاملكِ مع أمازون لسياسة الخصوصية وشروط أمازون.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="processors" aria-labelledby="proc-title">
+      <h2 id="proc-title">4. المعالجون والأطراف الثالثة</h2>
+      <p>نستعين بمزوّدي خدمات تقنية لتشغيل المنصة، ويقتصر وصولهم على البيانات اللازمة لتقديم الخدمة:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>المزوّد</th><th>الغرض</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Telegram</td><td>توصيل رسائل البوت واستقبال الأوامر</td></tr>
+            <tr><td>Supabase (PostgreSQL)</td><td>استضافة قاعدة البيانات التي تحفظ حساب البوت ومفضلتكِ ونشاطكِ</td></tr>
+            <tr><td>Railway</td><td>استضافة وتشغيل خدمات البوت والخادم</td></tr>
+            <tr><td>Cloudinary</td><td>استضافة وتوصيل بعض صور المنتجات</td></tr>
+            <tr><td>GitHub Pages</td><td>استضافة صفحة المنتجات</td></tr>
+            <tr><td>Google Fonts وGoogle Analytics 4</td><td>عرض الخطوط وقياس زيارات الموقع بشكل مجمّع</td></tr>
+            <tr><td>Amazon Egypt</td><td>عرض المنتجات والشراء والشحن والإرجاع وبرنامج العمولة</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="updated">كل مزوّد يطبّق سياسة الخصوصية الخاصة به على البيانات التي يعالجها.</p>
+    </section>
+
+    <section class="card" id="retention" aria-labelledby="ret-title">
+      <h2 id="ret-title">5. الاحتفاظ بالبيانات ومدة الحفظ</h2>
+      <ul>
+        <li>تبقى بيانات حسابكِ في البوت طالما حسابكِ قائم وتستخدمين الخدمة.</li>
+        <li>عند تنفيذ طلب الحذف عبر <code>/delete</code> ثم <code>/confirmdelete</code> تُحذف بياناتكِ المرتبطة بالحساب (المفضلة، التقييمات، البلاغات، تنبيهات الأسعار، قوائم الرغبات، النقاط وسجل النشاطات)، ويُحذف صف المستخدم وسجل نقراتكِ على روابط العمولة، وتُزال بلاغاتكِ المحفوظة في ملف البلاغات المحلي.</li>
+        <li>قد تبقى إحصاءات مجمّعة مجهولة الهوية لا تسمح بتعريفكِ.</li>
+        <li>في الموقع، تبقى مفضلتكِ في متصفحكِ إلى أن تمسحيها بنفسكِ أو تمسحي بيانات المتصفح.</li>
+      </ul>
+      <div class="note">ملاحظة: لا يوجد حاليًا حذف تلقائي للبيانات غير النشطة؛ الحذف يتم بطلبكِ عبر الأوامر أعلاه.</div>
+    </section>
+
+    <section class="card" id="delete" aria-labelledby="delete-title">
+      <h2 id="delete-title">6. كيف تحذفين بياناتك؟</h2>
+      <ol>
+        <li>افتحي البوت على تليجرام وأرسلي الأمر <code>/delete</code>.</li>
+        <li>سيعرض لكِ البوت ملخص البيانات التي ستُحذف.</li>
+        <li>أرسلي الأمر <code>/confirmdelete</code> لتأكيد الحذف نهائيًا.</li>
+      </ol>
+      <p style="margin-top:8px">الحذف نهائي ولا يمكن التراجع عنه. إذا واجهتِ مشكلة في الحذف راسلينا عبر <a href="https://t.me/halalia_egypt" rel="noopener">قناة تليجرام</a>.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://t.me/Ecom_Arabic_AI_BOT" rel="noopener">فتح البوت لتنفيذ الحذف</a>
+        <a class="btn btn-main" href="about.html#contact">تواصل معنا</a>
+      </div>
+    </section>
+
+    <section class="card" id="rights" aria-labelledby="rights-title">
+      <h2 id="rights-title">7. حقوقكِ والتواصل والتحديثات</h2>
+      <ul>
+        <li>يمكنكِ مراجعة بياناتكِ المفضلة وحذفها في أي وقت عبر أوامر البوت مثل <code>/favorites</code> و<code>/unsave</code>، وحذف حسابكِ بالكامل عبر <code>/delete</code> ثم <code>/confirmdelete</code>.</li>
+        <li>لأي استفسار عن الخصوصية تواصلي معنا عبر <a href="https://t.me/halalia_egypt" rel="noopener">قناة حلالية على تليجرام</a>.</li>
+        <li>قد نحدّث هذه السياسة عند تغيّر الخدمات، وسننشر تاريخ آخر تحديث في أعلى الصفحة.</li>
+      </ul>
+      <p style="margin-top:10px">راجعي أيضًا <a href="terms.html">الشروط والأحكام</a> و<a href="about.html">عن حلالية</a>.</p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>© 2026 حلالية — ملكية فكرية حصرية لـ <b>أ. جمال الدين زيدان</b></p>
+    <p>روابط المنتجات روابط عمولة (#إعلان) بدون تكلفة إضافية عليكِ. <a href="https://t.me/halalia_egypt">قناة العروض</a></p>
+    <nav class="foot-nav" aria-label="روابط مهمة">
+      <a href="about.html">عن حلالية</a>
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="terms.html">الشروط والأحكام</a>
+      <a href="about.html#contact">تواصل معنا</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
