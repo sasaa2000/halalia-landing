@@ -178,7 +178,7 @@ main{padding-top:var(--nav-h)}
 .search input::placeholder{color:#6E5B62;opacity:1}
 .search svg{position:absolute;right:18px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--c-deep)}
 select.sort{padding:14px 18px;border:2px solid transparent;border-radius:999px;font:inherit;background:var(--surface);color:var(--ink);cursor:pointer;box-shadow:0 4px 14px -8px rgba(60,40,0,.3)}
-.chipbar{position:sticky;top:var(--nav-h);z-index:12;padding:10px 20px;margin:0 -20px 16px;background:var(--c-soft);border-bottom:1px solid var(--line);box-shadow:0 8px 16px -12px rgba(60,40,0,.45);transition:background .5s}
+.chipbar{position:sticky;top:var(--nav-h);z-index:20;padding:10px 20px;margin:0 -20px 16px;background:var(--c-soft);border-bottom:1px solid var(--line);box-shadow:0 8px 16px -12px rgba(60,40,0,.45);transition:background .5s}
 .chips{display:flex;gap:8px;flex-wrap:wrap;scrollbar-color:var(--g2) transparent;scrollbar-width:thin}
 .chips::-webkit-scrollbar{height:8px}
 .chips::-webkit-scrollbar-track{background:transparent}
@@ -189,8 +189,8 @@ select.sort{padding:14px 18px;border:2px solid transparent;border-radius:999px;f
 .chip small{font-weight:500}
 .chip[aria-pressed="true"]{background:var(--c);color:var(--on);transform:scale(1.05);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--g2)}
 .count{color:var(--c-deep);font-weight:500;font-size:.92rem;margin:8px 2px 16px}
-.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
-.pcard{background:var(--surface);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;position:relative;border:1px solid var(--line);border-top:6px solid var(--c);box-shadow:0 8px 22px -14px rgba(60,40,0,.4);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.pgrid{isolation:isolate;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.pcard{z-index:0;background:var(--surface);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;position:relative;border:1px solid var(--line);border-top:6px solid var(--c);box-shadow:0 8px 22px -14px rgba(60,40,0,.4);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
 .pcard:hover{transform:translateY(-6px);box-shadow:0 24px 36px -16px rgba(201,147,18,.65)}
 .pcard.enter{animation:pop .5s backwards;animation-delay:calc(var(--i)*40ms)}
 .pcard.top{border:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from 210deg,var(--g3),var(--g1),var(--g2),var(--c),var(--g1),var(--g3)) border-box}
@@ -471,7 +471,7 @@ window.HALALIA_CONFIG={GA4_ID:"G-73YQK2TK06",META_PIXEL_ID:"",PLAUSIBLE_DOMAIN:"
 <div class="scrim" id="scrim" hidden></div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dName" hidden>
   <button type="button" class="dclose" id="dClose" aria-label="✕ إغلاق التفاصيل">✕</button>
-  <div class="dimg"><img id="dImg" alt="" loading="lazy" decoding="async"></div>
+  <div class="dimg"><img id="dImg" alt=""></div>
   <h3 class="dname" id="dName"></h3>
   <div class="dmeta" id="dMeta"></div>
   <div class="drate"><span class="stars" id="dStars" aria-hidden="true"></span><span id="dRate"></span></div>
