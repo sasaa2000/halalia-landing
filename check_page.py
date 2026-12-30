@@ -21,6 +21,9 @@ BANNED_PHRASES = (
     "src=\"\"",
 )
 REQUIRED_PAGES = ("about.html", "privacy.html", "terms.html")
+GUIDE_PAGES = ("standards.html", "perfumes.html", "gelatin.html", "best.html")
+ALL_PAGES = REQUIRED_PAGES + GUIDE_PAGES
+ALLOWED_TELEGRAM_USERS = ("Ecom_Arabic_AI_BOT", "halalia_egypt")
 
 errors = []
 warnings = []
@@ -113,8 +116,29 @@ def check_index(s):
     return products
 
 
+def check_headings(name, html):
+    levels = [int(m.group(1)) for m in re.finditer(r"<h([1-6])\b", html)]
+    if not levels or levels[0] != 1:
+        fail(f"{name}: يبدأ بدون عنوان h1")
+        return
+    if levels.count(1) != 1:
+        fail(f"{name}: عدد عناوين h1 = {levels.count(1)}")
+    for prev, cur in zip(levels, levels[1:]):
+        if cur - prev > 1:
+            fail(f"{name}: تسلسل عناوين مكسور h{prev} → h{cur}")
+            break
+
+
+def check_telegram_links(name, html):
+    for username in re.findall(r"t\.me/([A-Za-z0-9_]+)", html):
+        if username not in ALLOWED_TELEGRAM_USERS:
+            fail(f"{name}: رابط تليجرام غير رسمي: t.me/{username}")
+    if re.search(r"Halalia_bot", html, re.I):
+        fail(f"{name}: ذكر للحساب المنتحل Halalia_bot")
+
+
 def check_pages():
-    for name in REQUIRED_PAGES:
+    for name in ALL_PAGES:
         path = ROOT / name
         html = load(path)
         if not html:
@@ -128,19 +152,22 @@ def check_pages():
         for forbidden in ("privacy@halaliya.com", "legal@halaliya.com", "privacy_request"):
             if forbidden in html:
                 fail(f"{name}: مرجع غير مفعّل: {forbidden}")
+        check_headings(name, html)
+        check_telegram_links(name, html)
         if name == "privacy.html" and "/confirmdelete" not in html:
             fail("privacy.html: لا يذكر /confirmdelete")
         if name == "about.html" and 'id="contact"' not in html:
             fail("about.html: قسم #contact مفقود")
+        if name in GUIDE_PAGES and 'rel="canonical"' not in html:
+            fail(f"{name}: لا يحتوي على canonical")
 
 
 def check_assets():
     sitemap = load(ROOT / "sitemap.xml")
     for loc in (
         "https://sasaa2000.github.io/halalia-landing/",
-        "about.html",
-        "privacy.html",
-        "terms.html",
+        *REQUIRED_PAGES,
+        *GUIDE_PAGES,
     ):
         if loc not in sitemap:
             fail(f"sitemap.xml لا يحتوي: {loc}")
@@ -163,7 +190,10 @@ def main():
     if errors:
         print(f"FAILED: {len(errors)} error(s)")
         return 1
-    print(f"OK: {len(products)} products | pages: {', '.join(REQUIRED_PAGES)} | warnings: {len(warnings)}")
+    print(
+        f"OK: {len(products)} products | pages: {', '.join(REQUIRED_PAGES)} "
+        f"| guides: {', '.join(GUIDE_PAGES)} | warnings: {len(warnings)}"
+    )
     return 0
 
 

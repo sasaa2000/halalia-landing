@@ -27,7 +27,7 @@
 </script>
 <style>
 :root{
-  --paper:#FFF9F1; --paper-2:#FFF3E4; --surface:#FFFFFF; --overlay:rgba(255,249,241,.92); --scrim:rgba(30,20,26,.5);
+  --paper:#FFF9F1; --paper-2:#FFF3E4; --surface:#FFFFFF; --overlay:rgba(255,249,241,.97); --scrim:rgba(30,20,26,.5);
   --ink:#2B1B22; --muted:#6E5B62; --line:#F0E1D5;
   --gr:#0B6B52; --gr-n:#06382A; --gr-soft:#DFF3EC;
   --rose:#F7D4DE; --rose-s:#FEF0F4; --rose-d:#A3315F;
@@ -59,9 +59,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-2;background:
   radial-gradient(45% 40% at 50% 50%,rgba(11,107,82,.10),transparent 65%),
   linear-gradient(180deg,var(--paper),var(--paper-2));}
 body::after{content:"";position:fixed;inset:-50%;z-index:-1;pointer-events:none;opacity:.5;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
-  animation:grain 9s steps(6) infinite}
-@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-2%,1%)}50%{transform:translate(1%,-2%)}75%{transform:translate(-1%,2%)}100%{transform:translate(0,0)}}
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");}
 img{max-width:100%;display:block}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--gr);outline-offset:3px;border-radius:8px}
@@ -76,14 +74,14 @@ section{padding:76px 0;position:relative}
 .btn:active{transform:translateY(1px) scale(.98)}
 .btn-main{background:var(--gr-n);color:var(--g1);box-shadow:0 12px 26px -10px rgba(6,56,42,.8),0 0 0 3px var(--paper),0 0 0 5px var(--g2)}
 .btn-main:hover{box-shadow:0 16px 30px -10px rgba(6,56,42,.9),0 0 0 3px var(--paper),0 0 0 5px var(--g2)}
-.btn-main::after,.buy::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);transform:translateX(-130%);animation:glint 4.8s ease-in-out infinite;pointer-events:none}
+.btn-main::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);transform:translateX(-130%);animation:glint 4.8s ease-in-out infinite;pointer-events:none}
 .btn-gold,.buy{background:var(--gold);color:var(--gink)}
 .btn-gold:hover,.buy:hover{box-shadow:0 10px 24px -8px rgba(201,147,18,.9);transform:translateY(-1px)}
 .btn-line{background:transparent;color:var(--gr-n);border:2px solid var(--gr-n)}
 .btn-line:hover{background:rgba(255,255,255,.7)}
 .btn-big{padding:18px 40px;font-size:1.15rem}
 .micro{margin-top:10px;font-size:.88rem;color:var(--muted)}
-.top{position:fixed;top:0;right:0;left:0;z-index:30;background:var(--overlay);backdrop-filter:blur(12px);border-bottom:2px solid transparent;border-image:var(--gold) 1}
+.top{position:fixed;top:0;right:0;left:0;z-index:30;background:var(--overlay);border-bottom:2px solid transparent;border-image:var(--gold) 1}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--nav-h);gap:12px}
 .logo{font-family:var(--display);font-weight:700;font-size:1.4rem;color:var(--gr);text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo .lg{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(237,191,69,.28);animation:sway 3.2s ease-in-out infinite}
@@ -96,8 +94,7 @@ section{padding:76px 0;position:relative}
 main{padding-top:var(--nav-h)}
 .hero{position:relative;overflow:hidden;padding:56px 0 76px}
 .hero .aurora{position:absolute;inset:-20%;z-index:-1;filter:blur(40px);opacity:.7;
-  background:conic-gradient(from 90deg at 60% 40%,rgba(247,212,222,.7),rgba(237,191,69,.4),rgba(11,107,82,.25),rgba(247,212,222,.7));
-  animation:aurora 22s linear infinite}
+  background:conic-gradient(from 90deg at 60% 40%,rgba(247,212,222,.7),rgba(237,191,69,.4),rgba(11,107,82,.25),rgba(247,212,222,.7));}
 @keyframes aurora{to{transform:rotate(360deg)}}
 .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center}
 .hero-grid>.copy>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
@@ -255,7 +252,7 @@ footer b{color:var(--g1)}footer a{color:var(--g1)}
 footer p+p{margin-top:6px;font-size:.84rem;opacity:.85}
 footer .foot-nav{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:12px}
 footer .foot-nav a{color:var(--g1);text-decoration-thickness:1px;text-underline-offset:4px}
-.dock{display:none;position:fixed;bottom:0;right:0;left:0;z-index:40;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--overlay);backdrop-filter:blur(12px);border-top:2px solid var(--g2);transform:translateY(110%);transition:transform .35s cubic-bezier(.3,1.2,.5,1)}
+.dock{display:none;position:fixed;bottom:0;right:0;left:0;z-index:40;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--overlay);border-top:2px solid var(--g2);transform:translateY(110%);transition:transform .35s cubic-bezier(.3,1.2,.5,1)}
 .dock.show{transform:none}
 .dock .btn{flex:1;padding:12px 10px;font-size:.98rem;box-shadow:none}
 .dock .btn-main{flex:1.4}
@@ -636,7 +633,7 @@ function render(animate){const list=currentList(),total=countOf(slug);
   g.innerHTML=`<div class="empty"><b>${isFav?"لم تضيفي شيئاً بعد":"لا توجد نتائج لهذا البحث"}</b>${isFav?"اضغطي القلب على أي منتج لتجديه هنا.":"جرّبي كلمة أعم، أو اختاري قسماً آخر."}<br><button type="button" class="btn btn-gold" id="reset">عرض كل المنتجات</button></div>`;
   $("reset").onclick=()=>{$("q").value="";setTheme("all");};return;}
  g.innerHTML=list.map((p,i)=>{const t=themeOf(p),th=THEMES[t],on=favs.has(p.amazon_asin),top=p.rating>=4.6,him=HIM.has(p.amazon_asin);
-  return `<article class="pcard t-${t}${top?" top":""}${animate?" enter":""}" style="--i:${Math.min(i,12)}" data-asin="${p.amazon_asin}">
+  return `<article class="pcard t-${t}${top?" top":""}${animate&&i<12?" enter":""}" style="--i:${Math.min(i,12)}" data-asin="${p.amazon_asin}">
    <div class="pimg" data-open="${p.amazon_asin}">
     ${top?'<span class="ribbon">★ الأعلى تقييماً</span>':''}
     <button type="button" class="heart" data-asin="${p.amazon_asin}" aria-pressed="${on}" aria-label="${on?"♥ إزالة من المفضلة":"♥ إضافة إلى المفضلة"}">♥</button>
